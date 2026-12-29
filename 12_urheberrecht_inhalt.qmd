@@ -34,9 +34,9 @@ format:
 
 # Ein Fall zum Einstieg
 
-Eine Fotografin verkauft einem Verlag das Recht, ihr Bild in einem gedruckten Reiseführer zu verwenden. Der Verlag zahlt, druckt — und stellt das Buch zwei Jahre später zusätzlich als E-Book ins Netz. Den Namen der Fotografin lässt er dabei weg, weil im Layout kein Platz war. Außerdem beschneidet er das Bild, damit es ins Hochformat passt.
+Eine Fotografin verkauft einem Verlag das Recht, ihr Bild in einem gedruckten Reiseführer zu verwenden. Der Verlag zahlt, druckt und stellt das Buch zwei Jahre später zusätzlich als E-Book ins Netz. Den Namen der Fotografin lässt er dabei weg, weil im Layout kein Platz war. Außerdem beschneidet er das Bild, damit es ins Hochformat passt.
 
-Die Fotografin ist dreifach verletzt — und zwar in drei **verschiedenen** Rechten:
+Die Fotografin ist dreifach verletzt, und zwar in drei **verschiedenen** Rechten:
 
 - Die Online-Nutzung war nicht lizenziert. Das betrifft ihre **Verwertungsrechte**.
 - Die fehlende Namensnennung betrifft ihr Recht auf **Anerkennung der Urheberschaft**.
@@ -52,7 +52,7 @@ Dies entspricht den Motiven des Urhebers: Er (oder Sie) hat ein Interesse daran,
 
 ::: {.flip-card}
 #### Monistische Theorie (§ 11 UrhG)
-Die Verknüpfung von Persönlichkeitsrechten und Verwertungsrechten zu einer unteilbaren Einheit. Das Urheberrecht ist daher – anders als das Copyright im anglo-amerikanischen Raum – grundsätzlich nicht übertragbar (nur vererblich).
+Die Verknüpfung von Persönlichkeitsrechten und Verwertungsrechten zu einer unteilbaren Einheit. Das Urheberrecht ist daher, anders als das Copyright im anglo-amerikanischen Raum, grundsätzlich nicht übertragbar (nur vererblich).
 :::
 
 Die folgende Visualisierung verdeutlicht, wie sich das Urheberrecht in diese zwei Bereiche aufsplittet:
@@ -68,11 +68,11 @@ Das Urheberpersönlichkeitsrecht schützt die ideelle Verbindung. Es ist das "St
 
 ## Das Veröffentlichungsrecht
 
-Der Urheber hat nach ([§ 12 UrhG](https://www.gesetze-im-internet.de/urhg/__12.html)) das alleinige Recht zu bestimmen, ob und wie sein Werk veröffentlicht wird. Solange ein Werk nicht veröffentlicht ist, genießt es den höchsten Schutz.
+Der Urheber hat nach [§ 12 UrhG](https://www.gesetze-im-internet.de/urhg/__12.html) das alleinige Recht zu bestimmen, ob und wie sein Werk veröffentlicht wird. Solange ein Werk nicht veröffentlicht ist, genießt es den höchsten Schutz.
 
 ::: {.case-study}
 #### Die Kafka-Eskapade
-Franz Kafka verfügte in seinem Testament, dass seine unveröffentlichten Manuskripte vernichtet werden sollten. Sein Nachlassverwalter Max Brod ignorierte dies – zum Glück für die Weltliteratur, aber rechtlich gesehen? War dies ein Eingriff in das Veröffentlichungsrecht?
+Franz Kafka verfügte in seinem Testament, dass seine unveröffentlichten Manuskripte vernichtet werden sollten. Sein Nachlassverwalter Max Brod ignorierte dies, zum Glück für die Weltliteratur. Aber rechtlich gesehen: War dies ein Eingriff in das Veröffentlichungsrecht?
 
 ::: {.solution}
 Ja, das Veröffentlichungsrecht ([§ 12 UrhG](https://www.gesetze-im-internet.de/urhg/__12.html)) erlaubt dem Urheber sogar, sein Werk für immer der Öffentlichkeit vorzuenthalten. Erst durch die (rechtmäßige) Veröffentlichung wird dieser private Schutzraum geöffnet.
@@ -81,13 +81,13 @@ Ja, das Veröffentlichungsrecht ([§ 12 UrhG](https://www.gesetze-im-internet.de
 
 ## Anerkennung der Urheberschaft
 
-Der Urheber kann nach ([§ 13 UrhG](https://www.gesetze-im-internet.de/urhg/__13.html)) bestimmen, ob das Werk mit einer Urheberbezeichnung zu versehen ist und welche Bezeichnung zu verwenden ist (z. B. Klarname, Pseudonym (Künstlername) oder anonym).
+Der Urheber kann nach [§ 13 UrhG](https://www.gesetze-im-internet.de/urhg/__13.html) bestimmen, ob das Werk mit einer Urheberbezeichnung zu versehen ist und welche Bezeichnung zu verwenden ist (z. B. Klarname, Pseudonym (Künstlername) oder anonym).
 
 > **Praxisfalle:** Wer ein Stockfoto lizenziert, darf den "Foto-Credit" nicht einfach weglassen. Ohne ausdrücklichen Verzicht auf das Recht aus [§ 13 UrhG](https://www.gesetze-im-internet.de/urhg/__13.html) muss die Fotografin genannt werden.
 
 ## Das Entstellungsverbot
 
-Dieses Recht nach ([§ 14 UrhG](https://www.gesetze-im-internet.de/urhg/__14.html)) ist das schärfste Schwert des Urhebers gegen ungewollte Änderungen. Er kann Beeinträchtigungen verbieten, die seine berechtigten geistigen oder persönlichen Interessen gefährden. Hier findet stets eine Abwägung statt.
+Dieses Recht nach [§ 14 UrhG](https://www.gesetze-im-internet.de/urhg/__14.html) ist das schärfste Schwert des Urhebers gegen ungewollte Änderungen. Er kann Beeinträchtigungen verbieten, die seine berechtigten geistigen oder persönlichen Interessen gefährden. Hier findet stets eine Abwägung statt.
 
 ::: {.case-study}
 #### Die Decke im Berliner Hauptbahnhof
@@ -113,7 +113,7 @@ Bei der körperlichen Verwertung im Sinne des [§ 15 Abs. 1 UrhG](https://www.ge
 
 ::: {.flip-card}
 #### Erschöpfungsgrundsatz
-Hat der Urheber ein physisches Werkstück (z. B. ein Buch) einmal in der EU mit seiner Zustimmung verkauft, ist sein Verbreitungsrecht an *genau diesem* Exemplar erschöpft, ([§ 17 Abs. 2 UrhG](https://www.gesetze-im-internet.de/urhg/__17.html)). Der Käufer darf es also gebraucht weiterverkaufen.
+Hat der Urheber ein physisches Werkstück (z. B. ein Buch) einmal in der EU mit seiner Zustimmung verkauft, ist sein Verbreitungsrecht an *genau diesem* Exemplar erschöpft ([§ 17 Abs. 2 UrhG](https://www.gesetze-im-internet.de/urhg/__17.html)). Der Käufer darf es also gebraucht weiterverkaufen.
 :::
 
 ::: {.case-study}
@@ -123,7 +123,7 @@ Ein Kunde kauft ein gedrucktes Buch und verkauft es nach dem Lesen über eine Kl
 ::: {.solution}
 **Das gedruckte Buch: ja.** Mit dem Verkauf durch den Rechtsinhaber in der EU ist das Verbreitungsrecht an *diesem Exemplar* **erschöpft** (§ 17 Abs. 2 UrhG). Der Gebrauchtbuchhandel beruht auf dieser Regel.
 
-**Das E-Book: nein.** Hier liegt gar keine Verbreitung eines körperlichen Werkstücks vor. Die Weitergabe einer Datei ist technisch eine **Vervielfältigung** (§ 16 UrhG) verbunden mit einer **öffentlichen Zugänglichmachung** (§ 19a UrhG) — und auf diese unkörperlichen Verwertungsformen ist der Erschöpfungsgrundsatz nicht anwendbar.
+**Das E-Book: nein.** Hier liegt gar keine Verbreitung eines körperlichen Werkstücks vor. Die Weitergabe einer Datei ist technisch eine **Vervielfältigung** (§ 16 UrhG) verbunden mit einer **öffentlichen Zugänglichmachung** (§ 19a UrhG). Auf diese unkörperlichen Verwertungsformen ist der Erschöpfungsgrundsatz nicht anwendbar.
 
 **Der Grund dahinter:** Erschöpfung setzt voraus, dass ein *Stück* den Verkehr betritt und der Rechtsinhaber dafür bereits vergütet wurde. Bei einer Datei entsteht beim Weitergeben eine **neue Kopie**; das Original bleibt beim Veräußerer. Es gibt kein Stück, das weiterwandert.
 
@@ -159,13 +159,13 @@ Früher gab es die "freie Benutzung" (§ 24 UrhG a.F.). Heute findet sich dies i
 Ordnen Sie zu.
 
 ::: {.solution}
-**Die Online-Nutzung** verletzt das Recht der öffentlichen Zugänglichmachung (§ 19a UrhG). Der Verlag hatte nur ein Nutzungsrecht für die **Printausgabe** erworben. Hier greift die **Zweckübertragungslehre** (Einheit 15): Im Zweifel räumt der Urheber nur die Rechte ein, die der Vertragszweck zwingend erfordert — die Online-Rechte waren davon nicht erfasst.
+**Die Online-Nutzung** verletzt das Recht der öffentlichen Zugänglichmachung (§ 19a UrhG). Der Verlag hatte nur ein Nutzungsrecht für die **Printausgabe** erworben. Hier greift die **Zweckübertragungslehre** (Einheit 15): Im Zweifel räumt der Urheber nur die Rechte ein, die der Vertragszweck zwingend erfordert. Die Online-Rechte waren davon nicht erfasst.
 
 **Die fehlende Namensnennung** verletzt § 13 UrhG. Das ist ein **Urheberpersönlichkeitsrecht** und damit unabhängig davon, ob die Nutzung als solche erlaubt war. Selbst wenn der Verlag alle Verwertungsrechte gehabt hätte, hätte er den Namen nennen müssen. Platzmangel im Layout ist kein Rechtfertigungsgrund.
 
-**Der Beschnitt** ist an § 14 UrhG zu messen. Hier ist eine **Abwägung** nötig: Nicht jede Aenderung ist eine Entstellung. Entscheidend ist, ob der geistig-ästhetische Gesamteindruck beeinträchtigt wird und ob berechtigte Interessen der Urheberin gefährdet sind. Ein Formatbeschnitt, der die Bildaussage zerstört, kann das erfüllen; eine geringfügige Randkorrektur eher nicht.
+**Der Beschnitt** ist an § 14 UrhG zu messen. Hier ist eine **Abwägung** nötig: Nicht jede Änderung ist eine Entstellung. Entscheidend ist, ob der geistig-ästhetische Gesamteindruck beeinträchtigt wird und ob berechtigte Interessen der Urheberin gefährdet sind. Ein Formatbeschnitt, der die Bildaussage zerstört, kann das erfüllen; eine geringfügige Randkorrektur eher nicht.
 
-**Die entscheidende Einsicht:** Die drei Anspruchsgruppen sind **kumulativ** zu prüfen. Eine erlaubte Nutzung sagt nichts darüber, ob die Persönlichkeitsrechte gewahrt sind — und umgekehrt. Wer in der Klausur nach der Lizenzprüfung aufhört, verliert die Hälfte der Punkte.
+**Die entscheidende Einsicht:** Die drei Anspruchsgruppen sind **kumulativ** zu prüfen. Eine erlaubte Nutzung sagt nichts darüber, ob die Persönlichkeitsrechte gewahrt sind, und umgekehrt. Wer in der Klausur nach der Lizenzprüfung aufhört, verliert die Hälfte der Punkte.
 :::
 :::
 
@@ -191,7 +191,7 @@ Ein Verlag hat alle Verwertungsrechte an einem Text erworben und veröffentlicht
 
 # Zusammenfassung und Begriffssicherung
 
-Das Urheberrecht hat eine **Doppelstruktur**. Nach § 11 UrhG schützt es den Urheber zugleich in seinen geistigen und persönlichen Beziehungen zum Werk **und** sichert die Verwertung. Beide Stränge sind nach der **monistischen Theorie** untrennbar — deshalb ist das Urheberrecht als Ganzes nicht übertragbar, sondern nur vererblich.
+Das Urheberrecht hat eine **Doppelstruktur**. Nach § 11 UrhG schützt es den Urheber zugleich in seinen geistigen und persönlichen Beziehungen zum Werk **und** sichert die Verwertung. Beide Stränge sind nach der **monistischen Theorie** untrennbar. Deshalb ist das Urheberrecht als Ganzes nicht übertragbar, sondern nur vererblich.
 
 Die **Urheberpersönlichkeitsrechte** umfassen Veröffentlichung (§ 12), Anerkennung der Urheberschaft (§ 13) und Schutz vor Entstellung (§ 14 UrhG). Sie gelten unabhängig von der Lizenzlage.
 
@@ -214,5 +214,5 @@ Wann ist eine Wiedergabe "öffentlich"?
 
 ::: {.details}
 #### Ausblick auf Einheit 13
-Das Urheberrecht gibt seinem Inhaber viel. Die nächste Einheit zeigt die Gegenbewegung: **Schranken** — gesetzliche Erlaubnisse, die Nutzungen ohne Zustimmung gestatten, von der Privatkopie über das Zitat bis zum Text und Data Mining, an dem das KI-Training hängt.
+Das Urheberrecht gibt seinem Inhaber viel. Die nächste Einheit zeigt die Gegenbewegung: **Schranken**, also gesetzliche Erlaubnisse, die Nutzungen ohne Zustimmung gestatten, von der Privatkopie über das Zitat bis zum Text und Data Mining, an dem das KI-Training hängt.
 :::

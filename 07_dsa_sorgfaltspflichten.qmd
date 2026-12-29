@@ -42,17 +42,17 @@ Alle drei speichern Inhalte, die Nutzer hochladen. Alle drei sind damit Hosting-
 
 Müssen alle drei dasselbe leisten? Eine Risikobewertung durchführen? Ein internes Beschwerdeverfahren vorhalten? Externe Audits bezahlen?
 
-Die Antwort lautet dreimal verschieden — und das System dahinter ist der Gegenstand dieser Einheit.
+Die Antwort lautet dreimal verschieden. Das System dahinter ist der Gegenstand dieser Einheit.
 
 # Der gestufte Ansatz der Sorgfaltspflichten
 
 Der [Digital Services Act (DSA)](https://eur-lex.europa.eu/eli/reg/2022/2065/oj/deu) verfolgt keinen "One-Size-Fits-All"-Ansatz, sondern ein risikobasiertes, kumulatives Modell. Die Logik dahinter ist bestechend simpel: Je größer die gesellschaftliche Hebelwirkung eines Dienstes ist, desto engmaschiger soll das Netz der Sorgfaltspflichten geknüpft sein, die der Diensteanbieter erfüllen muss, um die Gesellschaft vor negativen Auswirkungen des Dienstes zu schützen.
 
 ::: {.flip-card}
-#### Kumulativ — was das bedeutet
+#### Kumulativ: was das bedeutet
 Die vier Stufen bauen **aufeinander auf**. Eine sehr große Plattform erfüllt nicht nur die Pflichten der Stufe 4, sondern **alle** Pflichten der Stufen 1 bis 4.
 
-Umgekehrt gilt: Ein reiner Durchleitungsdienst schuldet nur die Grundpflichten der Stufe 1 — eine Beschwerdestelle für Löschentscheidungen braucht er nicht, weil er gar nichts löscht.
+Umgekehrt gilt: Ein reiner Durchleitungsdienst schuldet nur die Grundpflichten der Stufe 1. Eine Beschwerdestelle für Löschentscheidungen braucht er nicht, weil er gar nichts löscht.
 
 **Prüfungstechnisch** heißt das: Bestimmen Sie zuerst die Einstufung, dann addieren Sie die Pflichten von unten nach oben.
 :::
@@ -96,42 +96,42 @@ Das Verfahren von *Notice and Action* gemäß Art. 16 DSA ersetzt das alte, eher
 Plattformen (z.B. soziale Netzwerke) unterliegen aufgrund ihrer Multiplikatorrolle weitreichenderen Pflichten (Ausnahme: Art. 19 DSA für kleine Unternehmen).
 
 *   **Beschwerdemanagement (Art. 20 DSA):** Ein internes System muss gegen Fehlentscheidungen bei Löschungen schützen.
-*   **Trusted Flaggers (Art. 22 DSA):** Meldungen von zertifizierten Vertrauenspersonen oder -organisationen genießen Vorrang.
+*   **Trusted Flaggers (Art. 22 DSA):** Meldungen vertrauenswürdiger Hinweisgeber werden in deren Fachgebiet vorrangig bearbeitet. Den Status erhalten nur Stellen, nicht Einzelpersonen, und zwar vom Koordinator für digitale Dienste.
 *   **Schutz vor Missbrauch (Art. 23 DSA):** "Wiederholungstäter" müssen nach Vorwarnung gesperrt werden.
 *   **Dark Patterns-Verbot (Art. 25 DSA):** Die Benutzeroberfläche darf Nutzer nicht manipulieren.
 
 ::: {.details}
-#### Die Ausnahme für Kleine — und warum es sie gibt
+#### Die Ausnahme für Kleine und warum es sie gibt
 Nach Art. 19 DSA sind **Kleinst- und Kleinunternehmen** von den Pflichten der Stufe 3 befreit. Das ist keine Nachlässigkeit, sondern Verhältnismäßigkeit: Ein internes Beschwerdemanagement mit menschlicher Prüfung kostet Geld, das ein Forum mit drei ehrenamtlichen Moderatoren nicht hat.
 
-Die Befreiung hat allerdings eine Grenze: Sie entfällt, sobald der Dienst als sehr große Plattform benannt wird — was bei einem Kleinstunternehmen praktisch ausgeschlossen ist.
+Die Befreiung hat allerdings eine Grenze: Sie entfällt, sobald der Dienst als sehr große Plattform benannt wird, was bei einem Kleinstunternehmen praktisch ausgeschlossen ist.
 
 **Für den Eingangsfall heißt das:** Das Modellbau-Forum schuldet die Pflichten der Stufen 1 und 2, aber nicht die der Stufe 3.
 :::
 
 ::: {.details}
 #### Was sind Dark Patterns?
-Gemäß Art. 25 DSA dürfen Plattformen ihre Interfaces nicht so gestalten, dass die Entscheidungsfreiheit der Nutzer beeinträchtigt wird – etwa durch verwirrende Menüführungen bei Kündigungen oder die optische Bevorzugung von datenschutzunfreundlichen Einstellungen.
+Gemäß Art. 25 DSA dürfen Plattformen ihre Interfaces nicht so gestalten, dass die Entscheidungsfreiheit der Nutzer beeinträchtigt wird, etwa durch verwirrende Menüführungen bei Kündigungen oder die optische Bevorzugung von datenschutzunfreundlichen Einstellungen.
 :::
 
 ## Stufe 4: Sehr große Plattformen (VLOPs / VLOSEs)
 
-Dienste mit **durchschnittlich mindestens 45 Millionen monatlich aktiven Nutzern** in der Union (Art. 33 Abs. 1 DSA) gelten als systemisch relevant. Wichtig: Die Schwelle wirkt nicht automatisch – konstitutiv ist die **Benennung durch die Kommission**. Erst sie macht einen Dienst zur VLOP bzw. VLOSE und begründet die direkte Kommissionsaufsicht.
+Dienste mit **durchschnittlich mindestens 45 Millionen monatlich aktiven Nutzern** in der Union (Art. 33 Abs. 1 DSA) gelten als systemisch relevant. Wichtig: Die Schwelle wirkt nicht automatisch. Konstitutiv ist die **Benennung durch die Kommission**. Erst sie macht einen Dienst zur VLOP bzw. VLOSE und begründet die direkte Kommissionsaufsicht.
 
 Sie müssen systemische Risiken (Desinformation, Grundrechtsverletzungen) bewerten und durch unabhängige Audits prüfen lassen.
 
 ::: {.flip-card}
 #### Systemisches Risiko
-Risiken, die sich aus Gestaltung, Funktionsweise oder Nutzung eines sehr großen Dienstes für die Gesellschaft ergeben — etwa für die Verbreitung rechtswidriger Inhalte, für Grundrechte, für gesellschaftliche Debatte und Wahlprozesse oder für den Schutz Minderjähriger.
+Risiken, die sich aus Gestaltung, Funktionsweise oder Nutzung eines sehr großen Dienstes für die Gesellschaft ergeben, etwa für die Verbreitung rechtswidriger Inhalte, für Grundrechte, für gesellschaftliche Debatte und Wahlprozesse oder für den Schutz Minderjähriger.
 
-Das Besondere: Hier haftet niemand für einen *einzelnen* Inhalt. Reguliert wird das **System** — seine Empfehlungsalgorithmen, seine Anreizstrukturen, seine Moderationsarchitektur.
+Das Besondere: Hier haftet niemand für einen *einzelnen* Inhalt. Reguliert wird das **System** mit seinen Empfehlungsalgorithmen, seinen Anreizstrukturen und seiner Moderationsarchitektur.
 :::
 
 ::: {.details}
 #### Der Paradigmenwechsel auf Stufe 4
 Die Stufen 1 bis 3 arbeiten inhaltsbezogen: Es geht um einzelne Beiträge, Meldungen, Löschungen. Stufe 4 wechselt die Perspektive vollständig.
 
-Eine sehr große Plattform muss **jährlich** die systemischen Risiken ihres Dienstes bewerten (Art. 34 DSA) und **angemessene Minderungsmaßnahmen** ergreifen (Art. 35 DSA) — etwa die Anpassung von Empfehlungssystemen oder der Moderationsprozesse. Hinzu kommen unabhängige Prüfungen, Datenzugang für Forschende und die direkte Aufsicht der Kommission.
+Eine sehr große Plattform muss **jährlich** die systemischen Risiken ihres Dienstes bewerten (Art. 34 DSA) und **angemessene Minderungsmaßnahmen** ergreifen (Art. 35 DSA), etwa die Anpassung von Empfehlungssystemen oder der Moderationsprozesse. Hinzu kommen unabhängige Prüfungen, Datenzugang für Forschende und die direkte Aufsicht der Kommission.
 
 Das ist nicht mehr Haftungsrecht, sondern **Risikoregulierung** nach dem Vorbild der Finanz- oder Produktaufsicht. Sie werden demselben Denkmuster im AI Act wiederbegegnen (Einheit 10).
 :::
@@ -141,11 +141,11 @@ Das ist nicht mehr Haftungsrecht, sondern **Risikoregulierung** nach dem Vorbild
 Ordnen Sie zu.
 
 ::: {.solution}
-**Das Modellbau-Forum** (Einzelperson, 400 Mitglieder): Vermittlungsdienst und Hosting-Dienst — also **Stufen 1 und 2**. Kontaktstelle, transparente AGB, Meldeverfahren, Begründung bei Löschung. Von Stufe 3 ist es nach Art. 19 DSA als Kleinstunternehmen **befreit**. Transparenzberichte schuldet es ebenfalls nicht.
+**Das Modellbau-Forum** (Einzelperson, 400 Mitglieder): Vermittlungsdienst und Hosting-Dienst, also **Stufen 1 und 2**. Kontaktstelle, transparente AGB, Meldeverfahren, Begründung bei Löschung. Von Stufe 3 ist es nach Art. 19 DSA als Kleinstunternehmen **befreit**. Transparenzberichte schuldet es ebenfalls nicht.
 
 **Das Bewertungsportal** (2 Mio. Nutzer): Online-Plattform, aber weit unter der VLOP-Schwelle. Es schuldet die **Stufen 1 bis 3**: zusätzlich internes Beschwerdemanagement, Trusted-Flagger-Vorrang, Maßnahmen gegen Missbrauch, Dark-Patterns-Verbot.
 
-**Das soziale Netzwerk** (200 Mio. Nutzer): Überschreitet die Schwelle deutlich. **Wenn** die Kommission es benannt hat, schuldet es **alle vier Stufen** — zusätzlich jährliche Risikobewertung, Minderungsmaßnahmen, unabhängige Audits, Datenzugang für Forschung, und es untersteht der direkten Kommissionsaufsicht.
+**Das soziale Netzwerk** (200 Mio. Nutzer): Überschreitet die Schwelle deutlich. **Wenn** die Kommission es benannt hat, schuldet es **alle vier Stufen**, also zusätzlich jährliche Risikobewertung, Minderungsmaßnahmen, unabhängige Audits, Datenzugang für Forschung, und es untersteht der direkten Kommissionsaufsicht.
 
 **Der häufigste Fehler:** anzunehmen, die Benennung erfolge automatisch mit dem Überschreiten der Nutzerzahl. Sie ist ein **Beschluss** der Kommission; erst ab Zustellung laufen die Fristen.
 :::
@@ -161,9 +161,9 @@ Die Entscheidung einer Plattform zur Löschung ist kein rein privater Akt. Hier 
 #### Warum die Abwägung hier anders ausfällt als beim Hausrecht einer Gaststätte
 Ein Wirt darf grundsätzlich frei entscheiden, wen er bedient. Warum soll das bei einer Plattform anders sein?
 
-Weil die **Marktstellung** die Abwägung verschiebt. Je stärker ein Dienst die Bedingungen öffentlicher Kommunikation prägt — je weniger also Ausweichmöglichkeiten bestehen —, desto mehr wirkt die Meinungsfreiheit des Nutzers über die mittelbare Drittwirkung in das Vertragsverhältnis hinein.
+Weil die **Marktstellung** die Abwägung verschiebt. Je stärker ein Dienst die Bedingungen öffentlicher Kommunikation prägt (je weniger also Ausweichmöglichkeiten bestehen), desto mehr wirkt die Meinungsfreiheit des Nutzers über die mittelbare Drittwirkung in das Vertragsverhältnis hinein.
 
-Sie erkennen die Figur aus Einheit 2 wieder: Grundrechte gelten zwischen Privaten nicht unmittelbar, aber sie prägen die Auslegung der zivilrechtlichen Maßstäbe — hier der AGB-Kontrolle und der Rücksichtnahmepflichten aus dem Nutzungsvertrag.
+Sie erkennen die Figur aus Einheit 2 wieder: Grundrechte gelten zwischen Privaten nicht unmittelbar, aber sie prägen die Auslegung der zivilrechtlichen Maßstäbe, hier der AGB-Kontrolle und der Rücksichtnahmepflichten aus dem Nutzungsvertrag.
 
 **Die praktische Konsequenz:** Eine große Plattform muss ihre Löschregeln klarer fassen, verfahrensmäßig absichern und darf nicht willkürlich entscheiden. Ein kleines Nischenforum hat mehr Spielraum.
 :::
@@ -175,7 +175,7 @@ Ein Nutzer postet eine pointierte, aber rechtlich zulässige Kritik an einer pol
 ::: {.solution}
 Dank Art. 17 DSA (Begründungspflicht) und Art. 20 DSA (Beschwerdemanagement) kann der Nutzer nun prozessual gegen diese Entscheidung vorgehen. Ein zivilrechtlicher Anspruch auf Wiederherstellung besteht, wenn die Löschung unzulässig war (vertragswidrig nach dem Nutzungsvertrag).
 
-**Beachten Sie die Zweispurigkeit:** Der DSA gibt Ihnen **Verfahrensrechte** — Begründung, Beschwerde, außergerichtliche Streitbeilegung. Den **materiellen** Anspruch auf Wiederherstellung gibt er nicht; der folgt aus dem Nutzungsvertrag, ausgelegt im Licht der Grundrechte.
+**Beachten Sie die Zweispurigkeit:** Der DSA gibt Ihnen **Verfahrensrechte**: Begründung, Beschwerde, außergerichtliche Streitbeilegung. Den **materiellen** Anspruch auf Wiederherstellung gibt er nicht; der folgt aus dem Nutzungsvertrag, ausgelegt im Licht der Grundrechte.
 
 Prüfen Sie deshalb stets beides: das Verfahren nach dem DSA und den Anspruch nach nationalem Vertragsrecht.
 :::
@@ -188,7 +188,7 @@ In der Fallbearbeitung fungiert der DSA regelmäßig als entscheidender Weichens
 ## I. Vorprüfung der Verantwortlichkeit (DSA-Filter)
 
 1.  **Diensteanbieter-Eigenschaft:** Handelt es sich um einen Anbieter im Sinne des Art. 3 DSA?
-2.  **Dienste-Typ:** Liegt überhaupt ein **Vermittlungsdienst** vor (Art. 3 lit. g DSA)? Wenn ja: reine Durchleitung (Art. 4), Caching (Art. 5) oder Hosting (Art. 6)? Wer **eigene** Inhalte verbreitet, ist kein Vermittlungsdienst und haftet voll. **Vorsicht:** "Zu eigen machen" prüfen – es macht fremde Inhalte zu eigenen!
+2.  **Dienste-Typ:** Liegt überhaupt ein **Vermittlungsdienst** vor (Art. 3 lit. g DSA)? Wenn ja: reine Durchleitung (Art. 4), Caching (Art. 5) oder Hosting (Art. 6)? Wer **eigene** Inhalte verbreitet, ist kein Vermittlungsdienst und haftet voll. **Vorsicht:** "Zu eigen machen" prüfen, denn es macht fremde Inhalte zu eigenen!
 3.  **Haftungsprivilegierungen:** Greifen die Bedingungen (z.B. Art. 6 DSA für Hosting)? Wurde das Notice-and-Action-Verfahren korrekt durchgeführt?
 
 Und jetzt noch einmal als interaktiver Filter zum Durchklicken:
@@ -211,7 +211,7 @@ Beachten Sie [§ 7 Abs. 3 DDG](https://www.gesetze-im-internet.de/ddg/__7.html):
 
 Der DSA ordnet die Pflichten **gestuft und kumulativ**: Stufe 1 für alle Vermittlungsdienste, Stufe 2 zusätzlich für Hosting, Stufe 3 zusätzlich für Online-Plattformen (mit Befreiung für Kleinstunternehmen nach Art. 19), Stufe 4 zusätzlich für **VLOPs und VLOSEs**.
 
-Die vierte Stufe ist ein Bruch mit dem bisherigen Denken: Dort geht es nicht mehr um einzelne Inhalte, sondern um **systemische Risiken** des Dienstes als Ganzem — Risikobewertung, Minderungsmaßnahmen, Audits, Kommissionsaufsicht.
+Die vierte Stufe ist ein Bruch mit dem bisherigen Denken: Dort geht es nicht mehr um einzelne Inhalte, sondern um **systemische Risiken** des Dienstes als Ganzem. Dazu gehören Risikobewertung, Minderungsmaßnahmen, Audits und Kommissionsaufsicht.
 
 Das **digitale Hausrecht** besteht, ist aber nicht grenzenlos. Je stärker die Marktstellung, desto mehr prägen die Grundrechte der Nutzer über die mittelbare Drittwirkung die Auslegung des Nutzungsvertrags. Der DSA gibt dafür die **Verfahrensrechte**; der materielle Anspruch folgt aus dem nationalen Recht.
 

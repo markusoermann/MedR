@@ -34,17 +34,17 @@ format:
 
 # Ein Fall zum Einstieg
 
-Ein Mobilfunkanbieter wirbt mit einem Tarif, bei dem Musik-Streaming „nicht auf das Datenvolumen angerechnet" wird — allerdings nur bei Partnerdiensten. Wer einen kleineren, unabhängigen Streamingdienst nutzt, verbraucht sein Volumen wie gewohnt.
+Ein Mobilfunkanbieter wirbt mit einem Tarif, bei dem Musik-Streaming „nicht auf das Datenvolumen angerechnet" wird. Das gilt allerdings nur für Partnerdienste. Wer einen kleineren, unabhängigen Streamingdienst nutzt, verbraucht sein Volumen wie gewohnt.
 
 Für die Kundschaft klingt das nach einem Geschenk. Für den kleinen Anbieter ist es existenzbedrohend: Er kann nicht mitbieten, weil ihm die Verhandlungsmacht fehlt.
 
 Und für das Recht? Hier stoßen zwei Logiken aufeinander. Vertragsfreiheit und Innovationswettbewerb sprechen für solche Angebote. Das Prinzip, dass alle Datenpakete gleich zu behandeln sind, spricht dagegen.
 
-Diese Einheit erklärt, warum die zweite Logik gewinnt — und warum die Antwort darauf nicht im Medienrecht steht, sondern im Telekommunikationsrecht.
+Diese Einheit erklärt, warum die zweite Logik gewinnt und warum die Antwort darauf nicht im Medienrecht steht, sondern im Telekommunikationsrecht.
 
 # Einleitung: Die Autobahnen der Informationsgesellschaft
 
-Nun betrachten wir die Infrastruktur der digitalen Welt. Während wir uns bisher mit den Inhalten (Medienrecht) und den Plattformen (DSA/DMA) beschäftigt haben, blicken wir nun "unter den Asphalt". Das Telekommunikationsrecht regelt die "Datenautobahnen" – die Kabel, Funkwellen und Satellitenlinks –, ohne die kein TikTok-Video und keine E-Mail ihr Ziel erreichen würde.
+Nun betrachten wir die Infrastruktur der digitalen Welt. Bisher haben wir uns mit den Inhalten (Medienrecht) und den Plattformen (DSA/DMA) beschäftigt, jetzt blicken wir "unter den Asphalt". Das Telekommunikationsrecht regelt die "Datenautobahnen" (die Kabel, Funkwellen und Satellitenlinks), ohne die kein TikTok-Video und keine E-Mail ihr Ziel erreichen würde.
 
 # Grundlagen und Abgrenzung
 
@@ -67,7 +67,7 @@ Testen Sie Ihr Verständnis der Ebenentrennung:
 
 ::: {.details}
 #### Das Beispiel VoIP
-Bei Voice-over-IP (VoIP) – also Telefonie über das Internet – handelt es sich primär um einen Signaltransport. Daher fällt dieser Dienst in den Anwendungsbereich des TKG.
+Bei Voice-over-IP (VoIP), also Telefonie über das Internet, handelt es sich primär um einen Signaltransport. Daher fällt dieser Dienst in den Anwendungsbereich des TKG.
 :::
 
 ::: {.details}
@@ -76,14 +76,14 @@ Die Trennung „Technik hier, Inhalt dort" hat eine Grauzone, die Sie kennen sol
 
 Früher galt: Wer keine Signale überträgt, ist kein Telekommunikationsdienst. Der EuGH hat auf dieser Grundlage entschieden, dass **Gmail** kein Telekommunikationsdienst ist (Urt. v. 13.06.2019 – C-193/18), weil Google die Signalübertragung nicht selbst erbringt.
 
-Der **Europäische Kodex für elektronische Kommunikation** hat den Anwendungsbereich daraufhin neu zugeschnitten. Er führte die Kategorie der **nummernunabhängigen interpersonellen Telekommunikationsdienste** ein — Dienste, über die Menschen miteinander kommunizieren, ohne dass eine Rufnummer vergeben wird. Seit Dezember 2021 erfasst das TKG auf dieser Grundlage auch Messenger, E-Mail- und Videokonferenzdienste (§ 3 Nr. 24, 40, 61 TKG), sofern sie in der Regel gegen Entgelt erbracht werden.
+Der **Europäische Kodex für elektronische Kommunikation** hat den Anwendungsbereich daraufhin neu zugeschnitten. Er führte die Kategorie der **nummernunabhängigen interpersonellen Telekommunikationsdienste** ein. Gemeint sind Dienste, über die Menschen miteinander kommunizieren, ohne dass eine Rufnummer vergeben wird. Seit Dezember 2021 erfasst das TKG auf dieser Grundlage auch Messenger, E-Mail- und Videokonferenzdienste (§ 3 Nr. 24, 40, 61 TKG), sofern sie in der Regel gegen Entgelt erbracht werden.
 
-**Wichtig für die Prüfung:** Diese Dienste unterliegen **nicht** dem vollen TKG-Regime. Von der Meldepflicht sind sie etwa ausgenommen. Erfasst sind sie vor allem bei Vertraulichkeit, Sicherheit und Endnutzerrechten. Es handelt sich also um eine **partielle** Einbeziehung — nicht um eine Gleichstellung mit Netzbetreibern.
+**Wichtig für die Prüfung:** Diese Dienste unterliegen **nicht** dem vollen TKG-Regime. Von der Meldepflicht sind sie etwa ausgenommen. Erfasst sind sie vor allem bei Vertraulichkeit, Sicherheit und Endnutzerrechten. Es handelt sich also um eine **partielle** Einbeziehung, nicht um eine Gleichstellung mit Netzbetreibern.
 :::
 
 ::: {.case-study}
 #### Fall: Vier Dienste, zwei Regime
-Ordnen Sie zu — TKG (Technik) oder DDG/MStV (Inhalt)? Begründen Sie über die Frage, woran die Regelung anknüpft.
+Ordnen Sie zu: TKG (Technik) oder DDG/MStV (Inhalt)? Begründen Sie über die Frage, woran die Regelung anknüpft.
 
 1.  Ein Kabelnetzbetreiber, der Haushalte mit Internet versorgt.
 2.  Ein Messenger, über den Nutzer Nachrichten austauschen.
@@ -91,13 +91,13 @@ Ordnen Sie zu — TKG (Technik) oder DDG/MStV (Inhalt)? Begründen Sie über die
 4.  Ein Onlineshop.
 
 ::: {.solution}
-**Zu 1 — TKG.** Reine Signalübertragung. Der Betreiber interessiert sich nicht dafür, *was* übertragen wird. Klassischer Telekommunikationsdienst.
+**Zu 1: TKG.** Reine Signalübertragung. Der Betreiber interessiert sich nicht dafür, *was* übertragen wird. Klassischer Telekommunikationsdienst.
 
-**Zu 2 — TKG, aber nur teilweise.** Als nummernunabhängiger interpersoneller Telekommunikationsdienst unterfällt der Messenger dem TKG in den Bereichen Vertraulichkeit, Sicherheit und Endnutzerrechte — nicht aber der Marktregulierung. Die Grauzone aus der Box oben.
+**Zu 2: TKG, aber nur teilweise.** Als nummernunabhängiger interpersoneller Telekommunikationsdienst unterfällt der Messenger dem TKG in den Bereichen Vertraulichkeit, Sicherheit und Endnutzerrechte, nicht aber der Marktregulierung. Das ist die Grauzone aus der Box oben.
 
-**Zu 3 — Telemedium, also DDG/MStV.** Hier geht es um bereitgestellte **Inhalte**, nicht um Übertragung. Die Mediathek nutzt das Netz, sie betreibt es nicht.
+**Zu 3: Telemedium, also DDG/MStV.** Hier geht es um bereitgestellte **Inhalte**, nicht um Übertragung. Die Mediathek nutzt das Netz, sie betreibt es nicht.
 
-**Zu 4 — Telemedium.** Ein Shop überträgt keine Signale; er bietet Waren an. Das TKG interessiert ihn nur als Kunde seines eigenen Internetanschlusses.
+**Zu 4: Telemedium.** Ein Shop überträgt keine Signale; er bietet Waren an. Das TKG interessiert ihn nur als Kunde seines eigenen Internetanschlusses.
 
 **Die Prüffrage, die Sie mitnehmen sollten:** Knüpft die Regelung an die **Übertragung von Signalen** oder an die **Bereitstellung von Inhalten** an? Nicht: „Ist es digital?"
 :::
@@ -136,17 +136,17 @@ Eine Stellung, die es einem Unternehmen erlaubt, sich in beträchtlichem Umfang 
 
 Ein Eckpfeiler des freien Internets ist die **Netzneutralität**. Sie ist in der [Netzneutralitätsverordnung (VO (EU) 2015/2120)](https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32015R2120) verankert.
 
-Provider dürfen den Datenverkehr danach grundsätzlich nicht drosseln, blockieren oder bestimmte Datenpakete bevorzugen – egal ob die Daten von einem kleinen Blog oder von Netflix kommen. 
+Provider dürfen den Datenverkehr danach grundsätzlich nicht drosseln, blockieren oder bestimmte Datenpakete bevorzugen. Das gilt unabhängig davon, ob die Daten von einem kleinen Blog oder von Netflix kommen. 
 
-Das Prinzip der Netzneutralität besagt: "Alle Datenpakete müssen bei der Übertragung grundsätzlich gleichbehandelt werden." Man nennt dies auch den Best-Effort-Ansatz - der Provider soll sich redlich bemühen, alle Pakete gleich zu behandeln. 
+Das Prinzip der Netzneutralität besagt: "Alle Datenpakete müssen bei der Übertragung grundsätzlich gleichbehandelt werden." Man nennt dies auch den Best-Effort-Ansatz: Der Provider soll sich redlich bemühen, alle Pakete gleich zu behandeln. 
 
 Für Spezialdienste sieht die Netzneutralitätsverordnung Ausnahmen vor. So dürfen Provider beispielsweise für Dienste wie VoIP besondere Qualitäten garantieren, wenn dies technisch notwendig ist. Denn hier würde sonst der Dienst unter Umständen nicht funktionieren.
 
 ::: {.flip-card}
 #### Netzneutralität
-Der Grundsatz, dass Anbieter von Internetzugangsdiensten den gesamten Verkehr **gleich behandeln** müssen — ohne Diskriminierung, Beschränkung oder Beeinträchtigung, unabhängig von Absender, Empfänger, Inhalt, Anwendung, Dienst oder Endgerät.
+Der Grundsatz, dass Anbieter von Internetzugangsdiensten den gesamten Verkehr **gleich behandeln** müssen: ohne Diskriminierung, Beschränkung oder Beeinträchtigung, unabhängig von Absender, Empfänger, Inhalt, Anwendung, Dienst oder Endgerät.
 
-Zulässig bleibt ein **angemessenes Verkehrsmanagement**: Es muss transparent, nichtdiskriminierend und verhältnismäßig sein, darf sich nur an **technischen** Qualitätsanforderungen orientieren — und nicht an kommerziellen Erwägungen.
+Zulässig bleibt ein **angemessenes Verkehrsmanagement**: Es muss transparent, nichtdiskriminierend und verhältnismäßig sein, darf sich nur an **technischen** Qualitätsanforderungen orientieren, nicht an kommerziellen Erwägungen.
 :::
 
 ::: {.case-study}
@@ -158,9 +158,9 @@ Ist der Tarif zulässig, bei dem nur Partnerdienste nicht auf das Datenvolumen a
 
 **Warum die Ausnahme für Verkehrsmanagement nicht greift:** Die Differenzierung beruht hier nicht auf **technischen** Qualitätsanforderungen, sondern auf einer **kommerziellen** Partnerschaft. Genau diese Grenze zieht die Verordnung.
 
-**Warum es auch keine Spezialdienst-Ausnahme ist:** Spezialdienste setzen voraus, dass eine bestimmte Qualität technisch *erforderlich* ist, damit der Dienst überhaupt funktioniert — etwa bei Telemedizin oder Echtzeitanwendungen. Musikstreaming funktioniert auch im offenen Internet.
+**Warum es auch keine Spezialdienst-Ausnahme ist:** Spezialdienste setzen voraus, dass eine bestimmte Qualität technisch *erforderlich* ist, damit der Dienst überhaupt funktioniert, etwa bei Telemedizin oder Echtzeitanwendungen. Musikstreaming funktioniert auch im offenen Internet.
 
-**Die wettbewerbliche Pointe:** Zero Rating schadet nicht den Nutzern, sondern der **Marktstruktur**. Wer als kleiner Anbieter nicht in die Partnerschaft hineinkommt, hat einen strukturellen Nachteil, der nichts mit der Qualität seines Angebots zu tun hat. Netzneutralität schützt deshalb vor allem die **Innovationsoffenheit** des Netzes — die Möglichkeit, dass ein neuer Dienst ohne Erlaubnis irgendeines Netzbetreibers entstehen kann.
+**Die wettbewerbliche Pointe:** Zero Rating schadet nicht den Nutzern, sondern der **Marktstruktur**. Wer als kleiner Anbieter nicht in die Partnerschaft hineinkommt, hat einen strukturellen Nachteil, der nichts mit der Qualität seines Angebots zu tun hat. Netzneutralität schützt deshalb vor allem die **Innovationsoffenheit** des Netzes. Gemeint ist die Möglichkeit, dass ein neuer Dienst ohne Erlaubnis irgendeines Netzbetreibers entstehen kann.
 :::
 :::
 
@@ -179,9 +179,9 @@ Die Rechte der Endnutzer wurden durch die große TKG-Novelle 2021 massiv gestär
 
 ## Das Recht auf "schnelles" Internet
 
-Jeder Haushalt hat nun einen rechtlichen Anspruch auf eine **Telekommunikations-Grundversorgung mit Internet (Universaldienst)**, §§ 156 ff. TKG. Die konkreten Mindestwerte stehen nicht im Gesetz selbst, sondern in der **TK-Mindestversorgungsverordnung (TKMV)** – und die Bundesnetzagentur überprüft sie jährlich.
+Jeder Haushalt hat nun einen rechtlichen Anspruch auf eine **Telekommunikations-Grundversorgung mit Internet (Universaldienst)**, §§ 156 ff. TKG. Die konkreten Mindestwerte stehen nicht im Gesetz selbst, sondern in der **TK-Mindestversorgungsverordnung (TKMV)**. Die Bundesnetzagentur überprüft sie jährlich.
 
-> **Achtung, bewegliches Ziel:** Zum **31. Dezember 2024** wurden die Werte erstmals angehoben – von 10 auf **15 Mbit/s** im Download und von 1,7 auf **5 Mbit/s** im Upload. Prüfen Sie vor einer Klausur den aktuellen Stand bei der Bundesnetzagentur; Zahlen dieser Art altern schneller als Gesetzestexte.
+> **Achtung, bewegliches Ziel:** Zum **31. Dezember 2024** wurden die Werte erstmals angehoben: im Download von 10 auf **15 Mbit/s**, im Upload von 1,7 auf **5 Mbit/s**. Prüfen Sie vor einer Klausur den aktuellen Stand bei der Bundesnetzagentur; Zahlen dieser Art altern schneller als Gesetzestexte.
 
 ::: {.drag-exercise}
 Die Mindestwerte für den Universaldienst betragen aktuell im Download *15 Mbit/s*, im Upload *5 Mbit/s* und bei der Latenz maximal *150 Millisekunden*.
@@ -207,7 +207,7 @@ Hinter den technischen Signalen stehen menschliche Schicksale. Das Grundgesetz s
 
 ## Das Fernmeldegeheimnis
 
-Schutzgegenstand des Fernmeldegeheimnisses ist nicht nur, **was** gesagt wird (Inhalt), sondern auch **wer** mit **wem** und **wann** (Verkehrsdaten). Einfachgesetzlich konkretisiert wird dies im **TDDDG** ([Telekommunikation-Digitale-Dienste-Datenschutz-Gesetz](https://www.gesetze-im-internet.de/ttdsg/)), das 2024 aus dem früheren TTDSG hervorgegangen ist – der Name wechselte mit, der Inhalt im Kern nicht.
+Schutzgegenstand des Fernmeldegeheimnisses ist nicht nur, **was** gesagt wird (Inhalt), sondern auch **wer** mit **wem** und **wann** (Verkehrsdaten). Einfachgesetzlich konkretisiert wird dies im **TDDDG** ([Telekommunikation-Digitale-Dienste-Datenschutz-Gesetz](https://www.gesetze-im-internet.de/ttdsg/)), das 2024 aus dem früheren TTDSG hervorgegangen ist. Dabei wechselte der Name, der Inhalt im Kern nicht.
 
 ::: {.flip-card}
 #### Inhaltsdaten und Verkehrsdaten
@@ -225,15 +225,15 @@ Prüfen Sie jeweils, ob der Schutzbereich des Art. 10 GG eröffnet ist.
 3.  Ein Arbeitgeber wertet aus, welche Websites seine Beschäftigten über das Firmennetz aufgerufen haben.
 
 ::: {.solution}
-**Zu 1 — Schutzbereich nicht eröffnet.** Art. 10 GG schützt die Kommunikation **während des Übertragungsvorgangs**. Ist die Nachricht beim Empfänger angekommen und dort gespeichert, endet der spezifische Schutz des Fernmeldegeheimnisses. Es greift dann das **Allgemeine Persönlichkeitsrecht** in seiner Ausprägung als Recht auf informationelle Selbstbestimmung — und je nach Konstellation die Unverletzlichkeit der Wohnung.
+**Zu 1: Schutzbereich nicht eröffnet.** Art. 10 GG schützt die Kommunikation **während des Übertragungsvorgangs**. Ist die Nachricht beim Empfänger angekommen und dort gespeichert, endet der spezifische Schutz des Fernmeldegeheimnisses. Es greift dann das **Allgemeine Persönlichkeitsrecht** in seiner Ausprägung als Recht auf informationelle Selbstbestimmung, je nach Konstellation auch die Unverletzlichkeit der Wohnung.
 
-Das klingt spitzfindig, hat aber einen Grund: Art. 10 GG schützt gegen die **spezifische Gefahr der Übertragung** — dass ein Dritter unterwegs mithört. Diese Gefahr besteht nach Zustellung nicht mehr.
+Das klingt spitzfindig, hat aber einen Grund: Art. 10 GG schützt gegen die **spezifische Gefahr der Übertragung**: dass ein Dritter unterwegs mithört. Diese Gefahr besteht nach Zustellung nicht mehr.
 
-**Zu 2 — Schutzbereich eröffnet.** Der Klassiker: Zugriff auf laufende Telekommunikation. Rechtfertigung nur durch Gesetz und unter engen Voraussetzungen.
+**Zu 2: Schutzbereich eröffnet.** Der Klassiker: Zugriff auf laufende Telekommunikation. Rechtfertigung nur durch Gesetz und unter engen Voraussetzungen.
 
-**Zu 3 — kommt auf die Erlaubnis an.** Ist die Privatnutzung gestattet, wird der Arbeitgeber nach verbreiteter Ansicht wie ein Diensteanbieter behandelt und ist an das Fernmeldegeheimnis gebunden. Ist sie untersagt, richtet sich die Zulässigkeit nach dem Beschäftigtendatenschutz.
+**Zu 3: kommt auf die Erlaubnis an.** Ist die Privatnutzung gestattet, wird der Arbeitgeber nach verbreiteter Ansicht wie ein Diensteanbieter behandelt und ist an das Fernmeldegeheimnis gebunden. Ist sie untersagt, richtet sich die Zulässigkeit nach dem Beschäftigtendatenschutz.
 
-**Die Lehre:** Prüfen Sie bei Art. 10 GG immer zuerst die **Phase** — läuft die Übertragung noch, oder ist sie abgeschlossen? Davon hängt ab, welches Grundrecht Sie prüfen.
+**Die Lehre:** Prüfen Sie bei Art. 10 GG immer zuerst die **Phase**: Läuft die Übertragung noch, oder ist sie abgeschlossen? Davon hängt ab, welches Grundrecht Sie prüfen.
 :::
 :::
 
@@ -243,9 +243,9 @@ Darf der Staat verlangen, dass alle Verkehrsdaten pauschal für Monate gespeiche
 
 **Die Linie:** Eine **anlasslose, flächendeckende** Speicherung aller Verkehrs- und Standortdaten ist nach ständiger Rechtsprechung des EuGH unionsrechtswidrig; eine Ausnahme gilt für befristete Anordnungen bei einer ernsten Bedrohung der nationalen Sicherheit. Das BVerfG hat 2010 dagegen eine anlasslose Speicherung von Verkehrsdaten nicht für schlechthin mit Art. 10 GG unvereinbar gehalten, sie aber an strenge Voraussetzungen geknüpft (Urt. v. 02.03.2010 – 1 BvR 256/08). Unionsrechtlich zulässig sind vor allem eng begrenzte Instrumente: eine gezielte Speicherung bei konkreter Gefahrenlage, eine geografisch begrenzte Speicherung oder das **Quick Freeze**-Verfahren, bei dem Daten erst ab einem konkreten Anlass eingefroren werden.
 
-**Die Ausnahme, die Sie kennen sollten:** Für **IP-Adressen** hat der EuGH die Linie 2024 gelockert. In *La Quadrature du Net II* (Urt. v. 30.04.2024 – C-470/21, ECLI:EU:C:2024:370) ging es um das französische Verfahren gegen Urheberrechtsverletzungen im Netz. Der Gerichtshof entschied: Eine allgemeine und unterschiedslose Speicherung von **IP-Adressen** ist nicht zwangsläufig ein *schwerer* Grundrechtseingriff – sie kann zulässig sein, wenn die Datenkategorien strikt voneinander getrennt bleiben, sodass sich kein Persönlichkeitsprofil ergibt.
+**Die Ausnahme, die Sie kennen sollten:** Für **IP-Adressen** hat der EuGH die Linie 2024 gelockert. In *La Quadrature du Net II* (Urt. v. 30.04.2024 – C-470/21, ECLI:EU:C:2024:370) ging es um das französische Verfahren gegen Urheberrechtsverletzungen im Netz. Der Gerichtshof entschied: Eine allgemeine und unterschiedslose Speicherung von **IP-Adressen** ist nicht zwangsläufig ein *schwerer* Grundrechtseingriff. Sie kann zulässig sein, wenn die Datenkategorien strikt voneinander getrennt bleiben, sodass sich kein Persönlichkeitsprofil ergibt.
 
-Bemerkenswert daran ist der Anlass: Der EuGH lässt den Zugriff hier auch **unterhalb der Schwelle schwerer Kriminalität** zu – nämlich zur Verfolgung von Urheberrechtsverletzungen. Damit schlägt diese Einheit eine Brücke zum dritten Teil des Kurses.
+Bemerkenswert daran ist der Anlass: Der EuGH lässt den Zugriff hier auch **unterhalb der Schwelle schwerer Kriminalität** zu, nämlich zur Verfolgung von Urheberrechtsverletzungen. Damit schlägt diese Einheit eine Brücke zum dritten Teil des Kurses.
 
 > **Für die Klausur:** Argumentieren Sie nie pauschal "Vorratsdatenspeicherung ist verboten". Differenzieren Sie nach **Datenart** (IP-Adresse vs. Standortdaten), **Anlass** (anlasslos vs. gefahrbezogen) und **Zweck** (schwere Kriminalität vs. allgemeine Strafverfolgung).
 
@@ -262,9 +262,9 @@ Ein Nutzer bemerkt über Wochen, dass sein 100-Mbit-Anschluss am Abend nur 15 Mb
 
 # Zusammenfassung und Begriffssicherung
 
-Das Telekommunikationsrecht regelt den **Transport**, nicht die **Fracht**. Diese Trennung ist zugleich die föderale Grenze: Der Bund ist für Telekommunikation zuständig (Art. 73 Abs. 1 Nr. 7 GG), die Länder für Inhalte. An den Rändern verschwimmt sie — Messenger und E-Mail sind seit 2021 **teilweise** ins TKG einbezogen.
+Das Telekommunikationsrecht regelt den **Transport**, nicht die **Fracht**. Diese Trennung ist zugleich die föderale Grenze: Der Bund ist für Telekommunikation zuständig (Art. 73 Abs. 1 Nr. 7 GG), die Länder für Inhalte. An den Rändern verschwimmt sie: Messenger und E-Mail sind seit 2021 **teilweise** ins TKG einbezogen.
 
-Historisch führte der Weg vom **Staatsmonopol** über die Liberalisierung zur **asymmetrischen Regulierung**: Nur wer beträchtliche Marktmacht hat, trägt besondere Pflichten — Zugang, Entgeltgenehmigung, Diskriminierungsverbot.
+Historisch führte der Weg vom **Staatsmonopol** über die Liberalisierung zur **asymmetrischen Regulierung**: Nur wer beträchtliche Marktmacht hat, trägt besondere Pflichten: Zugang, Entgeltgenehmigung, Diskriminierungsverbot.
 
 Die **Netzneutralität** verlangt Gleichbehandlung aller Datenpakete. Verkehrsmanagement bleibt zulässig, aber nur aus **technischen**, nicht aus kommerziellen Gründen. Der **Universaldienst** sichert einen Mindeststandard, dessen Werte die Bundesnetzagentur fortlaufend anpasst.
 
@@ -281,7 +281,7 @@ Wenn Sie jeden dieser Begriffe in einem Satz erklären können, haben Sie die Ei
 Warum unterliegt die Telekom einer strengeren Regulierung als ihre Wettbewerber?
 
 - Weil sie der größte Anbieter ist.
-- **Weil sie als Ex-Monopolistin über die „letzte Meile" verfügt und damit beträchtliche Marktmacht hat — die Regulierung ist asymmetrisch, nicht größenbezogen.**
+- **Weil sie als Ex-Monopolistin über die „letzte Meile" verfügt und damit beträchtliche Marktmacht hat. Die Regulierung ist asymmetrisch, nicht größenbezogen.**
 - Weil sie früher staatlich war.
 - Weil das TKG sie namentlich nennt.
 :::

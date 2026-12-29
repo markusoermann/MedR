@@ -128,14 +128,14 @@
             "Staatliche Aufsicht (Landesmedienanstalt)",
             "Regulierte Selbstregulierung",
             "Reine Selbstregulierung",
-            "Keine Medienaufsicht – allgemeines Recht"
+            "Keine Medienaufsicht, sondern allgemeines Recht"
         ];
 
         const CASES = [
             {
                 text: "Ein bundesweiter Privatsender beantragt eine Zulassung für ein neues Programm.",
                 answer: 0,
-                why: "Zulassung und Aufsicht über bundesweiten privaten Rundfunk liegen bei der <strong>ZAK</strong>, einem gemeinsamen Organ der Landesmedienanstalten. Klassische staatliche – wenn auch staatsfern organisierte – Aufsicht."
+                why: "Zulassung und Aufsicht über bundesweiten privaten Rundfunk liegen bei der <strong>ZAK</strong>, einem gemeinsamen Organ der Landesmedienanstalten. Klassische staatliche, wenn auch staatsfern organisierte Aufsicht."
             },
             {
                 text: "Ein Computerspiel soll ein Alterskennzeichen erhalten, bevor es im Handel verkauft werden darf.",
@@ -145,7 +145,7 @@
             {
                 text: "Eine Leserin beschwert sich über eine reportagehafte Schlagzeile in einer überregionalen Tageszeitung.",
                 answer: 2,
-                why: "Zuständig ist der <strong>Deutsche Presserat</strong> auf Grundlage des Pressekodex. Schärfste Sanktion ist die <strong>Rüge</strong> – ohne Vollstreckung. Eine staatliche Presseaufsicht gibt es aus gutem Grund nicht."
+                why: "Zuständig ist der <strong>Deutsche Presserat</strong> auf Grundlage des Pressekodex. Schärfste Sanktion ist die <strong>Rüge</strong>, für die es keine Vollstreckung gibt. Eine staatliche Presseaufsicht gibt es aus gutem Grund nicht."
             },
             {
                 text: "Eine Suchmaschine soll offenlegen, nach welchen Kriterien sie journalistische Inhalte sortiert.",
@@ -155,12 +155,12 @@
             {
                 text: "Ein Mobilfunkanbieter drosselt den Datenverkehr eines Streamingdienstes.",
                 answer: 3,
-                why: "Das ist <strong>keine</strong> Medienaufsicht. Netzneutralität ist Telekommunikationsrecht – zuständig ist die <strong>Bundesnetzagentur</strong>. Erinnern Sie sich an die Faustformel: Der Bund regelt das Rohr, die Länder regeln, was hindurchfließt."
+                why: "Das ist <strong>keine</strong> Medienaufsicht. Netzneutralität ist Telekommunikationsrecht; zuständig ist die <strong>Bundesnetzagentur</strong>. Erinnern Sie sich an die Faustformel: Der Bund regelt das Rohr, die Länder regeln, was hindurchfließt."
             },
             {
                 text: "Ein Medienkonzern will einen weiteren Fernsehsender übernehmen; es droht zu viel Meinungsmacht.",
                 answer: 0,
-                why: "Die <strong>KEK</strong> prüft die Konzentration im Medienbereich – eigenständig <em>neben</em> der kartellrechtlichen Fusionskontrolle des Bundeskartellamts. Zwei Prüfungen, zwei Maßstäbe: Meinungsmacht und Marktmacht."
+                why: "Die <strong>KEK</strong> prüft die Konzentration im Medienbereich, und zwar eigenständig <em>neben</em> der kartellrechtlichen Fusionskontrolle des Bundeskartellamts. Zwei Prüfungen, zwei Maßstäbe: Meinungsmacht und Marktmacht."
             }
         ];
 
@@ -214,7 +214,7 @@
                 $case.innerHTML = `<strong>${score} von ${CASES.length}</strong> Zuordnungen richtig.` +
                     (score === CASES.length
                         ? ' Sie unterscheiden die Aufsichtsmodelle sicher.'
-                        : ' Prüfen Sie noch einmal, wer jeweils entscheidet – und wer nur anerkennt.');
+                        : ' Prüfen Sie noch einmal, wer jeweils entscheidet und wer nur anerkennt.');
                 $opts.innerHTML = '';
                 $exp.className = 'explain';
                 $next.textContent = 'Neu starten';

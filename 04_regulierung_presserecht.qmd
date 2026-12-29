@@ -36,19 +36,19 @@ format:
 
 Ein privater Fernsehsender zeigt um 20:15 Uhr einen Spielfilm mit drastischen Gewaltszenen. Eine Zuschauerin beschwert sich. Wer ist zuständig?
 
-Die naheliegende Antwort wäre: das Bundesministerium für Kultur und Medien. Sie ist falsch. Es gibt in Deutschland **keine Bundesbehörde**, die über Medieninhalte wacht — und das ist kein Versehen, sondern Verfassungsrecht.
+Die naheliegende Antwort wäre: der Beauftragte der Bundesregierung für Kultur und Medien. Sie ist falsch. Es gibt in Deutschland **keine Bundesbehörde**, die den Rundfunk beaufsichtigt, und das ist kein Versehen, sondern Verfassungsrecht.
 
 Zuständig ist vielmehr eine Landesmedienanstalt, genauer: ein Organ, in dem alle Landesmedienanstalten gemeinsam entscheiden. Und bevor es überhaupt so weit kommt, hat möglicherweise schon eine **private** Einrichtung über die Sendezeit entschieden, deren Votum die Aufsicht bindet.
 
-Warum diese verschlungene Konstruktion? Die Antwort heißt **Staatsferne** — und sie erklärt fast alles, was in dieser Einheit folgt.
+Warum diese verschlungene Konstruktion? Die Antwort heißt **Staatsferne**. Sie erklärt fast alles, was in dieser Einheit folgt.
 
 # Aufsicht, Regulierung und Selbstregulierung
 
-Wer regelt die Medien? In Deutschland ist die Antwort – wie so oft – föderal und kompliziert. Es ist ein Mehrebenensystem, das sicherstellen soll, dass niemand zu viel Macht über die Inhalte der Medien bekommt.
+Wer regelt die Medien? In Deutschland ist die Antwort wie so oft föderal und kompliziert. Es ist ein Mehrebenensystem, das sicherstellen soll, dass niemand zu viel Macht über die Inhalte der Medien bekommt.
 
 ## Warum der Staat sich zurückhält
 
-Das Gebot der Staatsferne ist keine Höflichkeitsregel, sondern folgt aus Art. 5 Abs. 1 Satz 2 GG. Die Überlegung dahinter ist einfach und bitter erlernt: Wer die Medien kontrolliert, kontrolliert die Meinungsbildung — und wer die Meinungsbildung kontrolliert, kann demokratische Kontrolle aushebeln. Eine Regierung, die über Sendelizenzen entscheidet, entscheidet mittelbar darüber, wer über sie berichtet.
+Das Gebot der Staatsferne ist keine Höflichkeitsregel, sondern folgt aus Art. 5 Abs. 1 Satz 2 GG. Die Überlegung dahinter ist einfach und bitter erlernt: Wer die Medien kontrolliert, kontrolliert die Meinungsbildung, und wer die Meinungsbildung kontrolliert, kann demokratische Kontrolle aushebeln. Eine Regierung, die über Sendelizenzen entscheidet, entscheidet mittelbar darüber, wer über sie berichtet.
 
 ::: {.flip-card}
 #### Staatsferne
@@ -76,7 +76,7 @@ Für bundesweite Themen gibt es spezialisierte gemeinsame Kommissionen dieser La
 #### Die Logik hinter den Kommissionen
 Warum entscheiden nicht die vierzehn Anstalten jeweils für sich? Weil bundesweite Angebote sonst vierzehn verschiedene Bewertungen erhalten könnten. Ein Sender, der in ganz Deutschland ausstrahlt, bräuchte dann vierzehn Genehmigungen und müsste vierzehn Aufsichtsmaßstäbe erfüllen.
 
-Die Kommissionen lösen das: Sie sind **Organe aller Landesmedienanstalten**, ihre Entscheidung gilt bundesweit und wird von der jeweils örtlich zuständigen Anstalt nur noch vollzogen. Föderalismus mit zentraler Entscheidung — ein Konstruktionsprinzip, das Ihnen im Medienrecht öfter begegnet.
+Die Kommissionen lösen das: Sie sind **Organe aller Landesmedienanstalten**, ihre Entscheidung gilt bundesweit und wird von der jeweils örtlich zuständigen Anstalt nur noch vollzogen. Föderalismus mit zentraler Entscheidung ist ein Konstruktionsprinzip, das Ihnen im Medienrecht öfter begegnet.
 :::
 
 ## Selbstregulierung und regulierte Selbstregulierung
@@ -89,7 +89,7 @@ Warum regulieren sich Medien oft selbst? Weil staatliche Regulierung und Aufsich
 
 ::: {.flip-card}
 #### Regulierte Selbstregulierung
-Ein Modell, bei dem der Staat die Ziele und den Rahmen vorgibt, die konkrete Prüfung aber **anerkannten privaten Einrichtungen** überlässt. Deren Entscheidungen binden die staatliche Aufsicht, solange sie sich im Rahmen des Beurteilungsspielraums halten. Der Staat behält die Anerkennung — und kann sie entziehen.
+Ein Modell, bei dem der Staat die Ziele und den Rahmen vorgibt, die konkrete Prüfung aber **anerkannten privaten Einrichtungen** überlässt. Deren Entscheidungen binden die staatliche Aufsicht, solange sie sich im Rahmen des Beurteilungsspielraums halten. Der Staat behält die Anerkennung und kann sie entziehen.
 :::
 
 ::: {.details}
@@ -111,11 +111,11 @@ Ordnen Sie zu, welches Regulierungsmodell jeweils greift und welche Folgen eine 
 2.  Ein Zuschauer beschwert sich über die Sendezeit eines Films, den die FSF zuvor für diese Zeitschiene freigegeben hatte.
 
 ::: {.solution}
-**Zu 1 — reine Selbstregulierung.** Der Presserat kann eine **Rüge** aussprechen, mehr nicht. Es gibt keine Geldbuße, keine Untersagung, keine Vollstreckung. Die einzige Sanktion ist die Veröffentlichung der Rüge und der Reputationsschaden — und selbst der Abdruck erfolgt freiwillig.
+**Zu 1: reine Selbstregulierung.** Der Presserat kann eine **Rüge** aussprechen, mehr nicht. Es gibt keine Geldbuße, keine Untersagung, keine Vollstreckung. Die einzige Sanktion ist die Veröffentlichung der Rüge und der Reputationsschaden, und selbst der Abdruck erfolgt freiwillig.
 
 Das klingt zahnlos, hat aber einen Vorzug: Weil der Presserat keine Hoheitsgewalt ausübt, berührt er die Pressefreiheit nicht. Eine staatliche Presseaufsicht wäre verfassungsrechtlich kaum vorstellbar.
 
-**Zu 2 — regulierte Selbstregulierung.** Hier wird es interessant: Hat die anerkannte Einrichtung (FSF) im Rahmen ihres **Beurteilungsspielraums** entschieden, ist die KJM daran **gebunden**. Sie darf nicht einfach ihre eigene Bewertung an die Stelle setzen.
+**Zu 2: regulierte Selbstregulierung.** Hier wird es interessant: Hat die anerkannte Einrichtung (FSF) im Rahmen ihres **Beurteilungsspielraums** entschieden, ist die KJM daran **gebunden**. Sie darf nicht einfach ihre eigene Bewertung an die Stelle setzen.
 
 Einschreiten kann die Aufsicht nur, wenn die Einrichtung die Grenzen des Spielraums **überschritten** hat. Das ist der Kern des Modells: Der Staat kontrolliert nicht die Entscheidung, sondern nur, ob sie vertretbar war.
 
@@ -123,7 +123,7 @@ Einschreiten kann die Aufsicht nur, wenn die Einrichtung die Grenzen des Spielra
 :::
 :::
 
-Ordnen Sie die folgenden Fälle selbst zu — wer entscheidet jeweils, und mit welcher Durchsetzungskraft?
+Ordnen Sie die folgenden Fälle selbst zu: Wer entscheidet jeweils, und mit welcher Durchsetzungskraft?
 
 <iframe src="widgets/kapitel-04/widget-aufsichtsmodell.html"
         width="100%" height="520px" frameborder="0"
@@ -141,7 +141,7 @@ Worin liegt der entscheidende Unterschied zwischen Selbstregulierung und regulie
 
 # Das Presserecht
 
-Das Presserecht ist die "Old School" des Medienrechts. Viele seiner Prinzipien wurden direkt in das digitale Zeitalter für journalistische Blogs und Online-Magazine exportiert - mit einigen Updates aber nicht ohne Probleme und Bugs.
+Das Presserecht ist die "Old School" des Medienrechts. Viele seiner Prinzipien wurden direkt in das digitale Zeitalter für journalistische Blogs und Online-Magazine exportiert, mit einigen Updates, aber nicht ohne Probleme und Bugs.
 
 ## Anwendungsbereich
 
@@ -173,9 +173,9 @@ Die Presse genießt Privilegien, um ihre Funktion als "Vierte Gewalt" und "Publi
 
 ### Der Auskunftsanspruch genauer betrachtet
 
-Von diesen drei Garantien ist der **Auskunftsanspruch** die praktisch wichtigste. Ohne ihn bliebe Recherche auf das beschränkt, was Behörden freiwillig herausgeben — investigativer Journalismus wäre kaum möglich.
+Von diesen drei Garantien ist der **Auskunftsanspruch** die praktisch wichtigste. Ohne ihn bliebe Recherche auf das beschränkt, was Behörden freiwillig herausgeben; investigativer Journalismus wäre kaum möglich.
 
-Geregelt ist er in den Landespressegesetzen. Dort steht sinngemäß: Behörden sind verpflichtet, der Presse die der Erfüllung ihrer öffentlichen Aufgabe dienenden Auskünfte zu erteilen. Verweigert werden darf die Auskunft nur aus bestimmten Gründen — etwa wenn ein schwebendes Verfahren vereitelt würde, Geheimhaltungsvorschriften entgegenstehen oder überwiegende private Interessen verletzt würden.
+Geregelt ist er in den Landespressegesetzen. Dort steht sinngemäß: Behörden sind verpflichtet, der Presse die der Erfüllung ihrer öffentlichen Aufgabe dienenden Auskünfte zu erteilen. Verweigert werden darf die Auskunft nur aus bestimmten Gründen, etwa wenn ein schwebendes Verfahren vereitelt würde, Geheimhaltungsvorschriften entgegenstehen oder überwiegende private Interessen verletzt würden.
 
 Hier taucht allerdings ein föderales Problem auf, das Sie kennen sollten.
 
@@ -188,7 +188,7 @@ Hat die Behörde recht?
 ::: {.solution}
 **Die Prämisse stimmt, die Schlussfolgerung nicht.**
 
-Richtig ist: Die Länder haben keine Kompetenz, Bundesbehörden zur Auskunft zu verpflichten. Und ein einfachgesetzliches Bundespressegesetz gibt es tatsächlich nicht — der Bund hat von einer entsprechenden Kompetenz keinen Gebrauch gemacht.
+Richtig ist: Die Länder haben keine Kompetenz, Bundesbehörden zur Auskunft zu verpflichten. Und ein einfachgesetzliches Bundespressegesetz gibt es tatsächlich nicht, denn der Bund hat von einer entsprechenden Kompetenz keinen Gebrauch gemacht.
 
 Daraus folgt aber keine Lücke. Das Bundesverwaltungsgericht hat entschieden, dass sich der Anspruch in dieser Konstellation **unmittelbar aus Art. 5 Abs. 1 Satz 2 GG** ergibt (Urt. v. 20.02.2013 – 6 A 2.12). Solange der Bund seine Gesetzgebungskompetenz nicht nutzt, folgt der Auskunftsanspruch direkt aus der objektiv-institutionellen Dimension der Pressefreiheit.
 
@@ -203,9 +203,9 @@ Daraus folgt aber keine Lücke. Das Bundesverwaltungsgericht hat entschieden, da
 
 ::: {.details}
 #### Der Kontrast, der das Presserecht erklärt
-Stellen Sie die Zulassungsfreiheit der Presse neben die **Zulassungspflicht** für privaten Rundfunk (Einheit 5). Beide sind Medien, beide unterfallen Art. 5 Abs. 1 Satz 2 GG — und doch braucht das eine eine Lizenz und das andere nicht.
+Stellen Sie die Zulassungsfreiheit der Presse neben die **Zulassungspflicht** für privaten Rundfunk (Einheit 5). Beide sind Medien, beide unterfallen Art. 5 Abs. 1 Satz 2 GG, und doch braucht das eine eine Lizenz und das andere nicht.
 
-Der historische Grund ist die **Frequenzknappheit**: Rundfunkfrequenzen waren ein knappes, staatlich zu verteilendes Gut; Druckerpressen waren es nie. Ob diese Begründung in Zeiten unbegrenzter Streaming-Kapazität noch trägt, ist eine der offenen Fragen des Medienrechts — und ein gutes Thema für eine mündliche Prüfung.
+Der historische Grund ist die **Frequenzknappheit**: Rundfunkfrequenzen waren ein knappes, staatlich zu verteilendes Gut; Druckerpressen waren es nie. Ob diese Begründung in Zeiten unbegrenzter Streaming-Kapazität noch trägt, ist eine der offenen Fragen des Medienrechts und ein gutes Thema für eine mündliche Prüfung.
 :::
 
 ::: {.case-study}
@@ -215,7 +215,7 @@ Eine Gemeinde gibt ein Hochglanzmagazin heraus, das wie eine Lokalzeitung aussie
 ::: {.solution}
 Verstoß gegen das Gebot der **Staatsferne der Presse**. Der BGH hat das in *Crailsheimer Stadtblatt II* (Urt. v. 20.12.2018 – I ZR 112/17) durchgespielt: Das Gebot ist eine **Marktverhaltensregelung** nach [§ 3a UWG](https://www.gesetze-im-internet.de/uwg_2004/__3a.html), ein Verlag kann also wettbewerbsrechtlich dagegen klagen.
 
-**Der Prüfungsmaßstab ist aber kein starres Verbot.** Entscheidend ist eine **wertende Gesamtbetrachtung**: Art und Inhalt der einzelnen Beiträge werden darauf geprüft, ob sie noch einen Bezug zum gemeindlichen Aufgabenbereich haben; hinzu kommt das äußere Erscheinungsbild. Eine Gemeinde darf also durchaus über das Stadtfest berichten – unzulässig wird es, wenn das Blatt in der Gesamtschau wie eine Zeitung *wirkt* und redaktionelle Beiträge ohne Gemeindebezug enthält.
+**Der Prüfungsmaßstab ist aber kein starres Verbot.** Entscheidend ist eine **wertende Gesamtbetrachtung**: Art und Inhalt der einzelnen Beiträge werden darauf geprüft, ob sie noch einen Bezug zum gemeindlichen Aufgabenbereich haben; hinzu kommt das äußere Erscheinungsbild. Eine Gemeinde darf also durchaus über das Stadtfest berichten. Unzulässig wird es, wenn das Blatt in der Gesamtschau wie eine Zeitung *wirkt* und redaktionelle Beiträge ohne Gemeindebezug enthält.
 
 > **Häufiger Klausurfehler:** „Gemeindeblätter dürfen nur amtliche Mitteilungen enthalten." Das ist zu grob und entspricht nicht der Rechtsprechung. Argumentieren Sie mit der Gesamtbetrachtung.
 :::
@@ -238,19 +238,19 @@ Ein scharfes Schwert des Betroffenen einer kritischen Berichterstattung ist die 
 Ein Anspruch, der das Medium zwingt, die Sachverhaltsdarstellung des Betroffenen ohne eigenen Kommentar an gleicher Stelle abzudrucken.
 :::
 
-Ihre Besonderheit kennen Sie bereits aus Einheit 3: Sie ist **unabhängig von der Wahrheit** der ursprünglichen Behauptung. Deshalb ist sie an strenge Formalien gebunden — nur tatsächliche Angaben, unverzüglich verlangt, keine Wertungen.
+Ihre Besonderheit kennen Sie bereits aus Einheit 3: Sie ist **unabhängig von der Wahrheit** der ursprünglichen Behauptung. Deshalb ist sie an strenge Formalien gebunden: nur tatsächliche Angaben, unverzüglich verlangt, keine Wertungen.
 
 ::: {.quick-check}
 Wann kann eine Gegendarstellung verlangt werden?
 
 - Bei einer bösen Kritik ("Der Film ist schlecht").
-- **Bei einer unwahren Tatsachenbehauptung ("Der Schauspieler war betrunken").**
+- **Bei einer Tatsachenbehauptung, die Sie unmittelbar betrifft, gleich ob sie wahr ist ("Der Schauspieler war betrunken").**
 - Bei einer unliebsamen politischen Meinung.
 :::
 
 ::: {.details}
 #### Gegenbeispiel: Wogegen es *keine* Gegendarstellung gibt
-Gegen **Meinungsäußerungen** gibt es keine Gegendarstellung — auch nicht gegen sehr scharfe. „Der Minister ist eine Fehlbesetzung" ist ein Werturteil; dagegen hilft nur die eigene öffentliche Entgegnung, nicht das Recht.
+Gegen **Meinungsäußerungen** gibt es keine Gegendarstellung, auch nicht gegen sehr scharfe. „Der Minister ist eine Fehlbesetzung" ist ein Werturteil; dagegen hilft nur die eigene öffentliche Entgegnung, nicht das Recht.
 
 Ebenso wenig greift sie gegen **Fragen**, solange sie nicht verkappte Behauptungen sind, und gegen die bloße **Wiedergabe fremder Äußerungen**, wenn das Medium sie sich erkennbar nicht zu eigen macht.
 
@@ -259,11 +259,11 @@ Erkennen Sie das Muster? Auch hier entscheidet die Weiche aus Einheit 2: Meinung
 
 # Zusammenfassung und Begriffssicherung
 
-Die deutsche Medienaufsicht ist durch ein einziges Prinzip geformt: **Staatsferne**. Daraus folgt, dass es keine Bundesmedienbehörde gibt, sondern **14 Landesmedienanstalten**, die für bundesweite Fragen in gemeinsamen Kommissionen (**ZAK**, **KEK**, **KJM**) entscheiden.
+Die deutsche Medienaufsicht ist durch ein einziges Prinzip geformt: **Staatsferne**. Daraus folgt, dass es keine Bundesbehörde für die Rundfunkaufsicht gibt, sondern **14 Landesmedienanstalten**, die für bundesweite Fragen in gemeinsamen Kommissionen (**ZAK**, **KEK**, **KJM**) entscheiden.
 
 Daneben steht die Selbstkontrolle der Branche in zwei Formen. Die **Selbstregulierung** (Presserat) ist rein freiwillig und kennt als Sanktion nur die Rüge. Die **regulierte Selbstregulierung** (FSK, USK, FSF, FSM) verbindet private Prüfung mit staatlichem Rahmen; nach dem JMStV (FSF, FSM) ist die Aufsicht gebunden, solange die anerkannte Einrichtung ihren Beurteilungsspielraum einhält.
 
-Das **Presserecht** gewährt institutionelle Garantien — Zulassungsfreiheit, Auskunftsanspruch, Informantenschutz — und verlangt im Gegenzug Sorgfalt, Impressum und die Trennung von Werbung und Redaktion.
+Das **Presserecht** gewährt institutionelle Garantien (Zulassungsfreiheit, Auskunftsanspruch, Informantenschutz) und verlangt im Gegenzug Sorgfalt, Impressum und die Trennung von Werbung und Redaktion.
 
 ::: {.flip-card}
 #### Die sechs Begriffe dieser Einheit
@@ -285,15 +285,15 @@ Darf die Presse Dokumente veröffentlichen, die illegal kopiert wurden?
 :::
 
 ::: {.quick-check}
-Warum gibt es in Deutschland keine Bundesbehörde für Medieninhalte?
+Warum gibt es in Deutschland keine Bundesbehörde, die den Rundfunk beaufsichtigt?
 
 - Weil der Bund dafür kein Personal hat.
-- **Weil die Länder nach Art. 70 GG für Medieninhalte zuständig sind und das Gebot der Staatsferne staatliche Inhaltskontrolle begrenzt.**
+- **Weil die Länder nach Art. 70 GG für den Rundfunk zuständig sind und das Gebot der Staatsferne staatliche Inhaltskontrolle begrenzt.**
 - Weil die EU die Zuständigkeit an sich gezogen hat.
 - Weil das Grundgesetz Medienaufsicht insgesamt verbietet.
 :::
 
 ::: {.details}
 #### Ausblick auf Einheit 5
-Die Presse darf jeder gründen, der Rundfunk braucht eine Lizenz. In der nächsten Einheit sehen wir uns an, warum das so ist — und wie die **duale Rundfunkordnung** aus öffentlich-rechtlichen und privaten Anbietern funktioniert. Dort begegnet Ihnen die Staatsferne in ihrer schärfsten Ausprägung wieder.
+Die Presse darf jeder gründen, der Rundfunk braucht eine Lizenz. In der nächsten Einheit sehen wir uns an, warum das so ist und wie die **duale Rundfunkordnung** aus öffentlich-rechtlichen und privaten Anbietern funktioniert. Dort begegnet Ihnen die Staatsferne in ihrer schärfsten Ausprägung wieder.
 :::

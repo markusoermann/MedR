@@ -29,13 +29,13 @@ format:
 - Das Medienrecht als Querschnittsmaterie beschreiben und von Nachbargebieten abgrenzen
 - Den Doppelcharakter der Medien als Wirtschafts- und Kulturgut erläutern
 - Die Schutzziele des Medienrechts auf vier Ebenen benennen
-- Rechtsquellen im Mehrebenensystem zuordnen — vom Völkerrecht bis zum Landesrecht
+- Rechtsquellen im Mehrebenensystem vom Völkerrecht bis zum Landesrecht zuordnen
 - Die föderale Kompetenzverteilung zwischen Bund und Ländern auf einen Sachverhalt anwenden
 :::
 
 # Ein Fall zum Einstieg
 
-Eine Illustrierte veröffentlicht Fotos, die eine prominente Frau beim Einkaufen und beim Reiten zeigen. Aufgenommen wurden sie heimlich, mit Teleobjektiv, in Situationen des Alltags. Die Abgebildete klagt auf Unterlassung — und unterliegt weitgehend. Vom Landgericht über das Oberlandesgericht und den Bundesgerichtshof bis zum Bundesverfassungsgericht bekommt sie nur für einzelne Aufnahmen Recht, etwa für Bilder mit ihren Kindern.
+Eine Illustrierte veröffentlicht Fotos, die eine prominente Frau beim Einkaufen und beim Reiten zeigen. Aufgenommen wurden sie heimlich, mit Teleobjektiv, in Situationen des Alltags. Die Abgebildete klagt auf Unterlassung und unterliegt weitgehend. Vom Landgericht über das Oberlandesgericht und den Bundesgerichtshof bis zum Bundesverfassungsgericht bekommt sie nur für einzelne Aufnahmen Recht, etwa für Bilder mit ihren Kindern.
 
 Erst der **Europäische Gerichtshof für Menschenrechte** gibt ihr recht: Die deutschen Gerichte hätten ihr Privatleben nicht ausreichend geschützt und damit gegen Art. 8 EMRK verstoßen (EGMR, Urt. v. 24.06.2004 – Nr. 59320/00, *von Hannover ./. Deutschland*). In der Folge änderte die deutsche Rechtsprechung ihren Maßstab.
 
@@ -50,7 +50,7 @@ Vier Rechtsgebiete, drei Normebenen, ein Sachverhalt. Genau das ist Medienrecht.
 
 # Der Begriff und die Natur des Rechtsgebiets
 
-Das Medienrecht ist – um es direkt vorab zu klären – kein klassisches "Kodifikationsrecht". Sie würden vergeblich nach dem einen "Medien-Gesetzbuch" suchen. Es gibt kein MedienGB, so wie es ein BGB oder ein StGB gibt. Vielmehr handelt es sich um eine klassische *Querschnittsmaterie*. Sie bündelt Regelungen aus verschiedenen Rechtsgebieten, sofern diese mediale Sachverhalte betreffen.
+Um es vorab zu klären: Das Medienrecht ist kein klassisches "Kodifikationsrecht". Nach dem einen "Medien-Gesetzbuch" würden Sie vergeblich suchen; ein MedienGB nach Art von BGB oder StGB gibt es nicht. Vielmehr handelt es sich um eine *Querschnittsmaterie*. Sie bündelt Regelungen aus verschiedenen Rechtsgebieten, sofern diese mediale Sachverhalte betreffen.
 
 ::: {.flip-card}
 #### Querschnittsmaterie
@@ -67,21 +67,21 @@ Gegenstand der Regelung ist sowohl die private als auch die öffentliche Kommuni
 
 ## Was ist eigentlich ein „Medium"?
 
-Eine Frage, die naheliegt und doch selten gestellt wird. Das Recht kennt **keine** einheitliche Definition des Mediums. Stattdessen arbeitet es mit einzelnen, jeweils eigens definierten Begriffen — und die stimmen nicht überein.
+Eine Frage, die naheliegt und doch selten gestellt wird. Das Recht kennt **keine** einheitliche Definition des Mediums. Stattdessen arbeitet es mit einzelnen, jeweils eigens definierten Begriffen, und die stimmen nicht überein.
 
 „Presse" bestimmen die Landespressegesetze über das **Druckwerk**: alles, was mit einem zur Massenherstellung geeigneten Verfahren hergestellt und zur Verbreitung bestimmt ist. „Rundfunk" definiert § 2 Abs. 1 MStV über sechs kumulative Merkmale (dazu Einheit 5). „Telemedien" wiederum bestimmt derselbe Paragraph **negativ**: alles, was elektronischer Informations- und Kommunikationsdienst ist, aber weder Telekommunikationsdienst noch Rundfunk.
 
 Für Sie folgen daraus zwei Konsequenzen:
 
-**Erstens:** Fragen Sie nie abstrakt „Ist das ein Medium?", sondern immer normbezogen — *Ist das ein Druckwerk im Sinne des Landespressegesetzes? Ist das Rundfunk im Sinne des § 2 MStV?* Die Antwort kann je nach Norm unterschiedlich ausfallen.
+**Erstens:** Fragen Sie nie abstrakt „Ist das ein Medium?", sondern immer normbezogen: *Ist das ein Druckwerk im Sinne des Landespressegesetzes? Ist das Rundfunk im Sinne des § 2 MStV?* Die Antwort kann je nach Norm unterschiedlich ausfallen.
 
 **Zweitens:** Ein und dasselbe Angebot kann mehreren Kategorien unterfallen. Die Website einer Tageszeitung ist presserechtlich relevant, zugleich Telemedium nach dem MStV und zugleich digitaler Dienst nach dem DSA. Das ist kein Konstruktionsfehler, sondern Folge der Querschnittsnatur: Verschiedene Regelwerke greifen aus verschiedenen Blickwinkeln auf denselben Gegenstand zu.
 
 ::: {.details}
 #### Abgrenzung: Medienrecht und Datenschutzrecht
-Beide Gebiete überschneiden sich stark — journalistische Arbeit verarbeitet fast immer personenbezogene Daten. Das Verhältnis klärt das sogenannte **Medienprivileg**: Art. 85 DSGVO verpflichtet die Mitgliedstaaten, die Datenverarbeitung zu journalistischen Zwecken mit der Meinungs- und Informationsfreiheit in Einklang zu bringen. Deutschland hat das im MStV umgesetzt — § 12 für den Rundfunk, § 23 für Telemedien. Beide Vorschriften nehmen die Datenverarbeitung zu journalistischen Zwecken von den meisten Kapiteln der DSGVO aus.
+Beide Gebiete überschneiden sich stark, denn journalistische Arbeit verarbeitet fast immer personenbezogene Daten. Das Verhältnis klärt das sogenannte **Medienprivileg**: Art. 85 DSGVO verpflichtet die Mitgliedstaaten, die Datenverarbeitung zu journalistischen Zwecken mit der Meinungs- und Informationsfreiheit in Einklang zu bringen. Deutschland hat das im MStV umgesetzt, und zwar in § 12 für den Rundfunk und in § 23 für Telemedien. Beide Vorschriften nehmen die Datenverarbeitung zu journalistischen Zwecken von den meisten Kapiteln der DSGVO aus.
 
-Praktisch heißt das: Gegenüber einer Redaktion können Betroffene regelmäßig **keine** Auskunft oder Löschung nach der DSGVO verlangen wie gegenüber einem Online-Shop. Sonst ließe sich jede unliebsame Recherche über das Datenschutzrecht abwürgen. An die Stelle der DSGVO-Rechte treten die presserechtlichen Instrumente — Gegendarstellung, Berichtigung, Unterlassung.
+Praktisch heißt das: Gegenüber einer Redaktion können Betroffene regelmäßig **keine** Auskunft oder Löschung nach der DSGVO verlangen wie gegenüber einem Online-Shop. Sonst ließe sich jede unliebsame Recherche über das Datenschutzrecht abwürgen. An die Stelle der DSGVO-Rechte treten die presserechtlichen Instrumente: Gegendarstellung, Berichtigung, Unterlassung.
 :::
 
 ## Was das praktisch bedeutet: ein Sachverhalt, viele Normen
@@ -97,12 +97,12 @@ Eine Influencerin filmt auf einem Stadtfest ein kurzes Video. Darin sind im Hint
 ::: {.solution}
 Lösen Sie sich von der Frage „Ist das Medienrecht?" und fragen Sie stattdessen: *Welche Interessen stehen hier auf dem Spiel, und welche Norm schützt sie?*
 
-1.  **Recht am eigenen Bild** der erkennbaren Besucher — §§ 22, 23 KUG. Zivilrecht, mit verfassungsrechtlichem Unterbau (Allgemeines Persönlichkeitsrecht).
-2.  **Urheberrecht** an der Musik — §§ 15 ff. UrhG, hier insbesondere das Recht der öffentlichen Zugänglichmachung. Zivilrecht. (Dazu Einheiten 11 bis 15.)
-3.  **Kennzeichnungspflicht für Werbung** — Trennungsgebot nach § 6 DDG und § 22 MStV, flankiert vom Wettbewerbsrecht (§ 5a UWG). Teils öffentliches Recht, teils Zivilrecht.
-4.  **Impressumspflicht**, wenn das Profil geschäftsmäßig betrieben wird — § 5 DDG. Öffentliches Recht. (Dazu Einheit 6.)
+1.  **Recht am eigenen Bild** der erkennbaren Besucher nach §§ 22, 23 KUG. Zivilrecht, mit verfassungsrechtlichem Unterbau (Allgemeines Persönlichkeitsrecht).
+2.  **Urheberrecht** an der Musik nach §§ 15 ff. UrhG, hier insbesondere das Recht der öffentlichen Zugänglichmachung. Zivilrecht. (Dazu Einheiten 11 bis 15.)
+3.  **Kennzeichnungspflicht für Werbung:** Trennungsgebot nach § 6 DDG und § 22 MStV, flankiert vom Wettbewerbsrecht (§ 5a UWG). Teils öffentliches Recht, teils Zivilrecht.
+4.  **Impressumspflicht**, wenn das Profil geschäftsmäßig betrieben wird (§ 5 DDG). Öffentliches Recht. (Dazu Einheit 6.)
 
-Vier Anspruchsgrundlagen aus drei Rechtsgebieten, und keine davon steht in einem „Mediengesetz". **Das ist der Normalfall**, nicht die Ausnahme.
+Vier Rechtsfragen aus ganz unterschiedlichen Teilen der Rechtsordnung, und kein einheitliches „Mediengesetz" beantwortet sie. **Das ist der Normalfall**, nicht die Ausnahme.
 :::
 :::
 
@@ -112,9 +112,9 @@ Und nun die Gegenprobe, die ebenso wichtig ist:
 #### Gegenbeispiel: Was *kein* Medienrecht ist
 Dieselbe Influencerin stolpert beim Dreh über ein defektes Bodenbrett und bricht sich den Arm. Sie verlangt Schadensersatz vom Veranstalter.
 
-Hier geht es um Verkehrssicherungspflichten (§ 823 BGB) — ein ganz gewöhnlicher Fall des Deliktsrechts. Dass die Verletzte Medien produziert, macht den Fall **nicht** zu einem medienrechtlichen. Entscheidend ist nicht, *wer* beteiligt ist, sondern ob die Norm gerade an die **kommunikative Tätigkeit** anknüpft.
+Hier geht es um Verkehrssicherungspflichten (§ 823 BGB), also um einen ganz gewöhnlichen Fall des Deliktsrechts. Dass die Verletzte Medien produziert, macht den Fall **nicht** zu einem medienrechtlichen. Entscheidend ist nicht, *wer* beteiligt ist, sondern ob die Norm gerade an die **kommunikative Tätigkeit** anknüpft.
 
-Merken Sie sich diese Prüffrage: *Knüpft die Norm an Kommunikation an — oder nur zufällig an eine Person, die kommuniziert?*
+Merken Sie sich diese Prüffrage: *Knüpft die Norm an Kommunikation an oder nur zufällig an eine Person, die kommuniziert?*
 :::
 
 # Der „Doppelcharakter" der Medien
@@ -129,7 +129,7 @@ Wer das Medienrecht verstehen will, muss den "Januskopf" der Medien begreifen. M
 Das Spannungsverhältnis zwischen ökonomischer Ratio und publizistischem Auftrag prägt die gesamte Rechtssetzung zu den Medien. Der Staat befindet sich auf einer permanenten Gratwanderung: Er muss einerseits die wirtschaftliche Betätigung über die Wirtschaftsgrundrechte ermöglichen, andererseits aber sicherstellen, dass die publizistische Qualität und Vielfalt nicht völlig der Gewinnmaximierung zum Opfer fällt.
 :::
 
-Dieser Doppelcharakter ist der Grund dafür, dass Medienunternehmen an vielen Stellen **anders** behandelt werden als andere Unternehmen — mal strenger, mal großzügiger.
+Dieser Doppelcharakter ist der Grund dafür, dass Medienunternehmen an vielen Stellen **anders** behandelt werden als andere Unternehmen: mal strenger, mal großzügiger.
 
 ::: {.case-study}
 #### Fall: Zwei Fusionen
@@ -138,7 +138,7 @@ Zwei Unternehmen wollen fusionieren. Im einen Fall sind es zwei Schraubenherstel
 **Werden beide Fusionen gleich geprüft?**
 
 ::: {.solution}
-Nein. Beide durchlaufen die **kartellrechtliche** Fusionskontrolle nach den §§ 35 ff. GWB — insoweit gleich.
+Nein. Beide durchlaufen die **kartellrechtliche** Fusionskontrolle nach den §§ 35 ff. GWB; insoweit werden sie gleich geprüft.
 
 Bei den Fernsehsendern tritt aber eine **zweite, eigenständige Prüfung** hinzu: die medienkonzentrationsrechtliche Kontrolle durch die Kommission zur Ermittlung der Konzentration im Medienbereich (KEK) nach den §§ 59 ff. MStV. Sie fragt nicht nach Marktmacht, sondern nach **Meinungsmacht**.
 
@@ -150,19 +150,19 @@ Der Grund liegt im Doppelcharakter: Bei Schrauben interessiert nur der Markt. Be
 
 Das Medienrecht ist kein Selbstzweck. Es verfolgt handfeste Schutzziele auf vier Ebenen:
 
-> **Leitgedanke:** Die Medienfreiheit ist kein Privileg der Verlage und Sender. Sie ist ein *dienendes* Grundrecht – sie dient der Freiheit aller, sich aus einer Vielfalt von Quellen zu informieren. Dieser Gedanke zieht sich durch alle folgenden Einheiten.
+> **Leitgedanke:** Die Medienfreiheit ist kein Privileg der Verlage und Sender. Sie ist ein *dienendes* Grundrecht, denn sie dient der Freiheit aller, sich aus einer Vielfalt von Quellen zu informieren. Dieser Gedanke zieht sich durch alle folgenden Einheiten.
 
 **Erstens: Staat und Gesellschaft (Demokratiefunktion).** Eine Demokratie setzt voraus, dass die Bürgerinnen und Bürger sich informieren können, bevor sie entscheiden. Das Recht sichert deshalb nicht nur die Freiheit einzelner Medien, sondern die **Vielfalt** des Angebots insgesamt. Darum gibt es Konzentrationskontrolle im Medienbereich, darum ist der öffentlich-rechtliche Rundfunk staatsfern organisiert, darum verpflichtet der MStV Suchmaschinen zur Diskriminierungsfreiheit. Der Schutz gilt dem **Kommunikationsprozess**, nicht dem einzelnen Unternehmen.
 
-**Zweitens: Persönlichkeitsschutz (Schutzfunktion).** Wer öffentlich kommuniziert, kann andere treffen. Das Medienrecht schützt deshalb den Einzelnen vor medialer Übermacht — über das Allgemeine Persönlichkeitsrecht, das Recht am eigenen Bild, den Ehrschutz und den Datenschutz. Hinzu kommt der Jugendmedienschutz, der nicht Einzelne, sondern eine ganze Gruppe vor Entwicklungsbeeinträchtigungen bewahren soll. Dieses Ziel bekommt in Einheit 3 eine eigene Einheit.
+**Zweitens: Persönlichkeitsschutz (Schutzfunktion).** Wer öffentlich kommuniziert, kann andere treffen. Das Medienrecht schützt deshalb den Einzelnen vor medialer Übermacht, und zwar über das Allgemeine Persönlichkeitsrecht, das Recht am eigenen Bild, den Ehrschutz und den Datenschutz. Hinzu kommt der Jugendmedienschutz, der nicht Einzelne, sondern eine ganze Gruppe vor Entwicklungsbeeinträchtigungen bewahren soll. Diesem Ziel ist mit Einheit 3 eine eigene Einheit gewidmet.
 
 **Drittens: Medienwirtschaft.** Inhalte zu produzieren kostet Geld. Ohne die Aussicht, die Investition zurückzuverdienen, entstünden viele Werke gar nicht. Das [Urheberrecht](http://www.gesetze-im-internet.de/urhg/) sichert diese Refinanzierung. In der Plattformökonomie kommt ein zweites Problem hinzu: Wenige Unternehmen kontrollieren den Zugang zum Publikum. Darauf antworten [DSA](https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=celex%3A32022R2065) und [DMA](https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX%3A32022R1925) mit Verhaltenspflichten für die Großen.
 
-**Viertens: Kulturpolitik.** Quoten für europäische Produktionen, Filmförderung, Bestands- und Entwicklungsgarantie für den öffentlich-rechtlichen Rundfunk — hier geht es nicht um Schutz vor Schaden, sondern um **Förderung** eines kulturellen Angebots, das der Markt allein nicht hervorbrächte.
+**Viertens: Kulturpolitik.** Quoten für europäische Produktionen, Filmförderung, Bestands- und Entwicklungsgarantie für den öffentlich-rechtlichen Rundfunk: Hier geht es nicht um Schutz vor Schaden, sondern um **Förderung** eines kulturellen Angebots, das der Markt allein nicht hervorbrächte.
 
 Diese vier Ziele stehen nicht nebeneinander, sie **kollidieren** regelmäßig. Wer Persönlichkeitsschutz maximiert, beschneidet die Demokratiefunktion. Wer die Medienwirtschaft maximal schützt, kann die Vielfalt gefährden. Wer Kultur fördert, greift in den Wettbewerb ein.
 
-Das Medienrecht löst diese Konflikte fast nie durch starre Vorrangregeln, sondern durch **Abwägung im Einzelfall** — eine Technik, die Sie in Einheit 2 ausführlich kennenlernen. Das ist für Studierende zunächst unbefriedigend, weil es die Antwort „es kommt darauf an" produziert. Es ist aber kein Versagen des Gesetzgebers, sondern die einzig mögliche Antwort auf eine Materie, in der jede Regel zugleich ein Grundrecht einschränkt.
+Das Medienrecht löst diese Konflikte fast nie durch starre Vorrangregeln, sondern durch **Abwägung im Einzelfall**, eine Technik, die Sie in Einheit 2 ausführlich kennenlernen. Das ist für Studierende zunächst unbefriedigend, weil es die Antwort „es kommt darauf an" produziert. Es ist aber kein Versagen des Gesetzgebers, sondern die einzig mögliche Antwort auf eine Materie, in der jede Regel zugleich ein Grundrecht einschränkt.
 
 ::: {.quick-check}
 Ein Gesetzgeber verschärft die Anforderungen an die Verdachtsberichterstattung erheblich. Welches Schutzziel stärkt er, welches schwächt er?
@@ -189,15 +189,15 @@ Erkunden Sie zunächst die verschiedenen Ebenen des Medienrechts in der interakt
 Da Bits und Bytes nicht an Grenzen halt machen, wird das Medienrecht massiv europäisiert.
 
 ### Europarat (Völkerrecht)
-Die [Europäische Menschenrechtskonvention (EMRK)](https://www.coe.int/de/web/conventions/full-list/-/conventions/rms/0900001680063784) ist zentral. **Art. 10 EMRK** schützt die Freiheit der Meinungsäußerung, während **Art. 8 EMRK** das Recht auf Achtung des Privatlebens gewährleistet. Über ihre Einhaltung wacht der **EGMR** in Straßburg — der Gerichtshof aus unserem Eingangsfall.
+Die [Europäische Menschenrechtskonvention (EMRK)](https://www.coe.int/de/web/conventions/full-list/-/conventions/rms/0900001680063784) ist zentral. **Art. 10 EMRK** schützt die Freiheit der Meinungsäußerung, während **Art. 8 EMRK** das Recht auf Achtung des Privatlebens gewährleistet. Über ihre Einhaltung wacht der **EGMR** in Straßburg, der Gerichtshof aus unserem Eingangsfall.
 
 Verwechseln Sie den Europarat nicht mit der Europäischen Union. Es sind zwei verschiedene Organisationen: Der Europarat umfasst weit mehr Staaten, hat mit dem Binnenmarkt nichts zu tun und erlässt kein unmittelbar geltendes Recht. Sein Instrument ist die Konvention, sein Hebel der Gerichtshof.
 
-Für die Fallbearbeitung ist Art. 10 EMRK aufschlussreich, weil er dieselbe Struktur hat wie die deutschen Grundrechte: Absatz 1 benennt den Schutzbereich, Absatz 2 formuliert die Schranken und verlangt, dass ein Eingriff gesetzlich vorgesehen und „in einer demokratischen Gesellschaft notwendig" ist. Wer diese Prüfung beherrscht, erkennt sie in Art. 5 GG wieder — und umgekehrt.
+Für die Fallbearbeitung ist Art. 10 EMRK aufschlussreich, weil er dieselbe Struktur hat wie die deutschen Grundrechte: Absatz 1 benennt den Schutzbereich, Absatz 2 formuliert die Schranken und verlangt, dass ein Eingriff gesetzlich vorgesehen und „in einer demokratischen Gesellschaft notwendig" ist. Wer diese Prüfung beherrscht, erkennt sie in Art. 5 GG wieder, und umgekehrt.
 
 ::: {.details}
 #### Welchen Rang hat die EMRK in Deutschland?
-Eine Frage, die regelmäßig falsch beantwortet wird. Die EMRK ist ein völkerrechtlicher Vertrag, der über ein Zustimmungsgesetz nach Art. 59 Abs. 2 GG in deutsches Recht überführt wurde. Sie steht damit formal im **Rang eines einfachen Bundesgesetzes** — also *unter* dem Grundgesetz.
+Eine Frage, die regelmäßig falsch beantwortet wird. Die EMRK ist ein völkerrechtlicher Vertrag, der über ein Zustimmungsgesetz nach Art. 59 Abs. 2 GG in deutsches Recht überführt wurde. Sie steht damit formal im **Rang eines einfachen Bundesgesetzes**, also *unter* dem Grundgesetz.
 
 Diese Rangzahl allein unterzeichnet ihre Wirkung aber erheblich. Nach der **Görgülü**-Entscheidung des Bundesverfassungsgerichts (Beschl. v. 14.10.2004 – 2 BvR 1481/04, BVerfGE 111, 307) dienen die EMRK und die Rechtsprechung des EGMR als **Auslegungshilfe für die Grundrechte des Grundgesetzes**. Deutsche Gerichte müssen sie berücksichtigen.
 
@@ -205,24 +205,24 @@ Praktisch heißt das: Die EMRK wirkt nicht neben dem Grundgesetz, sondern **in e
 :::
 
 ### Europäische Union (Unionsrecht)
-Die EU hat zwar keine umfassende Kompetenz für "Medienkultur" (das ist Ländersache!), greift aber über die Binnenmarktkompetenz massiv im Medienbereich ein. Hier müssen Sie zwei Handlungsformen auseinanderhalten – der Unterschied entscheidet darüber, ob eine Regel *unmittelbar* gilt oder erst in deutsches Recht übersetzt werden muss.
+Die EU hat zwar keine umfassende Kompetenz für "Medienkultur" (das ist Ländersache!), greift aber über die Binnenmarktkompetenz massiv im Medienbereich ein. Hier müssen Sie zwei Handlungsformen auseinanderhalten. Ihr Unterschied entscheidet darüber, ob eine Regel *unmittelbar* gilt oder erst in deutsches Recht übersetzt werden muss.
 
 ::: {.flip-card}
 #### Verordnung vs. Richtlinie
-Eine **Verordnung** (Art. 288 Abs. 2 AEUV) gilt unmittelbar in jedem Mitgliedstaat – kein deutsches Umsetzungsgesetz nötig. Eine **Richtlinie** (Art. 288 Abs. 3 AEUV) verpflichtet nur zum Ziel; *wie* es erreicht wird, bestimmt der nationale Gesetzgeber. Deshalb berufen Sie sich im Fall direkt auf den DSA, aber auf das deutsche TKG statt auf den Kodex für elektronische Kommunikation.
+Eine **Verordnung** (Art. 288 Abs. 2 AEUV) gilt unmittelbar in jedem Mitgliedstaat; ein deutsches Umsetzungsgesetz ist nicht nötig. Eine **Richtlinie** (Art. 288 Abs. 3 AEUV) verpflichtet nur zum Ziel; *wie* es erreicht wird, bestimmt der nationale Gesetzgeber. Deshalb berufen Sie sich im Fall direkt auf den DSA, aber auf das deutsche TKG statt auf den Kodex für elektronische Kommunikation.
 :::
 
 *   **Primärrecht:** [Art. 11 der EU-Grundrechtecharta (GRCh)](https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:12012P/TXT) schützt die Medienfreiheit. Die Charta steht nach Art. 6 Abs. 1 EUV im Rang der Verträge.
 
-Die jüngere digitale Medienregulierung setzt fast durchweg auf **Verordnungen** – das ist eine bewusste Entscheidung gegen nationale Alleingänge:
+Die jüngere digitale Medienregulierung setzt fast durchweg auf **Verordnungen**. Das ist eine bewusste Entscheidung gegen nationale Alleingänge:
 
 *   **Plattformen:** Der [Digital Services Act (DSA)](https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=celex%3A32022R2065) gilt als das "Grundgesetz für Internet- und Plattformdienste".
 *   **Märkte:** Der [Digital Markets Act (DMA)](https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX%3A32022R1925) diszipliniert die großen "Gatekeeper".
 *   **Datenschutz:** Die [DSGVO](https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=celex%3A32016R0679) ist Ihnen sicher ein Begriff.
-*   **Medienfreiheit:** Der **European Media Freedom Act (EMFA**, [VO (EU) 2024/1083](https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32024R1083)) ist der jüngste Zugang – seit dem **8. August 2025** weitgehend anwendbar (Art. 20 erst ab dem 8. Mai 2027). Er schützt redaktionelle Unabhängigkeit, Quellenschutz und die Staatsferne öffentlich-rechtlicher Medien und verpflichtet die Mitgliedstaaten, Medienkonzentration auf ihre Vielfaltswirkung zu prüfen.
+*   **Medienfreiheit:** Der **European Media Freedom Act (EMFA**, [VO (EU) 2024/1083](https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32024R1083)) ist der jüngste Zugang und seit dem **8. August 2025** weitgehend anwendbar (Art. 20 erst ab dem 8. Mai 2027). Er schützt redaktionelle Unabhängigkeit, Quellenschutz und die Staatsferne öffentlich-rechtlicher Medien und verpflichtet die Mitgliedstaaten, Medienkonzentration auf ihre Vielfaltswirkung zu prüfen.
 *   **KI:** Der [AI Act](https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32024R1689) regelt den Einsatz von KI-Systemen.
 
-Als **Richtlinien** – also umsetzungsbedürftig – sind dagegen geregelt:
+Dagegen sind folgende Bereiche in **Richtlinien** geregelt und damit umsetzungsbedürftig:
 
 *   **Infrastruktur:** Europäischer Kodex für elektronische Kommunikation ([RL (EU) 2018/1972](https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32018L1972)), umgesetzt im TKG.
 *   **Mediendienste:** [AVMD-Richtlinie](https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:02010L0013-20181218) (RL 2010/13/EU, geändert 2018), umgesetzt im MStV.
@@ -244,10 +244,10 @@ Das Fundament ist [Art. 5 Abs. 1 GG](http://www.gesetze-im-internet.de/gg/art_5.
 ### Kompetenzverteilung (Föderalismus)
 Hier wird es typisch deutsch. Die Grundregel steht in [Art. 70 GG](http://www.gesetze-im-internet.de/gg/art_70.html): Die Länder haben das Recht der Gesetzgebung, soweit das Grundgesetz nicht dem Bund Befugnisse verleiht. Der Bund braucht also einen **Kompetenztitel**; die Länder brauchen keinen.
 
-*   **Bund:** Zuständig für die Technik — Telekommunikation nach [Art. 73 Abs. 1 Nr. 7 GG](http://www.gesetze-im-internet.de/gg/art_73.html) und das Urheberrecht nach Art. 73 Abs. 1 Nr. 9 GG.
+*   **Bund:** Zuständig für die Technik, nämlich Telekommunikation nach [Art. 73 Abs. 1 Nr. 7 GG](http://www.gesetze-im-internet.de/gg/art_73.html) und das Urheberrecht nach Art. 73 Abs. 1 Nr. 9 GG.
 *   **Länder:** Zuständig für die Inhalte (Kulturhoheit). Daher stammen der **Medienstaatsvertrag** und die Landespressegesetze.
 
-Die Faustformel lautet: **Der Bund regelt das Rohr, die Länder regeln, was hindurchfließt.** Lässt sich das immer sauber abgrenzen? Nein, selbstverständlich nicht — und genau an den Bruchstellen wird es interessant.
+Die Faustformel lautet: **Der Bund regelt das Rohr, die Länder regeln, was hindurchfließt.** Lässt sich das immer sauber abgrenzen? Nein, selbstverständlich nicht, und genau an den Bruchstellen wird es interessant.
 
 ::: {.case-study}
 #### Fall: Drei Regelungsvorhaben
@@ -258,13 +258,13 @@ Prüfen Sie, wer zuständig ist:
 3.  Eine Vorschrift, die Suchmaschinen verpflichtet, ihre Sortierkriterien offenzulegen.
 
 ::: {.solution}
-**Zu 1 — Bund.** Netzabdeckung betrifft die technische Übertragung. Kompetenztitel ist Art. 73 Abs. 1 Nr. 7 GG („Telekommunikation"). Umgesetzt im TKG, vollzogen durch die Bundesnetzagentur.
+**Zu 1: Bund.** Netzabdeckung betrifft die technische Übertragung. Kompetenztitel ist Art. 73 Abs. 1 Nr. 7 GG („Telekommunikation"). Umgesetzt im TKG, vollzogen durch die Bundesnetzagentur.
 
-**Zu 2 — Länder.** Quoten für Programminhalte betreffen das, *was* gesendet wird, nicht *wie* es übertragen wird. Das ist Kulturhoheit, also Länderkompetenz nach Art. 70 GG. Geregelt im MStV. (Unionsrechtlich beruht die Quote auf der AVMD-Richtlinie — ein gutes Beispiel dafür, dass die Ebenen zusammenwirken.)
+**Zu 2: Länder.** Quoten für Programminhalte betreffen das, *was* gesendet wird, nicht *wie* es übertragen wird. Das ist Kulturhoheit, also Länderkompetenz nach Art. 70 GG. Geregelt im MStV. (Unionsrechtlich beruht die Quote auf der AVMD-Richtlinie, ein gutes Beispiel dafür, dass die Ebenen zusammenwirken.)
 
-**Zu 3 — Länder, und hier wird es knifflig.** Transparenz von Sortierkriterien klingt technisch, zielt aber auf die **Meinungsbildung**: Es geht darum, ob Suchergebnisse die öffentliche Kommunikation verzerren. Deshalb regeln die Länder dies in den §§ 93, 94 MStV für „Medienintermediäre".
+**Zu 3: Länder, und hier wird es knifflig.** Transparenz von Sortierkriterien klingt technisch, zielt aber auf die **Meinungsbildung**: Es geht darum, ob Suchergebnisse die öffentliche Kommunikation verzerren. Deshalb regeln die Länder dies in den §§ 93, 94 MStV für „Medienintermediäre".
 
-Erkennen Sie die Prüfreihenfolge? Fragen Sie **nicht** „Ist das technisch?", sondern: *Woran knüpft die Regelung an — an den Transportvorgang oder an den Inhalt und seine Wirkung auf die Meinungsbildung?*
+Erkennen Sie die Prüfreihenfolge? Fragen Sie **nicht** „Ist das technisch?", sondern: *Woran knüpft die Regelung an, an den Transportvorgang oder an den Inhalt und seine Wirkung auf die Meinungsbildung?*
 :::
 :::
 
@@ -280,23 +280,23 @@ Zuständigkeits-Check: Können Sie die Themen dem Bund oder den Ländern zuordne
 </iframe>
 
 ## Staatsverträge und Gesetze auf Länderebene
-Da die Länder für Medieninhalte zuständig sind, schließen sie **Staatsverträge**, um einen Flickenteppich zu vermeiden. Ein Staatsvertrag wird von allen sechzehn Ländern ausgehandelt und dann von jedem Landtag ratifiziert — er gilt also als Landesrecht, hat aber bundesweit einheitlichen Inhalt.
+Da die Länder für Medieninhalte zuständig sind, schließen sie **Staatsverträge**, um einen Flickenteppich zu vermeiden. Ein Staatsvertrag wird von allen sechzehn Ländern ausgehandelt und dann von jedem Landtag ratifiziert. Er gilt also als Landesrecht, hat aber bundesweit einheitlichen Inhalt.
 
 *   **Medienstaatsvertrag (MStV):** Das zentrale Regelwerk. Aktuell in der Fassung des Siebten Medienänderungsstaatsvertrags, in Kraft seit dem 1. Dezember 2025.
 *   **Landespressegesetze:** Regeln das Pressewesen. Hier gibt es **keinen** Staatsvertrag; die sechzehn Gesetze ähneln einander, sind aber nicht identisch.
 
 ::: {.details}
 #### Praktischer Hinweis zum Nachschlagen
-Der MStV steht **nicht** auf `gesetze-im-internet.de` — dort finden Sie ausschließlich Bundesrecht. Staatsverträge der Länder suchen Sie in den Landesrechtsportalen, etwa unter [gesetze-bayern.de](https://www.gesetze-bayern.de/Content/Document/MStV). Ein Fehler, der in Hausarbeiten regelmäßig zu toten Links führt.
+Der MStV steht **nicht** auf `gesetze-im-internet.de`; dort finden Sie ausschließlich Bundesrecht. Staatsverträge der Länder suchen Sie in den Landesrechtsportalen, etwa unter [gesetze-bayern.de](https://www.gesetze-bayern.de/Content/Document/MStV). Ein Fehler, der in Hausarbeiten regelmäßig zu toten Links führt.
 :::
 
 ## Wenn die Ebenen kollidieren
 
 Was passiert, wenn zwei Ebenen etwas Unterschiedliches sagen? Drei Regeln helfen Ihnen weiter:
 
-1.  **Unionsrecht setzt sich durch.** Kollidiert nationales Recht mit unmittelbar geltendem Unionsrecht, bleibt die nationale Norm unangewendet (**Anwendungsvorrang**). Sie wird nicht nichtig — sie wird im konkreten Fall nur nicht angewandt.
-2.  **Bundesrecht bricht Landesrecht** (Art. 31 GG) — aber nur, wenn der Bund überhaupt zuständig war. Fehlt ihm der Kompetenztitel, ist die Bundesnorm verfassungswidrig und Art. 31 GG kommt gar nicht zum Zug.
-3.  **Die Verfassung bindet alle.** Jede Norm jeder Ebene muss sich an den Grundrechten messen lassen — beim Unionsrecht an der Grundrechtecharta, beim deutschen Recht am Grundgesetz.
+1.  **Unionsrecht setzt sich durch.** Kollidiert nationales Recht mit unmittelbar geltendem Unionsrecht, bleibt die nationale Norm unangewendet (**Anwendungsvorrang**). Sie wird nicht nichtig, sondern nur im konkreten Fall nicht angewandt.
+2.  **Bundesrecht bricht Landesrecht** (Art. 31 GG), aber nur, wenn der Bund überhaupt zuständig war. Fehlt ihm der Kompetenztitel, ist die Bundesnorm verfassungswidrig und Art. 31 GG kommt gar nicht zum Zug.
+3.  **Die Verfassung bindet alle.** Jede Norm jeder Ebene muss sich an den Grundrechten messen lassen: beim Unionsrecht an der Grundrechtecharta, beim deutschen Recht am Grundgesetz.
 
 ::: {.quick-check}
 Eine Regelung des Medienstaatsvertrags widerspricht einer Vorgabe des DSA. Was gilt?
@@ -312,22 +312,22 @@ Eine Regelung des Medienstaatsvertrags widerspricht einer Vorgabe des DSA. Was g
 ## Medienpolitik vs. Medienrecht
 Das Medienrecht setzt den Rahmen (**"Was darf man?"**), während die Medienpolitik gestaltet (**"Was wollen wir?"**). Das Verfassungsrecht lässt Spielräume, verlangt aber z.B. die *Staatsferne des Rundfunks*.
 
-Die Unterscheidung ist mehr als Begriffskosmetik. Wer in einer Klausur schreibt, eine Regelung sei „medienpolitisch falsch", hat die Frage verfehlt. Gefragt ist, ob sie **rechtmäßig** ist — ob sie sich also innerhalb des Rahmens bewegt, den Verfassung und Unionsrecht setzen. Innerhalb dieses Rahmens darf die Politik auch Entscheidungen treffen, die man für unklug hält.
+Die Unterscheidung ist mehr als Begriffskosmetik. Wer in einer Klausur schreibt, eine Regelung sei „medienpolitisch falsch", hat die Frage verfehlt. Gefragt ist, ob sie **rechtmäßig** ist, ob sie sich also innerhalb des Rahmens bewegt, den Verfassung und Unionsrecht setzen. Innerhalb dieses Rahmens darf die Politik auch Entscheidungen treffen, die man für unklug hält.
 
 ## Historische Entwicklung
-Früher lebten wir in einer Welt der "Mangelverwaltung": begrenzte Frequenzen beim Rundfunk, riesige Investitionen für einen Fernsehsender. Wer senden wollte, brauchte eine knappe Ressource — und wo eine Ressource knapp ist, muss der Staat sie verteilen. Daraus erklärt sich die bis heute vergleichsweise dichte Regulierung des Rundfunks.
+Früher lebten wir in einer Welt der "Mangelverwaltung": begrenzte Frequenzen beim Rundfunk, riesige Investitionen für einen Fernsehsender. Wer senden wollte, brauchte eine knappe Ressource. Und wo eine Ressource knapp ist, muss der Staat sie verteilen. Daraus erklärt sich die bis heute vergleichsweise dichte Regulierung des Rundfunks.
 
 Heute befinden wir uns in der Welt des Überflusses an Informationen und medialen Angeboten, uns allen zugänglich über das Internet als Basisinfrastruktur. Die Knappheit hat die Seite gewechselt: Nicht der Sendeplatz ist knapp, sondern die **Aufmerksamkeit**.
 
-Damit verschieben sich auch die Problemlagen. Früher war die zentrale Frage: *Wer darf senden?* Es ging um Zulassung, Frequenzvergabe und die Kontrolle weniger mächtiger Veranstalter. Heute darf im Grundsatz jeder senden — und die Frage lautet: *Wer wird gehört?* An die Stelle der Sendeerlaubnis tritt der Algorithmus, der Reichweite zuteilt.
+Damit verschieben sich auch die Problemlagen. Früher war die zentrale Frage: *Wer darf senden?* Es ging um Zulassung, Frequenzvergabe und die Kontrolle weniger mächtiger Veranstalter. Heute darf im Grundsatz jeder senden, und die Frage lautet: *Wer wird gehört?* An die Stelle der Sendeerlaubnis tritt der Algorithmus, der Reichweite zuteilt.
 
-In Zeiten von Social Media fehlen zudem oft die klassischen journalistischen Filter. Wo früher eine Redaktion entschied, was Nachricht wird, entscheidet heute ein Empfehlungssystem, das auf Verweildauer optimiert. Gatekeeper wie Google oder Meta dominieren den Zugang zu Informationen. Darauf antwortet das Recht nicht mehr mit Zulassungsvorbehalten, sondern mit **Transparenz-, Sorgfalts- und Verfahrenspflichten** — der Grundgedanke des DSA, den Sie in den Einheiten 6 und 7 im Detail kennenlernen.
+In Zeiten von Social Media fehlen zudem oft die klassischen journalistischen Filter. Wo früher eine Redaktion entschied, was Nachricht wird, entscheidet heute ein Empfehlungssystem, das auf Verweildauer optimiert. Gatekeeper wie Google oder Meta dominieren den Zugang zu Informationen. Darauf antwortet das Recht nicht mehr mit Zulassungsvorbehalten, sondern mit **Transparenz-, Sorgfalts- und Verfahrenspflichten**. Das ist der Grundgedanke des DSA, den Sie in den Einheiten 6 und 7 im Detail kennenlernen.
 
-Eine dritte Verschiebung kommt hinzu: Medienrecht war lange nationales Recht, weil Medienmärkte national waren. Eine Zeitung erschien in Deutschland, ein Sender sendete in Bayern. Plattformen und KI-Dienste kennen diese Grenzen nicht. Deshalb ist die Regulierungsebene in den letzten Jahren so deutlich nach Brüssel gewandert — nicht aus Zentralisierungslust, sondern weil ein nationaler Alleingang gegenüber global agierenden Diensten weitgehend wirkungslos bliebe.
+Eine dritte Verschiebung kommt hinzu: Medienrecht war lange nationales Recht, weil Medienmärkte national waren. Eine Zeitung erschien in Deutschland, ein Sender sendete in Bayern. Plattformen und KI-Dienste kennen diese Grenzen nicht. Deshalb ist die Regulierungsebene in den letzten Jahren so deutlich nach Brüssel gewandert, und zwar nicht aus Zentralisierungslust, sondern weil ein nationaler Alleingang gegenüber global agierenden Diensten weitgehend wirkungslos bliebe.
 
-Diese historische Linie ist mehr als Hintergrundwissen, sie hat dogmatische Folgen. Wenn die Rechtfertigung einer Regulierung ursprünglich die **Knappheit** war — und die Knappheit verschwindet —, trägt die Rechtfertigung dann noch? Genau an dieser Frage entzündet sich die Dauerdebatte um Auftrag und Umfang des öffentlich-rechtlichen Rundfunks, der wir uns in Einheit 5 widmen.
+Diese historische Linie ist mehr als Hintergrundwissen, sie hat dogmatische Folgen. Wenn die Rechtfertigung einer Regulierung ursprünglich die **Knappheit** war und diese verschwindet, trägt die Rechtfertigung dann noch? Genau an dieser Frage entzündet sich die Dauerdebatte um Auftrag und Umfang des öffentlich-rechtlichen Rundfunks, der wir uns in Einheit 5 widmen.
 
-Sie erklärt zugleich, warum die Regulierung des Internets **anders konstruiert** ist als die des Rundfunks. Wo niemandem eine knappe Ressource zugeteilt werden muss, lässt sich auch kein Zulassungsvorbehalt rechtfertigen. Das Recht greift deshalb später an: nicht beim Zugang zum Markt, sondern beim Verhalten im Markt. Behalten Sie diesen Unterschied im Kopf — er erklärt die Bauweise fast jedes Rechtsakts, den wir in diesem Kurs behandeln.
+Sie erklärt zugleich, warum die Regulierung des Internets **anders konstruiert** ist als die des Rundfunks. Wo niemandem eine knappe Ressource zugeteilt werden muss, lässt sich auch kein Zulassungsvorbehalt rechtfertigen. Das Recht greift deshalb später an: nicht beim Zugang zum Markt, sondern beim Verhalten im Markt. Behalten Sie diesen Unterschied im Kopf, denn er erklärt die Bauweise fast jedes Rechtsakts, den wir in diesem Kurs behandeln.
 
 # Zusammenfassung und Begriffssicherung
 
@@ -373,5 +373,5 @@ Welche Aussagen treffen zu? Markieren Sie alle zutreffenden:
 
 ::: {.details}
 #### Ausblick auf Einheit 2
-Sie wissen jetzt, *wo* die Normen des Medienrechts herkommen. Als Nächstes geht es darum, *wie* sie wirken: Die Kommunikationsgrundrechte des Art. 5 GG sind nicht nur Abwehrrechte gegen den Staat, sondern strahlen auf das gesamte Recht aus — auch auf Streitigkeiten zwischen Privaten. Das ist der Schlüssel zu fast jedem medienrechtlichen Fall.
+Sie wissen jetzt, *wo* die Normen des Medienrechts herkommen. Als Nächstes geht es darum, *wie* sie wirken: Die Kommunikationsgrundrechte des Art. 5 GG sind nicht nur Abwehrrechte gegen den Staat, sondern strahlen auf das gesamte Recht aus, auch auf Streitigkeiten zwischen Privaten. Das ist der Schlüssel zu fast jedem medienrechtlichen Fall.
 :::

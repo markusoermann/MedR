@@ -35,7 +35,7 @@ format:
 
 # Ein Fall zum Einstieg
 
-Eine Regionalzeitung berichtet, gegen den Geschäftsführer eines örtlichen Pflegeheims werde wegen des Verdachts der Untreue ermittelt. Der Name steht im Artikel, ein Foto daneben. Die Redaktion stützt sich auf eine anonyme Quelle aus dem Heim und auf die Bestätigung der Staatsanwaltschaft, dass ein Verfahren läuft. Um eine Stellungnahme hat sie den Betroffenen nicht gebeten — man habe ihn „telefonisch nicht erreicht".
+Eine Regionalzeitung berichtet, gegen den Geschäftsführer eines örtlichen Pflegeheims werde wegen des Verdachts der Untreue ermittelt. Der Name steht im Artikel, ein Foto daneben. Die Redaktion stützt sich auf eine anonyme Quelle aus dem Heim und auf die Bestätigung der Staatsanwaltschaft, dass ein Verfahren läuft. Um eine Stellungnahme hat sie den Betroffenen nicht gebeten; man habe ihn „telefonisch nicht erreicht".
 
 Sechs Monate später wird das Verfahren eingestellt. Der Geschäftsführer hat inzwischen seine Stelle verloren.
 
@@ -43,11 +43,11 @@ Drei Fragen stellen sich, und sie strukturieren diese Einheit:
 
 - Durfte überhaupt über einen bloßen **Verdacht** berichtet werden?
 - Durfte der **Name** genannt werden?
-- Und was kann der Betroffene jetzt noch verlangen — Unterlassung, Richtigstellung, Geld?
+- Und was kann der Betroffene jetzt noch verlangen: Unterlassung, Richtigstellung, Geld?
 
 # Einführung und rechtliche Verankerung
 
-Während die Meinungs- und Pressefreiheit den Medienschaffenden einen großen Freiraum garantieren, ist das **Allgemeine Persönlichkeitsrecht (APR)** die "Notbremse" zum Schutz derjenigen, die Gegenstand der Kommunikation sind. Es ist die wichtigste – und oft einzige – Handhabe von Betroffenen gegen verletzende mediale Berichterstattung oder öffentliche Meinungsäußerungen.
+Während die Meinungs- und Pressefreiheit den Medienschaffenden einen großen Freiraum garantieren, ist das **Allgemeine Persönlichkeitsrecht (APR)** die "Notbremse" zum Schutz derjenigen, die Gegenstand der Kommunikation sind. Es ist die wichtigste (und oft einzige) Handhabe von Betroffenen gegen verletzende mediale Berichterstattung oder öffentliche Meinungsäußerungen.
 
 ## Die Funktion des APR
 
@@ -72,9 +72,9 @@ Das APR ist ein Rahmenrecht. Das bedeutet: Seine Reichweite steht nicht absolut 
 
 ::: {.details}
 #### Warum „Rahmenrecht" eine prüfungsrelevante Weiche ist
-Bei den meisten Rechtsgütern des § 823 Abs. 1 BGB — Leben, Körper, Eigentum — **indiziert** die Verletzung die Rechtswidrigkeit. Wer ein fremdes Auto beschädigt, handelt rechtswidrig; der Schädiger muss einen Rechtfertigungsgrund vorbringen.
+Bei den meisten Rechtsgütern des § 823 Abs. 1 BGB (Leben, Körper, Eigentum) **indiziert** die Verletzung die Rechtswidrigkeit. Wer ein fremdes Auto beschädigt, handelt rechtswidrig; der Schädiger muss einen Rechtfertigungsgrund vorbringen.
 
-Beim APR ist das **umgekehrt**. Weil seine Grenzen nicht feststehen, folgt aus der Beeinträchtigung noch nicht die Rechtswidrigkeit. Sie muss **positiv festgestellt** werden — durch Abwägung mit den kollidierenden Grundrechten der Gegenseite.
+Beim APR ist das **umgekehrt**. Weil seine Grenzen nicht feststehen, folgt aus der Beeinträchtigung noch nicht die Rechtswidrigkeit. Sie muss **positiv festgestellt** werden, und zwar durch Abwägung mit den kollidierenden Grundrechten der Gegenseite.
 
 Praktisch heißt das: In einer Klausur zum APR ist die Abwägung nicht ein Prüfungspunkt unter vielen, sondern **der Kern der Arbeit**. Wer sie in zwei Sätzen abhandelt, hat die Aufgabe nicht erfasst.
 :::
@@ -87,7 +87,7 @@ Die Rechtsprechung hat das APR in Dimensionen und wie eine Zwiebel in verschiede
 
 Dieses Recht garantiert den Rückzug aus der Öffentlichkeit. Hier greift die berühmte **Sphärentheorie** des BVerfG:
 
-1.  **Intimsphäre:** Der unantastbare Kern (Gefühlswelt, Sexualität). Schutz: Absolut - hier wird nicht weiter abgewogen.
+1.  **Intimsphäre:** Der unantastbare Kern (Gefühlswelt, Sexualität). Schutz: Absolut. Hier wird nicht weiter abgewogen.
 2.  **Privatsphäre:** Das Leben im familiären oder häuslichen Kreis. Schutz: Stark, Abwägung nötig.
 3.  **Sozialsphäre:** Interaktion mit der Außenwelt (Beruf, Politik). Schutz: Schwächer.
 4.  **Öffentlichkeitssphäre:** Verhalten im Rampenlicht. Schutz: Gering.
@@ -109,13 +109,13 @@ Die Sphäre bestimmt nicht das Ergebnis, aber das **Gewicht**, mit dem das Pers�
 4.  Der Inhalt eines Tagebuchs, das ihr entwendet wurde.
 
 ::: {.solution}
-**Zu 1 — Öffentlichkeitssphäre.** Amtsausübung ist der Kernbereich öffentlicher Kontrolle. Das Informationsinteresse überwiegt praktisch immer.
+**Zu 1: Öffentlichkeitssphäre.** Amtsausübung ist der Kernbereich öffentlicher Kontrolle. Das Informationsinteresse überwiegt praktisch immer.
 
-**Zu 2 — Sozialsphäre.** Berufliche Nebentätigkeit berührt die Amtsführung (Interessenkonflikte) und ist daher regelmäßig berichtsfähig. Der Schutz ist schwächer, aber nicht null: Reine Geschäftsinterna ohne Bezug zum Mandat bleiben geschützt.
+**Zu 2: Sozialsphäre.** Berufliche Nebentätigkeit berührt die Amtsführung (Interessenkonflikte) und ist daher regelmäßig berichtsfähig. Der Schutz ist schwächer, aber nicht null: Reine Geschäftsinterna ohne Bezug zum Mandat bleiben geschützt.
 
-**Zu 3 — Privatsphäre.** Hier kippt es. Eine Eheprobleme-Story hat ohne besonderen Bezug zur Amtsführung keinen Informationswert, der den Eingriff rechtfertigt. Anders läge es, wenn die Abgeordnete selbst mit ihrem Familienbild Wahlkampf gemacht hätte — dann greift die **Selbstöffnung** (siehe unten).
+**Zu 3: Privatsphäre.** Hier kippt es. Eine Eheprobleme-Story hat ohne besonderen Bezug zur Amtsführung keinen Informationswert, der den Eingriff rechtfertigt. Anders läge es, wenn die Abgeordnete selbst mit ihrem Familienbild Wahlkampf gemacht hätte. Dann greift die **Selbstöffnung** (siehe unten).
 
-**Zu 4 — Intimsphäre.** Hier endet die Abwägung. Höchstpersönliche Aufzeichnungen, zumal rechtswidrig erlangte, sind dem Zugriff entzogen. Auch ein hohes öffentliches Interesse rechtfertigt die Veröffentlichung nicht.
+**Zu 4: Intimsphäre.** Hier endet die Abwägung. Höchstpersönliche Aufzeichnungen, zumal rechtswidrig erlangte, sind dem Zugriff entzogen. Auch ein hohes öffentliches Interesse rechtfertigt die Veröffentlichung nicht.
 
 **Die Lehre:** Dieselbe Person hat je nach Lebensbereich einen völlig unterschiedlichen Schutz. Fragen Sie nie „Ist sie eine öffentliche Person?", sondern „**Welche Sphäre** ist betroffen?"
 :::
@@ -125,7 +125,7 @@ Die Sphäre bestimmt nicht das Ergebnis, aber das **Gewicht**, mit dem das Pers�
 #### Exkurs: Die "Selbstöffnung"
 Wer seine Privatsphäre selbst vermarktet (z. B. durch "Homestorys" in Hochglanzmagazinen), verringert seinen Schutzanspruch. Wer die Tür selbst aufmacht, kann sich später schwerer darüber beschweren, dass sich jemand für das dahinter interessiert und darüber berichtet.
 
-**Grenze:** Die Selbstöffnung wirkt nur **themenbezogen**. Wer ein Interview über seine Kinder gibt, hat damit nicht zugleich seine Gesundheitsdaten freigegeben. Und sie ist **widerruflich** — ein einmal geöffneter Bereich bleibt nicht auf Dauer offen.
+**Grenze:** Die Selbstöffnung wirkt nur **themenbezogen**. Wer ein Interview über seine Kinder gibt, hat damit nicht zugleich seine Gesundheitsdaten freigegeben. Und sie ist **widerruflich**: Ein einmal geöffneter Bereich bleibt nicht auf Dauer offen.
 :::
 
 ## Recht der Selbstdarstellung und Selbstbestimmung
@@ -139,14 +139,14 @@ Wer seine Privatsphäre selbst vermarktet (z. B. durch "Homestorys" in Hochglanz
 
 Darf man über jemanden berichten, der "nur" verdächtigt wird, aber noch nicht rechtskräftig verurteilt ist? Ja, aber die Hürden sind hoch. Ein "medialer Pranger" soll verhindert werden.
 
-Der Grund für die hohen Anforderungen liegt in der Asymmetrie des Schadens: Die Unschuldsvermutung schützt den Beschuldigten im **Verfahren** — gegen die öffentliche Vorverurteilung hilft sie nicht. Eine Einstellung des Verfahrens erreicht nie die Reichweite der ursprünglichen Meldung.
+Der Grund für die hohen Anforderungen liegt in der Asymmetrie des Schadens: Die Unschuldsvermutung schützt den Beschuldigten im **Verfahren**; gegen die öffentliche Vorverurteilung hilft sie nicht. Eine Einstellung des Verfahrens erreicht nie die Reichweite der ursprünglichen Meldung.
 
 ::: {.flip-card}
 #### Die vier Voraussetzungen der Verdachtsberichterstattung
-1. **Mindestbestand an Beweistatsachen** — bloße Gerüchte genügen nicht.
+1. **Mindestbestand an Beweistatsachen:** Bloße Gerüchte genügen nicht.
 2. **Sorgfältige Recherche**, deren Intensität mit der Schwere des Vorwurfs steigt.
 3. **Gelegenheit zur Stellungnahme** für den Betroffenen.
-4. **Keine Vorverurteilung** — die Darstellung muss den Verdachtscharakter offenlegen.
+4. **Keine Vorverurteilung:** Die Darstellung muss den Verdachtscharakter offenlegen.
 
 Hinzu kommt ein **gewichtiges öffentliches Interesse** gerade an dieser Information.
 :::
@@ -160,11 +160,11 @@ Prüfen Sie die vier Voraussetzungen am Bericht über den Heim-Geschäftsführer
 
 **Sorgfältige Recherche:** Zweifelhaft. Bei einem Vorwurf dieser Tragweite ist eine einzige anonyme Quelle dünn.
 
-**Gelegenheit zur Stellungnahme:** **(−) Hier liegt der klare Fehler.** Ein einzelner erfolgloser Telefonversuch genügt nicht. Die Redaktion hätte schriftlich anfragen und eine angemessene Frist setzen müssen. Dieses Erfordernis ist kein Formalismus — es ist das einzige Instrument, mit dem der Betroffene die Darstellung noch beeinflussen kann, **bevor** der Schaden eintritt.
+**Gelegenheit zur Stellungnahme:** **(−) Hier liegt der klare Fehler.** Ein einzelner erfolgloser Telefonversuch genügt nicht. Die Redaktion hätte schriftlich anfragen und eine angemessene Frist setzen müssen. Dieses Erfordernis ist kein Formalismus, sondern das einzige Instrument, mit dem der Betroffene die Darstellung noch beeinflussen kann, **bevor** der Schaden eintritt.
 
 **Keine Vorverurteilung:** Zu prüfen anhand der konkreten Formulierungen.
 
-**Namensnennung:** Eigenständig zu prüfen und bei Verdachtsberichterstattung die **Ausnahme**. Sie verlangt ein gesteigertes öffentliches Interesse gerade an der Identität. Bei einem lokalen Geschäftsführer ohne Amt liegt das fern — anders als etwa bei einem Minister.
+**Namensnennung:** Eigenständig zu prüfen und bei Verdachtsberichterstattung die **Ausnahme**. Sie verlangt ein gesteigertes öffentliches Interesse gerade an der Identität. Bei einem lokalen Geschäftsführer ohne Amt liegt das fern, anders als etwa bei einem Minister.
 
 **Ergebnis:** Die Berichterstattung war mangels Stellungnahmegelegenheit und wegen der Namensnennung rechtswidrig. Welche Ansprüche daraus folgen, sehen Sie am Ende dieser Einheit.
 :::
@@ -182,7 +182,7 @@ Welche Pflichten gelten bei der Verdachtsberichterstattung?
 Journalist/-innen müssen daher eine "mentale Checkliste" abarbeiten, bevor sie mit einem Verdacht an die Öffentlichkeit gehen:
 
 <iframe src="widgets/kapitel-03/widget-verdacht.html" 
-        width="100%" height="450px" frameborder="0"
+        width="100%" height="560px" frameborder="0"
         title="Checkliste: Anforderungen an die Verdachtsberichterstattung">
 </iframe>
 
@@ -200,9 +200,9 @@ Diese Gesetze, die die Kommunikationsfreiheiten einschränken, müssen nach der 
 #### Die drei Ehrdelikte auseinanderhalten
 Eine Unterscheidung, die regelmäßig misslingt:
 
-- **§ 185 StGB (Beleidigung):** Kundgabe der **Missachtung** — typischerweise ein Werturteil („Sie Idiot").
+- **§ 185 StGB (Beleidigung):** Kundgabe der **Missachtung**, typischerweise ein Werturteil („Sie Idiot").
 - **§ 186 StGB (Üble Nachrede):** Behauptung einer **ehrenrührigen Tatsache** gegenüber Dritten, deren Wahrheit **nicht erweislich** ist. Beachten Sie die Beweislastverteilung: Nicht der Betroffene muss die Unwahrheit beweisen, sondern der Äußernde die Wahrheit.
-- **§ 187 StGB (Verleumdung):** Dasselbe, aber **wider besseres Wissen** — der Äußernde weiß, dass es falsch ist.
+- **§ 187 StGB (Verleumdung):** Dasselbe, aber **wider besseres Wissen**: Der Äußernde weiß, dass es falsch ist.
 
 Die Linie verläuft also zwischen Werturteil (§ 185) und Tatsachenbehauptung (§§ 186, 187), und innerhalb der Tatsachen nach dem Kenntnisstand des Äußernden. Damit sind Sie wieder bei der Weichenstellung aus Einheit 2.
 :::
@@ -215,7 +215,7 @@ Es gibt aber auch beim Ehrschutz eine Situation, in der die Abwägung endet (wie
 #### Gegenbeispiel: Warum Schmähkritik fast nie vorliegt
 Studierende greifen gern zur Schmähkritik, weil sie die Abwägung erspart. Genau deshalb ist Vorsicht geboten: Die Rechtsprechung legt den Begriff **ausgesprochen eng** aus.
 
-Schmähkritik liegt **nicht** schon vor, wenn eine Äußerung überzogen, ausfällig oder unsachlich ist. Erforderlich ist, dass die **Diffamierung der Person im Vordergrund** steht und ein Sachbezug vollständig fehlt. Solange eine Äußerung — und sei sie noch so scharf — noch an eine Sachauseinandersetzung anknüpft, bleibt es bei der Abwägung.
+Schmähkritik liegt **nicht** schon vor, wenn eine Äußerung überzogen, ausfällig oder unsachlich ist. Erforderlich ist, dass die **Diffamierung der Person im Vordergrund** steht und ein Sachbezug vollständig fehlt. Solange eine Äußerung, sei sie auch noch so scharf, noch an eine Sachauseinandersetzung anknüpft, bleibt es bei der Abwägung.
 
 **Konsequenz für die Klausur:** Wer Schmähkritik annimmt, muss das besonders sorgfältig begründen. Der sichere Weg ist, die Abwägung trotzdem hilfsweise durchzuführen.
 :::
@@ -233,16 +233,16 @@ Niemand muss sich vergangene Verfehlungen ewig vorhalten lassen. In **"Recht auf
 
 Der entscheidende Faktor ist der **Zeitablauf**, nicht eine nachträglich veränderte Sachlage: Ein Archivbeitrag darf zunächst rechtmäßig online stehen. Auf Beanstandung hin muss der Verlag aber prüfen, ob die Auffindbarkeit *über den Namen* nach langer Zeit noch gerechtfertigt ist, und gegebenenfalls Schutzvorkehrungen gegen die Suchmaschinen-Indexierung treffen.
 
-> **Merken Sie sich die Richtung der Abwägung:** Das BVerfG hat gerade *keinen* generellen Vorrang des Persönlichkeitsrechts angenommen. Es bleibt bei der Einzelfallabwägung – der Zeitablauf verschiebt nur ihr Gewicht.
+> **Merken Sie sich die Richtung der Abwägung:** Das BVerfG hat gerade *keinen* generellen Vorrang des Persönlichkeitsrechts angenommen. Es bleibt bei der Einzelfallabwägung; der Zeitablauf verschiebt nur ihr Gewicht.
 
 ## Postmortales Persönlichkeitsrecht
 
-Das APR als Grundrecht endet mit dem Tod – Träger von Grundrechten können nur Lebende sein. Trotzdem ist der Verstorbene nicht schutzlos. Halten Sie zwei Stränge auseinander:
+Das APR als Grundrecht endet mit dem Tod, weil Träger von Grundrechten nur Lebende sein können. Trotzdem ist der Verstorbene nicht schutzlos. Halten Sie zwei Stränge auseinander:
 
 1.  **Ideeller Schutz** über die fortwirkende **Menschenwürde** ([Art. 1 Abs. 1 GG](https://www.gesetze-im-internet.de/gg/art_1.html)). Grundlegend die *Mephisto*-Entscheidung (BVerfG, Beschl. v. 24.02.1971 – 1 BvR 435/68, BVerfGE 30, 173). Dieser Schutz ist **nicht** vererblich; ihn nehmen Angehörige treuhänderisch wahr. Er verblasst mit zunehmendem zeitlichem Abstand.
-2.  **Vermögenswerte Bestandteile** – etwa die kommerzielle Verwertbarkeit von Name und Bildnis – sind dagegen **vererblich**. Das hat der BGH in *Marlene Dietrich* entschieden (Urt. v. 01.12.1999 – I ZR 49/97, BGHZ 143, 214), wobei das Urteil auch die Stimme als Merkmal mit wirtschaftlichem Wert nennt; die Erben können Schadensersatz für unerlaubte Werbenutzung verlangen.
+2.  **Vermögenswerte Bestandteile** (etwa die kommerzielle Verwertbarkeit von Name und Bildnis) sind dagegen **vererblich**. Das hat der BGH in *Marlene Dietrich* entschieden (Urt. v. 01.12.1999 – I ZR 49/97, BGHZ 143, 214), wobei das Urteil auch die Stimme als Merkmal mit wirtschaftlichem Wert nennt; die Erben können Schadensersatz für unerlaubte Werbenutzung verlangen.
 
-> **Präzision bei der Fundstelle:** Für das **Recht am eigenen Bild** gilt speziell [§ 22 Satz 3 KUG](https://www.gesetze-im-internet.de/kunsturhg/__22.html): Bis zum Ablauf von **zehn Jahren** nach dem Tod ist die Einwilligung der Angehörigen erforderlich. § 1922 BGB regelt nur die Gesamtrechtsnachfolge als solche – als Beleg für den postmortalen Bildnisschutz taugt er nicht.
+> **Präzision bei der Fundstelle:** Für das **Recht am eigenen Bild** gilt speziell [§ 22 Satz 3 KUG](https://www.gesetze-im-internet.de/kunsturhg/__22.html): Bis zum Ablauf von **zehn Jahren** nach dem Tod ist die Einwilligung der Angehörigen erforderlich. § 1922 BGB regelt nur die Gesamtrechtsnachfolge als solche. Als Beleg für den postmortalen Bildnisschutz taugt er nicht.
 
 # Zivilrechtliche Durchsetzung
 
@@ -252,14 +252,14 @@ Wenn das APR verletzt wurde, schlägt die Stunde der zivilrechtlichen Ansprüche
 
 1.  **Unterlassung ([§ 1004 BGB](https://www.gesetze-im-internet.de/bgb/__1004.html) analog):** "Hör auf damit!" Setzt **Wiederholungsgefahr** voraus, die bei einer bereits erfolgten Verletzung vermutet wird. Kein Verschulden erforderlich.
 2.  **Gegendarstellung:** "Meine Version der Geschichte." Die Anspruchsgrundlage hängt vom Medium ab: für journalistisch-redaktionelle **Telemedien** [§ 20 MStV](https://www.gesetze-bayern.de/Content/Document/MStV-20), für die **Presse** das jeweilige Landespressegesetz, für den **Rundfunk** die Landesmediengesetze. Eine einheitliche Norm gibt es nicht.
-3.  **Berichtigung/Widerruf:** "Du hast mich durch eine falsche Aussage verletzt - stelle das richtig!" Setzt eine **unwahre Tatsachenbehauptung** voraus — bei Meinungen gibt es nichts zu berichtigen.
+3.  **Berichtigung/Widerruf:** "Du hast mich durch eine falsche Aussage verletzt, stelle das richtig!" Setzt eine **unwahre Tatsachenbehauptung** voraus; bei Meinungen gibt es nichts zu berichtigen.
 4.  **Geldentschädigung:** "Das war so schlimm, dass nur Geld den Schmerz (oder den kalkulierten Rechtsbruch) lindert." Die **Ausnahme**, nicht die Regel: erforderlich ist eine **schwerwiegende** Verletzung, die sich nicht anders ausgleichen lässt.
 
 ::: {.details}
 #### Gegendarstellung: der am meisten unterschätzte Anspruch
 Die Gegendarstellung hat eine Eigenart, die sie praktisch mächtig macht: Sie ist **unabhängig von der Wahrheit**. Das Medium muss sie auch dann abdrucken, wenn seine ursprüngliche Behauptung zutraf.
 
-Der Grund ist das Prinzip der Waffengleichheit — wer öffentlich angegriffen wird, soll öffentlich antworten können, ohne zuvor einen Wahrheitsbeweis führen zu müssen. Deshalb gelten im Gegenzug strenge formale Anforderungen: Die Gegendarstellung muss sich auf **tatsächliche Angaben** beschränken, unverzüglich verlangt werden und darf keine Wertungen enthalten.
+Der Grund ist das Prinzip der Waffengleichheit: Wer öffentlich angegriffen wird, soll öffentlich antworten können, ohne zuvor einen Wahrheitsbeweis führen zu müssen. Deshalb gelten im Gegenzug strenge formale Anforderungen: Die Gegendarstellung muss sich auf **tatsächliche Angaben** beschränken, unverzüglich verlangt werden und darf keine Wertungen enthalten.
 :::
 
 ::: {.case-study}
@@ -269,7 +269,7 @@ Welche Ansprüche hat der Heim-Geschäftsführer?
 ::: {.solution}
 **Unterlassung** (§ 1004 analog i.V.m. § 823 Abs. 1 BGB): (+) Die Berichterstattung war mangels Stellungnahmegelegenheit rechtswidrig; Wiederholungsgefahr wird vermutet. Kein Verschulden nötig.
 
-**Gegendarstellung:** (+) hinsichtlich der Tatsachenbehauptungen — aber nur, wenn er sie **unverzüglich** verlangt hat. Nach sechs Monaten ist dieser Anspruch praktisch verloren. Ein typischer Praxisfehler.
+**Gegendarstellung:** (+) hinsichtlich der Tatsachenbehauptungen, aber nur, wenn er sie **unverzüglich** verlangt hat. Nach sechs Monaten ist dieser Anspruch praktisch verloren. Ein typischer Praxisfehler.
 
 **Berichtigung:** Hier wird es differenziert. Die Aussage „es wird ermittelt" war im Zeitpunkt der Veröffentlichung **wahr**. Berichtigt werden kann nur Unwahres. In Betracht kommt aber ein Anspruch auf **nachträgliche Mitteilung der Verfahrenseinstellung**, weil der Artikel sonst einen unzutreffenden Gesamteindruck aufrechterhält.
 
@@ -281,7 +281,7 @@ Welche Ansprüche hat der Heim-Geschäftsführer?
 
 # Zusammenfassung und Begriffssicherung
 
-Das **APR** schützt diejenigen, über die kommuniziert wird. Es ist nicht ausdrücklich im Grundgesetz geregelt, sondern aus Art. 2 Abs. 1 i.V.m. Art. 1 Abs. 1 GG hergeleitet, und es ist ein **Rahmenrecht** — die Rechtswidrigkeit folgt nicht aus der Beeinträchtigung, sondern muss durch **Abwägung positiv festgestellt** werden.
+Das **APR** schützt diejenigen, über die kommuniziert wird. Es ist nicht ausdrücklich im Grundgesetz geregelt, sondern aus Art. 2 Abs. 1 i.V.m. Art. 1 Abs. 1 GG hergeleitet, und es ist ein **Rahmenrecht**: Die Rechtswidrigkeit folgt nicht aus der Beeinträchtigung, sondern muss durch **Abwägung positiv festgestellt** werden.
 
 Das Gewicht des Persönlichkeitsrechts in dieser Abwägung bestimmt die **Sphärentheorie**. Bei der **Verdachtsberichterstattung** treten vier besondere Voraussetzungen hinzu; die Namensnennung ist dabei eigenständig und restriktiv zu prüfen. Die **Schmähkritik** beendet die Abwägung, liegt aber selten vor.
 
@@ -295,7 +295,7 @@ Wenn Sie jeden dieser Begriffe in einem Satz erklären können, haben Sie die Ei
 :::
 
 ::: {.drag-exercise}
-In der Abwägung beim APR gilt: Je tiefer der Eingriff, desto unwahrscheinlicher ist eine Rechtfertigung. Das APR ist ein *Rahmenrecht*, weshalb die Rechtswidrigkeit stets positiv festgestellt werden muss. Bei der Verdachtsberichterstattung ist eine *Stellungnahme* des Betroffenen zwingend erforderlich.
+In der Abwägung beim APR gilt: Je tiefer der Eingriff, desto unwahrscheinlicher ist eine Rechtfertigung. Das APR ist ein *Rahmenrecht*, weshalb die Rechtswidrigkeit stets positiv festgestellt werden muss. Bei der Verdachtsberichterstattung ist regelmäßig eine *Stellungnahme* des Betroffenen erforderlich.
 :::
 
 ::: {.quick-check}
@@ -318,5 +318,5 @@ Eine Zeitung behauptet wahrheitsgemäß, ein Unternehmer sei vor 20 Jahren wegen
 
 ::: {.details}
 #### Ausblick auf Einheit 4
-Bisher ging es um Rechte und ihre Grenzen. Als Nächstes sehen wir uns an, **wer** im Medienbereich eigentlich wacht: Landesmedienanstalten, Kommissionen, Selbstkontrolleinrichtungen — und welche presserechtlichen Pflichten für alle gelten, die publizieren.
+Bisher ging es um Rechte und ihre Grenzen. Als Nächstes sehen wir uns an, **wer** im Medienbereich eigentlich wacht: Landesmedienanstalten, Kommissionen, Selbstkontrolleinrichtungen. Außerdem geht es darum, welche presserechtlichen Pflichten für alle gelten, die publizieren.
 :::

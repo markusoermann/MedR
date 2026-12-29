@@ -85,7 +85,8 @@
         const deathYearDisplay = document.getElementById('deathYear');
         const endYearDisplay = document.getElementById('endYear');
         const statusLabel = document.getElementById('statusLabel');
-        const currentYear = 2026;
+        const currentYear = new Date().getFullYear();
+        slider.max = currentYear;
 
         function update() {
             const deathYear = parseInt(slider.value);

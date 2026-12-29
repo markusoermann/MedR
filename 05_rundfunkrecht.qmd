@@ -40,20 +40,20 @@ Eines Tages erreicht sie ein Schreiben der Landesmedienanstalt: Ihr Angebot kön
 
 Die Studentin ist fassungslos. Sie sendet doch nur aus ihrem Wohnzimmer. Rundfunk, das seien doch ARD und RTL.
 
-Juristisch ist die Frage ernst zu nehmen — und sie führt direkt in den Kern dieser Einheit. Denn „Rundfunk" bedeutet im Verfassungsrecht etwas anderes als im Medienstaatsvertrag, und von dieser Unterscheidung hängt ab, ob die Studentin eine Lizenz braucht.
+Juristisch ist die Frage ernst zu nehmen, und sie führt direkt in den Kern dieser Einheit. Denn „Rundfunk" bedeutet im Verfassungsrecht etwas anderes als im Medienstaatsvertrag, und von dieser Unterscheidung hängt ab, ob die Studentin eine Lizenz braucht.
 
 # Einführung: Die besondere Rolle des Rundfunks
 
-Willkommen in der "Königsklasse" der Medienregulierung. Während die Presse sich weitgehend selbst reguliert, liegt der Rundfunk an einer rechtlich sehr kurzen Leine. Der Grund: sein Einfluss auf die Meinungsbildung ist so groß, dass das Bundesverfassungsgericht (BVerfG) ihn ehrfurchtsvoll als "Medium und Faktor" der individuellen und öffentlichen Meinungsbildung bezeichnet.
+Willkommen in der "Königsklasse" der Medienregulierung. Während die Presse sich weitgehend selbst reguliert, liegt der Rundfunk an einer rechtlich sehr kurzen Leine. Der Grund: Sein Einfluss auf die Meinungsbildung ist so groß, dass das Bundesverfassungsgericht (BVerfG) ihn ehrfurchtsvoll als "Medium und Faktor" der individuellen und öffentlichen Meinungsbildung bezeichnet.
 
-Warum dieses Misstrauen – oder besser: diese besondere Vorsicht?
+Warum dieses Misstrauen, oder besser: diese besondere Vorsicht?
 
 - **Suggestivkraft:** Bewegte Bilder und Ton haben eine enorme emotionale Überzeugungskraft. Sie wirken authentischer als bedrucktes Papier.
-- **Breitenwirkung:** Rundfunk erreicht die Massen gleichzeitig im heimischen Wohnzimmer – früher das Lagerfeuer der Nation, heute das digitale Endgerät.
+- **Breitenwirkung:** Rundfunk erreicht die Massen gleichzeitig im heimischen Wohnzimmer. Früher war das das Lagerfeuer der Nation, heute ist es das digitale Endgerät.
 
 ::: {.details}
-#### Die dritte Begründung — und warum sie bröckelt
-Historisch kam ein drittes Argument hinzu, das heute am meisten diskutiert wird: die **Frequenzknappheit**. Nur wenige konnten senden, also musste der Staat verteilen — und wer verteilt, darf auch Bedingungen stellen.
+#### Die dritte Begründung und warum sie bröckelt
+Historisch kam ein drittes Argument hinzu, das heute am meisten diskutiert wird: die **Frequenzknappheit**. Nur wenige konnten senden, also musste der Staat verteilen, und wer verteilt, darf auch Bedingungen stellen.
 
 Dieses Argument ist durch Kabel, Satellit und Internet weitgehend entfallen. Übrig bleiben Suggestivkraft und Breitenwirkung. Ob sie allein die vergleichsweise dichte Regulierung tragen, ist eine der Dauerfragen des Medienrechts. Das BVerfG hat seine Begründung entsprechend verschoben: Es stellt heute weniger auf Knappheit ab als auf die **Gefahr vorherrschender Meinungsmacht** und die Notwendigkeit, Vielfalt positiv zu sichern.
 :::
@@ -66,11 +66,11 @@ Denn wir müssen den weiten verfassungsrechtlichen Begriff vom engeren einfachge
 
 ## Der verfassungsrechtliche Begriff
 
-Das Grundgesetz denkt in ([Art. 5 Abs. 1 S. 2 Var. 2 GG](https://www.gesetze-im-internet.de/gg/art_5.html)) den Rundfunk groß. Um den Schutzbereich so weit wie möglich zu fassen, ist Rundfunk hier jede an die Allgemeinheit gerichtete Übertragung von medialen Inhalten mittels körperloser Signale (egal welche Technik). Erfasst sind also nicht nur traditionelle Rundfunksendungen in Radio und Fernsehen, sondern auch digitale Sendungen (z.B. Live-Streams).
+Das Grundgesetz denkt den Rundfunk in [Art. 5 Abs. 1 S. 2 Var. 2 GG](https://www.gesetze-im-internet.de/gg/art_5.html) groß. Um den Schutzbereich so weit wie möglich zu fassen, ist Rundfunk hier jede an die Allgemeinheit gerichtete Übertragung von medialen Inhalten mittels körperloser Signale (egal welche Technik). Erfasst sind also nicht nur traditionelle Rundfunksendungen in Radio und Fernsehen, sondern auch digitale Sendungen (z.B. Live-Streams).
 
 ## Der einfachgesetzliche Begriff
 
-Wenn es ans Eingemachte geht – nämlich um harte Pflichten und Lizenzen –, wird der Gesetzgeber strenger. Nach [§ 2 MStV](https://www.gesetze-bayern.de/Content/Document/MStV-2) (Medienstaatsvertrag der Länder) müssen sechs Kriterien *kumulativ* vorliegen:
+Wenn es ans Eingemachte geht, nämlich um harte Pflichten und Lizenzen, wird der Gesetzgeber strenger. Nach [§ 2 MStV](https://www.gesetze-bayern.de/Content/Document/MStV-2) (Medienstaatsvertrag der Länder) müssen sechs Kriterien *kumulativ* vorliegen:
 
 1.  **Sendeplan:** Verbreitung entlang eines festen Sendeplans.
 2.  **Journalistisch-redaktionell:** Die Inhalte müssen journalistisch-redaktionell zusammengestellt werden.
@@ -81,13 +81,13 @@ Wenn es ans Eingemachte geht – nämlich um harte Pflichten und Lizenzen –, w
 
 ::: {.details}
 #### Warum zwei Begriffe? Die Funktion der Unterscheidung
-Der Unterschied ist kein Schönheitsfehler, sondern Absicht — und er folgt aus der Funktion der beiden Ebenen.
+Der Unterschied ist kein Schönheitsfehler, sondern Absicht. Er folgt aus der Funktion der beiden Ebenen.
 
 Der **verfassungsrechtliche** Begriff bestimmt den **Schutzbereich** eines Grundrechts. Er muss weit sein, damit möglichst viel kommunikative Betätigung grundrechtlich geschützt ist. Ein enger Schutzbereich wäre eine Schwächung der Freiheit.
 
 Der **einfachgesetzliche** Begriff bestimmt dagegen, wen **Pflichten** treffen: Zulassung, Werbegrenzen, Jugendschutzvorgaben. Er muss eng sein, damit nicht jede Hobby-Übertragung einem Lizenzregime unterfällt.
 
-**Merken Sie sich die Richtung:** weit beim Schutz, eng bei der Belastung. Wer beide Begriffe verwechselt, kommt zu absurden Ergebnissen — etwa dass ein Videoanruf eine Sendelizenz braucht.
+**Merken Sie sich die Richtung:** weit beim Schutz, eng bei der Belastung. Wer beide Begriffe verwechselt, kommt zu absurden Ergebnissen, etwa dass ein Videoanruf eine Sendelizenz braucht.
 :::
 
 ::: {.case-study}
@@ -95,7 +95,7 @@ Der **einfachgesetzliche** Begriff bestimmt dagegen, wen **Pflichten** treffen: 
 Prüfen Sie die sechs Kriterien des § 2 Abs. 1 MStV durch.
 
 ::: {.solution}
-**Sendeplan:** (+) Dreimal wöchentlich zu festen Zeiten mit festem Ablauf — das ist ein Sendeplan.
+**Sendeplan:** (+) Dreimal wöchentlich zu festen Zeiten mit festem Ablauf, das ist ein Sendeplan.
 
 **Journalistisch-redaktionell:** (+) Aufbereitung aktueller politischer Ereignisse in festen Rubriken spricht dafür.
 
@@ -107,11 +107,11 @@ Prüfen Sie die sechs Kriterien des § 2 Abs. 1 MStV durch.
 
 **Mittels Telekommunikation:** (+) Das Internet zählt ausdrücklich dazu.
 
-**Zwischenergebnis:** Alle sechs Kriterien liegen vor — es handelt sich um Rundfunk im Sinne des MStV.
+**Zwischenergebnis:** Alle sechs Kriterien liegen vor; es handelt sich um Rundfunk im Sinne des MStV.
 
-**Aber Vorsicht vor dem Kurzschluss.** Daraus folgt noch keine Zulassungspflicht. Der MStV nimmt Angebote mit **geringer Reichweite** von der Zulassungspflicht aus; Nach § 54 Abs. 1 MStV sind Programme zulassungsfrei, die nur geringe Bedeutung für die Meinungsbildung entfalten oder im Sechsmonatsdurchschnitt weniger als 20.000 gleichzeitige Nutzer erreichen (auch nach Prognose). Eine Anzeige ist nicht nötig; eine Unbedenklichkeitsbescheinigung gibt es auf Antrag. Gezählt werden also gleichzeitige Nutzer, nicht Zuschauer pro Sendung: Erreicht der Stream auch im Sechsmonatsmittel 20.000 oder mehr gleichzeitig, hilft die Reichweitenschwelle nicht mehr, und es bliebe nur die geringe Meinungsbedeutung.
+**Aber Vorsicht vor dem Kurzschluss.** Daraus folgt noch keine Zulassungspflicht. Der MStV nimmt Angebote mit **geringer Reichweite** von der Zulassungspflicht aus. Nach § 54 Abs. 1 MStV sind Programme zulassungsfrei, die nur geringe Bedeutung für die Meinungsbildung entfalten oder im Sechsmonatsdurchschnitt weniger als 20.000 gleichzeitige Nutzer erreichen (auch nach Prognose). Eine Anzeige ist nicht nötig; eine Unbedenklichkeitsbescheinigung gibt es auf Antrag. Gezählt werden also gleichzeitige Nutzer, nicht Zuschauer pro Sendung: Erreicht der Stream auch im Sechsmonatsmittel 20.000 oder mehr gleichzeitig, hilft die Reichweitenschwelle nicht mehr, und es bliebe nur die geringe Meinungsbedeutung.
 
-**Die eigentliche Lehre:** Die Antwort lautet nicht „Twitch ist kein Rundfunk", sondern „es kommt auf die Ausgestaltung an". Ein unregelmäßiges Gaming-Stream ohne redaktionelle Zusammenstellung erfüllt die Kriterien nicht — derselbe Kanal mit festem Sendeplan und politischer Redaktion dagegen schon.
+**Die eigentliche Lehre:** Die Antwort lautet nicht „Twitch ist kein Rundfunk", sondern „es kommt auf die Ausgestaltung an". Ein unregelmäßiger Gaming-Stream ohne redaktionelle Zusammenstellung erfüllt die Kriterien nicht, derselbe Kanal mit festem Sendeplan und politischer Redaktion dagegen schon.
 :::
 :::
 
@@ -128,7 +128,7 @@ Die **Rundfunkfreiheit** ist ein "dienendes Grundrecht". Es schützt die Sender 
 #### Was „dienend" praktisch bedeutet
 Die Formel klingt harmlos, hat aber eine ungewöhnliche Folge: Aus der Rundfunkfreiheit erwächst nicht nur ein Abwehrrecht **gegen** den Staat, sondern ein **Gestaltungsauftrag** an ihn.
 
-Bei der Pressefreiheit genügt es, wenn der Staat sich heraushält — Vielfalt entsteht am Markt. Beim Rundfunk hat das BVerfG das anders beurteilt: Überließe man ihn allein dem Markt, drohte Konzentration und eine Verengung auf massenattraktive Inhalte. Der Gesetzgeber **muss** deshalb eine positive Ordnung schaffen, die Vielfalt sichert.
+Bei der Pressefreiheit genügt es, wenn der Staat sich heraushält; Vielfalt entsteht am Markt. Beim Rundfunk hat das BVerfG das anders beurteilt: Überließe man ihn allein dem Markt, drohte Konzentration und eine Verengung auf massenattraktive Inhalte. Der Gesetzgeber **muss** deshalb eine positive Ordnung schaffen, die Vielfalt sichert.
 
 Darin liegt der tiefere Grund für fast alles in dieser Einheit: für die Zulassungspflicht, für die Gremienaufsicht, für die Existenz eines beitragsfinanzierten öffentlich-rechtlichen Rundfunks.
 :::
@@ -150,19 +150,19 @@ Seit den 1980er Jahren (Stichwort: Kabelpilotprojekte) haben wir ein Nebeneinand
 
 ## Der Öffentlich-Rechtliche Rundfunk (ÖRR)
 
-- **Auftrag:** Einfachgesetzlich in [§ 26 MStV](https://www.gesetze-bayern.de/Content/Document/MStV-26) geregelt (Information, Bildung, Kultur, Unterhaltung). Verfassungsrechtlich abgesichert durch die Bestands- und Entwicklungsgarantie als Gewährleistungsgehalt der Rundfunkfreiheit. *Terminologischer Hinweis:* Der klassische Begriff **"Grundversorgung"** stammt aus der Rechtsprechung des BVerfG (4. Rundfunkurteil, BVerfGE 73, 118) – der MStV selbst spricht heute vom **"Auftrag"**.
+- **Auftrag:** Einfachgesetzlich in [§ 26 MStV](https://www.gesetze-bayern.de/Content/Document/MStV-26) geregelt (Information, Bildung, Kultur, Unterhaltung). Verfassungsrechtlich abgesichert durch die Bestands- und Entwicklungsgarantie als Gewährleistungsgehalt der Rundfunkfreiheit. *Terminologischer Hinweis:* Der klassische Begriff **"Grundversorgung"** stammt aus der Rechtsprechung des BVerfG (4. Rundfunkurteil, BVerfGE 73, 118), während der MStV selbst heute vom **"Auftrag"** spricht.
 - **Finanzierung:** Rundfunkbeitrag, unabhängig ermittelt durch die staatsferne **KEF** (Kommission zur Ermittlung des Finanzbedarfs).
-- **Vielfaltssicherung:** **Binnenpluralismus**. Die Kontrolleure für das Programm ("Rundfunkrat") müssen aus der Gesellschaft kommen. Nach dem **ZDF-Urteil** (BVerfG, Urt. v. 25.03.2014 – 1 BvF 1/11, BVerfGE 136, 9) darf der Anteil **staatlicher und staatsnaher** Mitglieder insgesamt **ein Drittel** der gesetzlichen Mitglieder eines Gremiums nicht übersteigen. Beachten Sie die Formulierung: Es geht nicht nur um amtierende Regierungsmitglieder, sondern auch um "staatsnahe" Personen – etwa Parteifunktionäre oder kommunale Wahlbeamte.
+- **Vielfaltssicherung:** **Binnenpluralismus**. Die Kontrolleure für das Programm ("Rundfunkrat") müssen aus der Gesellschaft kommen. Nach dem **ZDF-Urteil** (BVerfG, Urt. v. 25.03.2014 – 1 BvF 1/11, BVerfGE 136, 9) darf der Anteil **staatlicher und staatsnaher** Mitglieder insgesamt **ein Drittel** der gesetzlichen Mitglieder eines Gremiums nicht übersteigen. Beachten Sie die Formulierung: Es geht nicht nur um amtierende Regierungsmitglieder, sondern auch um "staatsnahe" Personen, etwa Parteifunktionäre oder kommunale Wahlbeamte.
 
 ::: {.details}
-#### Warum der Rundfunkbeitrag keine Steuer ist — und warum das zählt
+#### Warum der Rundfunkbeitrag keine Steuer ist und warum das zählt
 Der Rundfunkbeitrag wird regelmäßig als „Zwangsgebühr" oder „Rundfunksteuer" bezeichnet. Juristisch ist beides falsch, und der Unterschied ist kompetenzrechtlich entscheidend.
 
-Eine **Steuer** wird voraussetzungslos erhoben und fließt in den allgemeinen Haushalt — für Steuern wäre nach Art. 105 GG weitgehend der **Bund** zuständig. Die Länder könnten den ÖRR also gar nicht über eine Steuer finanzieren.
+Eine **Steuer** wird voraussetzungslos erhoben und fließt in den allgemeinen Haushalt. Für Steuern wäre nach Art. 105 GG weitgehend der **Bund** zuständig. Die Länder könnten den ÖRR also gar nicht über eine Steuer finanzieren.
 
 Ein **Beitrag** wird dagegen für einen individuell zurechenbaren **Vorteil** erhoben. Genau darauf stützt das BVerfG die Konstruktion: Der abzugeltende Vorteil liegt in der **Möglichkeit**, das öffentlich-rechtliche Angebot zu nutzen (Urt. v. 18.07.2018 – 1 BvR 1675/16 u.a., BVerfGE 149, 222). Ob tatsächlich ein Empfangsgerät vorhanden ist oder jemand einschalten will, spielt deshalb keine Rolle.
 
-**Eine Ausnahme hat das Gericht beanstandet:** Die Beitragspflicht für **Zweitwohnungen** war mit dem Gleichheitssatz unvereinbar — für dieselbe Nutzungsmöglichkeit darf niemand mehrfach zahlen. Diese Vorschrift musste der Gesetzgeber ändern.
+**Eine Ausnahme hat das Gericht beanstandet:** Die Beitragspflicht für **Zweitwohnungen** war mit dem Gleichheitssatz unvereinbar, denn für dieselbe Nutzungsmöglichkeit darf niemand mehrfach zahlen. Diese Vorschrift musste der Gesetzgeber ändern.
 :::
 
 ## Der Private Rundfunk
@@ -173,7 +173,7 @@ Ein **Beitrag** wird dagegen für einen individuell zurechenbaren **Vorteil** er
 
 ::: {.flip-card}
 #### Binnen- und Außenpluralismus
-**Binnenpluralismus:** Die Vielfalt wird *innerhalb* eines Anbieters hergestellt — durch plural besetzte Gremien und einen Programmauftrag, der alle gesellschaftlichen Gruppen abbilden soll. Modell des ÖRR.
+**Binnenpluralismus:** Die Vielfalt wird *innerhalb* eines Anbieters hergestellt, nämlich durch plural besetzte Gremien und einen Programmauftrag, der alle gesellschaftlichen Gruppen abbilden soll. Modell des ÖRR.
 
 **Außenpluralismus:** Die Vielfalt entsteht *zwischen* mehreren Anbietern. Der einzelne Sender darf einseitig sein, solange das Gesamtangebot ausgewogen ist. Modell des privaten Rundfunks.
 :::
@@ -193,13 +193,13 @@ Beurteilen Sie jeweils, ob der Vorwurf rechtlich trägt:
 2.  In einem Rundfunkrat sitzen von 60 Mitgliedern 25 Vertreterinnen und Vertreter von Regierung, Parteien und Kommunalverbänden.
 
 ::: {.solution}
-**Zu 1 — der Vorwurf trägt nicht.** Für den privaten Rundfunk gilt das Modell des **Außenpluralismus**. Der einzelne Anbieter *darf* eine Richtung haben; Vielfalt soll aus dem Nebeneinander vieler Anbieter entstehen. Eine Pflicht zur Binnenausgewogenheit träfe ihn nur, wenn er vorherrschende Meinungsmacht erlangte.
+**Zu 1: Der Vorwurf trägt nicht.** Für den privaten Rundfunk gilt das Modell des **Außenpluralismus**. Der einzelne Anbieter *darf* eine Richtung haben; Vielfalt soll aus dem Nebeneinander vieler Anbieter entstehen. Eine Pflicht zur Binnenausgewogenheit träfe ihn nur, wenn er vorherrschende Meinungsmacht erlangte.
 
-Das ist kein Nachlassen des Vielfaltsgedankens, sondern eine andere Technik, ihn zu verwirklichen — und sie liegt näher an der Pressefreiheit, wo niemand von einer Zeitung Ausgewogenheit verlangt.
+Das ist kein Nachlassen des Vielfaltsgedankens, sondern eine andere Technik, ihn zu verwirklichen. Sie liegt näher an der Pressefreiheit, wo niemand von einer Zeitung Ausgewogenheit verlangt.
 
-**Zu 2 — der Vorwurf trägt.** 25 von 60 Mitgliedern sind mehr als ein Drittel (20). Nach dem ZDF-Urteil ist der Anteil **staatlicher und staatsnaher** Mitglieder auf ein Drittel begrenzt. Kommunalverbände zählen dabei mit — die Drittelgrenze erfasst nicht nur die Regierungsbank.
+**Zu 2: Der Vorwurf trägt.** 25 von 60 Mitgliedern sind mehr als ein Drittel (20). Nach dem ZDF-Urteil ist der Anteil **staatlicher und staatsnaher** Mitglieder auf ein Drittel begrenzt. Kommunalverbände zählen dabei mit, denn die Drittelgrenze erfasst nicht nur die Regierungsbank.
 
-**Die Lehre:** Dasselbe Ziel — Vielfalt — wird in beiden Säulen mit **unterschiedlichen Instrumenten** verfolgt. Prüfen Sie deshalb immer zuerst, in welcher Säule Sie sich befinden.
+**Die Lehre:** Dasselbe Ziel, nämlich Vielfalt, wird in beiden Säulen mit **unterschiedlichen Instrumenten** verfolgt. Prüfen Sie deshalb immer zuerst, in welcher Säule Sie sich befinden.
 :::
 :::
 
@@ -214,14 +214,14 @@ Warum braucht privater Rundfunk eine Zulassung, eine Zeitung aber nicht?
 
 # Medienkonvergenz: Wenn Grenzen verschwimmen
 
-Die Digitalisierung ist der Stresstest für das traditionelle Rundfunkrecht. Denn heute treffen vorher getrennte Mediengattungen auf einer Verbreitungsinfrastruktur zusammen: Dem Internet. Damit verschwimmen die Grenzen zwischen Presse und Rundfunk sowie den entsprechenden Medienmärkten, es entstehen neue Konkurrenzverhältnisse und es stellen sich neue Fragen:
+Die Digitalisierung ist der Stresstest für das traditionelle Rundfunkrecht. Denn heute treffen vorher getrennte Mediengattungen auf einer Verbreitungsinfrastruktur zusammen: dem Internet. Damit verschwimmen die Grenzen zwischen Presse und Rundfunk sowie den entsprechenden Medienmärkten, es entstehen neue Konkurrenzverhältnisse und es stellen sich neue Fragen:
 
 Darf etwa die beitragsfinanzierte ARD eine **Tagesschau-App** anbieten, die aussieht wie die App einer Tageszeitung? Die privaten Verlage schrien "Wettbewerbsverzerrung!".
 
-Die rechtliche Antwort darauf steht in [§ 30 Abs. 7 MStV](https://www.gesetze-bayern.de/Content/Document/MStV-30) – und sie ist durch den **Siebten Medienänderungsstaatsvertrag (in Kraft seit 1. Dezember 2025)** deutlich verschärft worden.
+Die rechtliche Antwort darauf steht in [§ 30 Abs. 7 MStV](https://www.gesetze-bayern.de/Content/Document/MStV-30). Sie ist durch den **Siebten Medienänderungsstaatsvertrag (in Kraft seit 1. Dezember 2025)** deutlich verschärft worden.
 
 ::: {.details}
-#### Die neue Textregel – wichtig für SoSe 2027
+#### Die neue Textregel: wichtig für SoSe 2027
 Früher waren nur *nichtsendungsbezogene* presseähnliche Angebote verboten. Heute gilt zweierlei:
 
 1.  Eigene Portale und Telemedien auf Drittplattformen dürfen **jeweils nicht presseähnlich** sein.
@@ -229,10 +229,10 @@ Früher waren nur *nichtsendungsbezogene* presseähnliche Angebote verboten. Heu
 
 Text ist nur noch in acht enumerierten Fällen zulässig: sendungsbegleitende Texte, Angebotsübersichten, Schlagzeilen zu aktuellen Ereignissen (einschließlich begleitender Echtzeitberichterstattung), Faktenchecks, Informationen über die Rundfunkanstalt selbst, Maßnahmen zur Barrierefreiheit, die nach der Anlage zum MStV zulässigen Chats und Foren sowie Informationen, die aufgrund gesetzlicher Pflicht in Textform vorzuhalten sind.
 
-**Übergangsregel:** Nach § 121d MStV gilt die neue Fassung *nicht* für Texte, die bis zum 1. Dezember 2025 bereits veröffentlicht waren – für diese bleibt die alte Rechtslage maßgeblich. Altbestand und Neubestand unterliegen also unterschiedlichen Regeln.
+**Übergangsregel:** Nach § 121d MStV gilt die neue Fassung *nicht* für Texte, die bis zum 1. Dezember 2025 bereits veröffentlicht waren. Für diese bleibt die alte Rechtslage maßgeblich. Altbestand und Neubestand unterliegen also unterschiedlichen Regeln.
 :::
 
-Zusätzlich muss jedes **neue** Telemedienangebot – oder die **wesentliche Änderung** eines bestehenden – ein Prüfverfahren durchlaufen. Es steht heute in [§ 30a MStV](https://www.gesetze-bayern.de/Content/Document/MStV-30a) ("Telemedienkonzepte"); eingebürgert hat sich dafür der Name **Dreistufentest** (oder *Public Value Test*), der im Gesetz selbst nicht vorkommt. Nach § 30a Abs. 4 MStV ist darzulegen,
+Zusätzlich muss jedes **neue** Telemedienangebot (oder die **wesentliche Änderung** eines bestehenden) ein Prüfverfahren durchlaufen. Es steht heute in [§ 30a MStV](https://www.gesetze-bayern.de/Content/Document/MStV-30a) ("Telemedienkonzepte"); eingebürgert hat sich dafür der Name **Dreistufentest** (oder *Public Value Test*), der im Gesetz selbst nicht vorkommt. Nach § 30a Abs. 4 MStV ist darzulegen,
 
 1.  inwieweit das Angebot den **demokratischen, sozialen und kulturellen Bedürfnissen** der Gesellschaft entspricht,
 
@@ -240,7 +240,7 @@ Zusätzlich muss jedes **neue** Telemedienangebot – oder die **wesentliche Än
 
 3.  welcher **finanzielle Aufwand** erforderlich ist.
 
-Vor der Entscheidung ist Dritten – also auch den Zeitungsverlagen – mindestens **sechs Wochen** lang Gelegenheit zur Stellungnahme zu geben (§ 30a Abs. 5 MStV).
+Vor der Entscheidung ist Dritten, also auch den Zeitungsverlagen, mindestens **sechs Wochen** lang Gelegenheit zur Stellungnahme zu geben (§ 30a Abs. 5 MStV).
 
 Der folgende Ablauf zeigt die Stationen dieses Prüfverfahrens:
 
@@ -258,11 +258,11 @@ Beurteilen Sie nach § 30 Abs. 7 MStV in der Fassung seit dem 1. Dezember 2025:
 3.  Ein Faktencheck zu einer kursierenden Falschbehauptung, überwiegend als Text.
 
 ::: {.solution}
-**Zu 1 — unzulässig.** Ausführliche Texthintergründe ohne Sendungsbezug sind weder sendungsbegleitend noch eine Schlagzeile noch ein Faktencheck. Sie fallen unter keine der acht Ausnahmen und widersprechen der Vorgabe, dass eigene Portale im Schwerpunkt mit Bewegtbild oder Ton zu gestalten sind.
+**Zu 1: unzulässig.** Ausführliche Texthintergründe ohne Sendungsbezug sind weder sendungsbegleitend noch eine Schlagzeile noch ein Faktencheck. Sie fallen unter keine der acht Ausnahmen und widersprechen der Vorgabe, dass eigene Portale im Schwerpunkt mit Bewegtbild oder Ton zu gestalten sind.
 
-**Zu 2 — zulässig.** „Schlagzeilen zu aktuellen Ereignissen, einschließlich begleitender Echtzeitberichterstattung" sind ausdrücklich erlaubt. Der Liveticker zu einem tagesaktuellen Ereignis ist der Musterfall dieser Ausnahme.
+**Zu 2: zulässig.** „Schlagzeilen zu aktuellen Ereignissen, einschließlich begleitender Echtzeitberichterstattung" sind ausdrücklich erlaubt. Der Liveticker zu einem tagesaktuellen Ereignis ist der Musterfall dieser Ausnahme.
 
-**Zu 3 — zulässig.** „Faktenchecks" sind eigens aufgeführt. Bemerkenswert ist, dass der Gesetzgeber sie trotz ihrer notwendig textlichen Form zugelassen hat — ein Zugeständnis an die Desinformationsbekämpfung.
+**Zu 3: zulässig.** „Faktenchecks" sind eigens aufgeführt. Bemerkenswert ist, dass der Gesetzgeber sie trotz ihrer notwendig textlichen Form zugelassen hat, ein Zugeständnis an die Desinformationsbekämpfung.
 
 **Prüfungshinweis:** Arbeiten Sie den Katalog der acht Ausnahmen ab, statt frei zu argumentieren. Und denken Sie an § 121d MStV: Für vor dem 1. Dezember 2025 veröffentlichte Texte gilt noch die alte Fassung.
 :::
@@ -270,19 +270,19 @@ Beurteilen Sie nach § 30 Abs. 7 MStV in der Fassung seit dem 1. Dezember 2025:
 
 # Plattformregulierung
 
-Wer heute entscheidet, was auf der Startseite von Smart-TVs oder in Suchmaschinen oben steht, hat erhebliche publizistische Macht (Gatekeeper-Funktion). Der MStV reagiert auf **zwei** Ebenen – halten Sie die Adressaten auseinander:
+Wer heute entscheidet, was auf der Startseite von Smart-TVs oder in Suchmaschinen oben steht, hat erhebliche publizistische Macht (Gatekeeper-Funktion). Der MStV reagiert auf **zwei** Ebenen. Halten Sie die Adressaten auseinander:
 
 **Medienplattformen** (z. B. Kabelnetze, Smart-TV-Oberflächen, Streaming-Aggregatoren):
 
 - **Belegung ("Must-carry", [§ 81 MStV](https://www.gesetze-bayern.de/Content/Document/MStV-81)):** Bestimmte Programme müssen übertragen werden.
 - **Auffindbarkeit ([§ 84 MStV](https://www.gesetze-bayern.de/Content/Document/MStV-84)):** Angebote mit besonderem Beitrag zur Meinungsvielfalt müssen in Benutzeroberflächen leicht auffindbar sein.
 
-**Medienintermediäre** (z. B. Suchmaschinen, soziale Netzwerke, News-Aggregatoren – sie aggregieren journalistisch-redaktionelle Inhalte *Dritter*):
+**Medienintermediäre** (z. B. Suchmaschinen, soziale Netzwerke, News-Aggregatoren, die journalistisch-redaktionelle Inhalte *Dritter* aggregieren):
 
 - **Transparenz ([§ 93 MStV](https://www.gesetze-bayern.de/Content/Document/MStV-93)):** Die zentralen Kriterien von Aggregation, Selektion und Präsentation müssen offengelegt werden.
 - **Diskriminierungsfreiheit ([§ 94 MStV](https://www.gesetze-bayern.de/Content/Document/MStV-94)):** Journalistisch-redaktionelle Angebote dürfen nicht unbillig systematisch benachteiligt werden.
 
-> **Verwechslungsgefahr:** Der DMA (Einheit 8) adressiert dieselben Unternehmen – aber aus **Wettbewerbs**sicht. Der MStV schaut auf die **Meinungsvielfalt**. Beide Regime gelten nebeneinander.
+> **Verwechslungsgefahr:** Der DMA (Einheit 8) adressiert dieselben Unternehmen, aber aus **Wettbewerbs**sicht. Der MStV schaut auf die **Meinungsvielfalt**. Beide Regime gelten nebeneinander.
 
 # Zusammenfassung und Begriffssicherung
 
@@ -325,5 +325,5 @@ Ein Smart-TV-Hersteller platziert die Mediathek eines großen Anbieters prominen
 
 ::: {.details}
 #### Ausblick auf Einheit 6
-Bisher ging es um Rundfunk — ein Angebot, das jemand *veranstaltet*. In der nächsten Einheit wenden wir uns Diensten zu, die nur **vermitteln**, was andere hochladen. Damit wechseln wir von der Vielfaltssicherung zur **Haftung**: Wer trägt die Verantwortung für fremde Inhalte?
+Bisher ging es um Rundfunk, also um ein Angebot, das jemand *veranstaltet*. In der nächsten Einheit wenden wir uns Diensten zu, die nur **vermitteln**, was andere hochladen. Damit wechseln wir von der Vielfaltssicherung zur **Haftung**: Wer trägt die Verantwortung für fremde Inhalte?
 :::

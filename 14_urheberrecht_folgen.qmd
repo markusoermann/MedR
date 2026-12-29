@@ -38,13 +38,13 @@ Eine Fotografin entdeckt eines ihrer Bilder auf der Website eines mittelständis
 
 Auf ihre Nachricht antwortet die Geschäftsführung freundlich und ehrlich verblüfft: Eine Agentur habe die Seite gebaut, man habe das Bild für frei verfügbar gehalten, und man nehme es selbstverständlich sofort herunter.
 
-Damit ist die Sache erledigt? Keineswegs. Die Fotografin hat gegen das Unternehmen mindestens **vier** verschiedene Ansprüche — und nur bei zweien davon kommt es überhaupt darauf an, ob jemandem ein Vorwurf zu machen ist.
+Damit ist die Sache erledigt? Keineswegs. Die Fotografin hat gegen das Unternehmen mindestens **vier** verschiedene Ansprüche, und nur bei zweien davon kommt es überhaupt darauf an, ob jemandem ein Vorwurf zu machen ist.
 
 Welche das sind, und warum guter Glaube hier so wenig hilft, zeigt diese Einheit.
 
 # Einleitung
 
-Was passiert eigentlich, wenn die schönen Regeln der letzten Einheiten missachtet werden? Wenn fremde Werke ohne Lizenz und ohne Schranke genutzt werden, bietet das Urheberrecht vielen Reaktionsmöglichkeiten. Das Urheberrecht ist kein zahnloser Tiger – es bietet ein Arsenal an Rechtsfolgen und Instrumenten, von der teuren anwaltlichen Abmahnung bis zum Besuch der Staatsanwaltschaft.
+Was passiert eigentlich, wenn die schönen Regeln der letzten Einheiten missachtet werden? Wenn fremde Werke ohne Lizenz und ohne Schranke genutzt werden, kennt das Urheberrecht viele Reaktionsmöglichkeiten. Ein zahnloser Tiger ist es nicht: Es bietet ein Arsenal an Rechtsfolgen und Instrumenten, von der teuren anwaltlichen Abmahnung bis zum Besuch der Staatsanwaltschaft.
 
 # Das zivilrechtliche Anspruchssystem
 
@@ -52,14 +52,14 @@ Das Zivilrecht bietet für den Verletzten Anspruchsgrundlagen und prozessuale Mi
 
 ## Unterlassung und Beseitigung
 
-Die Ansprüche nach [§ 97 Abs. 1 UrhG](https://www.gesetze-im-internet.de/urhg/__97.html) sind die Klassiker der zivilrechtlichen Durchsetzung von Urheberrechtsverletzungen - im ersten Schritt oft durch eine anwaltliche Abmahnung. 
+Die Ansprüche nach [§ 97 Abs. 1 UrhG](https://www.gesetze-im-internet.de/urhg/__97.html) sind die Klassiker der zivilrechtlichen Durchsetzung von Urheberrechtsverletzungen, im ersten Schritt oft durch eine anwaltliche Abmahnung. 
 
 *   **Beseitigung:** Den aktuellen Zustand beenden (z.B. das Foto von der Website löschen).
 *   **Unterlassung:** Ein Versprechen für die Zukunft, die Tat nie wieder zu begehen.
 
 ::: {.details}
 #### Wichtig: Verschuldensunabhängigkeit
-Einer der häufigsten Irrtümer in der Praxis: "Ich wusste gar nicht, dass das Bild geschützt ist!" Für [§ 97 Abs. 1 UrhG](https://www.gesetze-im-internet.de/urhg/__97.html) ist das völlig egal. Wer objektiv gegen das Recht verstößt, haftet auf Unterlassung – auch ohne Vorsatz oder Fahrlässigkeit. Die Abmahnkosten trägt der Verletzer trotzdem.
+Einer der häufigsten Irrtümer in der Praxis: "Ich wusste gar nicht, dass das Bild geschützt ist!" Für [§ 97 Abs. 1 UrhG](https://www.gesetze-im-internet.de/urhg/__97.html) ist das völlig egal. Wer objektiv gegen das Recht verstößt, haftet auf Unterlassung, auch ohne Vorsatz oder Fahrlässigkeit. Die Abmahnkosten trägt der Verletzer trotzdem.
 :::
 
 In der folgenden Übersicht sehen Sie, welche Ansprüche vom Verschulden abhängen und welche nicht:
@@ -92,7 +92,7 @@ Vergleichen Sie die verschiedenen Berechnungsarten:
 Blogger B nutzt ein professionelles Foto einer Agentur für seinen Wander-Guide. Er dachte, "Internet-Bilder sind gratis". Die Agentur verlangt Unterlassung und Schadensersatz in Höhe von 500 € (übliche Lizenz).
 
 ::: {.solution}
-B muss das Bild löschen und die Unterlassungserklärung abgeben (verschuldensunabhängig). Er haftet zudem auf Schadensersatz nach der **Lizenzanalogie** (§ 97 Abs. 2 UrhG), da er zumindest fahrlässig gehandelt hat – im Urheberrecht gilt eine strenge Prüfungspflicht für genutzte Inhalte.
+B muss das Bild löschen und die Unterlassungserklärung abgeben (verschuldensunabhängig). Er haftet zudem auf Schadensersatz nach der **Lizenzanalogie** (§ 97 Abs. 2 UrhG), da er zumindest fahrlässig gehandelt hat; im Urheberrecht gilt eine strenge Prüfungspflicht für genutzte Inhalte.
 :::
 :::
 
@@ -116,15 +116,15 @@ Ein wichtiger Mechanismus ist das **Strafantragserfordernis** ([§ 109 UrhG](htt
 Ein Verlag nutzt unlizenziert eine Illustration auf einem Buchcover. Die Auflage beträgt 5.000 Exemplare. Welche Berechnungsart wählt die Urheberin?
 
 ::: {.solution}
-**Konkreter Schaden:** Sie müsste darlegen, welchen Auftrag sie wegen der Verletzung verloren hat. Das gelingt selten — woher soll sie wissen, welcher Kunde deshalb absprang? **Praktisch kaum beweisbar.**
+**Konkreter Schaden:** Sie müsste darlegen, welchen Auftrag sie wegen der Verletzung verloren hat. Das gelingt selten. Woher soll sie wissen, welcher Kunde deshalb absprang? **Praktisch kaum beweisbar.**
 
-**Gewinnabschöpfung:** Der Verletzergewinn wäre herauszugeben — allerdings nur, soweit er **gerade auf der Rechtsverletzung** beruht. Bei einem Buchcover ist das schwer zu isolieren: Verkauft sich das Buch wegen des Covers, wegen des Autors oder wegen des Themas? Der Anteil müsste geschätzt werden.
+**Gewinnabschöpfung:** Der Verletzergewinn wäre herauszugeben, allerdings nur, soweit er **gerade auf der Rechtsverletzung** beruht. Bei einem Buchcover ist das schwer zu isolieren: Verkauft sich das Buch wegen des Covers, wegen des Autors oder wegen des Themas? Der Anteil müsste geschätzt werden.
 
 **Lizenzanalogie:** Gefragt wird, was vernünftige Parteien für eine Coverlizenz bei 5.000 Exemplaren vereinbart hätten. Als Anhaltspunkt dienen übliche Honorartabellen. **Beweislastärmste und deshalb praktisch dominierende Variante.**
 
 **Ergebnis:** In aller Regel die Lizenzanalogie. Das Wahlrecht besteht theoretisch dreifach, praktisch ist es meist eine Entscheidung für den gangbaren Weg.
 
-**Ein häufiger Irrtum zum Schluss:** Die Lizenzanalogie ist keine Strafe. Sie stellt den Urheber so, als wäre ordentlich lizenziert worden — der Verletzer zahlt also im Grundsatz nicht mehr als ein redlicher Lizenznehmer. Deshalb diskutiert man Zuschläge, etwa bei fehlender Urheberbenennung.
+**Ein häufiger Irrtum zum Schluss:** Die Lizenzanalogie ist keine Strafe. Sie stellt den Urheber so, als wäre ordentlich lizenziert worden. Der Verletzer zahlt also im Grundsatz nicht mehr als ein redlicher Lizenznehmer. Deshalb diskutiert man Zuschläge, etwa bei fehlender Urheberbenennung.
 :::
 :::
 
@@ -132,7 +132,7 @@ Ein Verlag nutzt unlizenziert eine Illustration auf einem Buchcover. Die Auflage
 
 Denken Sie an die Einheiten zum Recht der Digitalen Dienste (6) und zu den Sorgfaltspflichten nach DSA (7) zurück: Danach stellt sich zunächst die Frage, inwieweit Plattformen für Urheberrechtsverletzungen ihrer Nutzer verantwortlich sind und ob auch in diesem Bereich die Haftungsprivilegien der DSA gelten. 
 
-Seit Einführung des [**Urheberrechts-Diensteanbieter-Gesetzes (UrhDaG)**](https://www.gesetze-im-internet.de/urhdag/BJNR121500021.html#BJNR121500021BJNG000100000) zur Umsetzung der sog. [DSM-Richtlinie der EU](https://eur-lex.europa.eu/legal-content/DE/TXT/PDF/?uri=CELEX:32019L0790) treffen Plattformen im Urheberrecht besondere Pflichten - sonst haften sie:
+Seit Einführung des [**Urheberrechts-Diensteanbieter-Gesetzes (UrhDaG)**](https://www.gesetze-im-internet.de/urhdag/BJNR121500021.html#BJNR121500021BJNG000100000) zur Umsetzung der sog. [DSM-Richtlinie der EU](https://eur-lex.europa.eu/legal-content/DE/TXT/PDF/?uri=CELEX:32019L0790) treffen Plattformen im Urheberrecht besondere Pflichten; andernfalls haften sie:
 
 **Der Prüfungs-Flowchart nach UrhDaG:**
 
@@ -157,17 +157,17 @@ Der *Red Button* dient dem Schutz *zeitkritischer Inhalte*, während die *mutma�
 Prüfen Sie, was die Fotografin verlangen kann.
 
 ::: {.solution}
-**1. Beseitigung** (§ 97 Abs. 1 UrhG): Das Bild muss von der Website verschwinden. **Verschuldensunabhängig** — der gute Glaube ist irrelevant.
+**1. Beseitigung** (§ 97 Abs. 1 UrhG): Das Bild muss von der Website verschwinden. **Verschuldensunabhängig**: Der gute Glaube ist irrelevant.
 
 **2. Unterlassung** (§ 97 Abs. 1 UrhG): Die bloße Löschung genügt nicht. Die **Wiederholungsgefahr** wird durch die begangene Verletzung vermutet und entfällt regelmäßig erst mit einer **strafbewehrten Unterlassungserklärung**. Genau deshalb reicht „wir haben es ja entfernt" nicht aus. Ebenfalls verschuldensunabhängig.
 
-**3. Schadensersatz** (§ 97 Abs. 2 UrhG): Hier kommt es auf **Verschulden** an — und hier scheitert der gute Glaube. Im Urheberrecht gilt eine **strenge Prüfungspflicht**: Wer fremde Inhalte nutzt, muss sich über die Rechtslage vergewissern. Die Annahme, ein Bild im Netz sei frei verwendbar, ist fahrlässig. Dass eine Agentur eingeschaltet war, entlastet das Unternehmen gegenüber der Fotografin nicht; es kann allenfalls intern Regress nehmen.
+**3. Schadensersatz** (§ 97 Abs. 2 UrhG): Hier kommt es auf **Verschulden** an, und hier scheitert der gute Glaube. Im Urheberrecht gilt eine **strenge Prüfungspflicht**: Wer fremde Inhalte nutzt, muss sich über die Rechtslage vergewissern. Die Annahme, ein Bild im Netz sei frei verwendbar, ist fahrlässig. Dass eine Agentur eingeschaltet war, entlastet das Unternehmen gegenüber der Fotografin nicht; es kann allenfalls intern Regress nehmen.
 
 Berechnet wird typischerweise nach der **Lizenzanalogie**: Was hätten vernünftige Parteien für zwei Jahre Nutzung auf einer Unternehmensseite vereinbart?
 
 **4. Auskunft** (§ 101 UrhG): Um den Schaden überhaupt beziffern zu können, muss die Fotografin wissen, wie lange und in welchem Umfang genutzt wurde.
 
-**Hinzu kommt** ein möglicher Zuschlag, wenn der Urhebervermerk entfernt wurde — das betrifft § 13 UrhG und damit eine eigenständige Verletzung (Einheit 12).
+**Hinzu kommt** ein möglicher Zuschlag, wenn der Urhebervermerk entfernt wurde. Das betrifft § 13 UrhG und damit eine eigenständige Verletzung (Einheit 12).
 
 **Die Lehre:** Sortieren Sie Ansprüche immer zuerst danach, ob sie **Verschulden** voraussetzen. Das halbiert die Prüfung.
 :::
@@ -190,13 +190,13 @@ Bei der Prüfung von zivilrechtlichen Ansprüchen nach § 97 UrhG nutzen Sie die
 
 # Zusammenfassung und Begriffssicherung
 
-Das zivilrechtliche Anspruchssystem des § 97 UrhG ist zweigeteilt. **Beseitigung und Unterlassung** nach Absatz 1 sind **verschuldensunabhängig**; sie greifen also auch bei gutem Glauben. **Schadensersatz** nach Absatz 2 setzt **Verschulden** voraus — wobei die Rechtsprechung strenge Prüfungspflichten annimmt, sodass Fahrlässigkeit schnell vorliegt.
+Das zivilrechtliche Anspruchssystem des § 97 UrhG ist zweigeteilt. **Beseitigung und Unterlassung** nach Absatz 1 sind **verschuldensunabhängig**; sie greifen also auch bei gutem Glauben. **Schadensersatz** nach Absatz 2 setzt **Verschulden** voraus, wobei die Rechtsprechung strenge Prüfungspflichten annimmt, sodass Fahrlässigkeit schnell vorliegt.
 
-Beim Schaden hat der Verletzte ein **Wahlrecht** zwischen drei Berechnungsarten: konkreter Schaden, Gewinnabschöpfung und — praktisch dominierend — **Lizenzanalogie**.
+Beim Schaden hat der Verletzte ein **Wahlrecht** zwischen drei Berechnungsarten: konkreter Schaden, Gewinnabschöpfung und die praktisch dominierende **Lizenzanalogie**.
 
 Flankiert wird das durch **Hilfsansprüche**: Auskunft (§ 101 UrhG), ohne die sich der Schaden nicht beziffern lässt, und Vernichtung (§ 98 UrhG).
 
-Strafrechtlich sind Urheberrechtsverletzungen nach § 106 UrhG regelmäßig **Vergehen**, keine Verbrechen, und sie setzen grundsätzlich einen **Strafantrag** voraus.
+Strafrechtlich sind Urheberrechtsverletzungen nach § 106 UrhG regelmäßig **Vergehen**, keine Verbrechen, und sie setzen grundsätzlich einen **Strafantrag** voraus. Strafbar ist nur vorsätzliches Handeln (§ 15 StGB); Fahrlässigkeit genügt nicht.
 
 Für Upload-Plattformen schafft das **UrhDaG** ein eigenes Regime zwischen Lizenzpflicht, Blockierung und der Vermutung erlaubter Nutzung.
 

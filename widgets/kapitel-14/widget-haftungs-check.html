@@ -20,52 +20,17 @@
             display: flex;
             justify-content: center;
             align-items: center;
+            flex-wrap: wrap;
             gap: 15px;
         }
 
-        .switch {
-            position: relative;
-            display: inline-block;
-            width: 60px;
-            height: 34px;
-        }
-
-        .switch input {
-            opacity: 0;
-            width: 0;
-            height: 0;
-        }
-
-        .slider {
-            position: absolute;
+        .toggle-container label {
             cursor: pointer;
-            top: 0;
-            left: 0;
-            right: 0;
-            bottom: 0;
-            background-color: #ccc;
-            transition: .4s;
-            border-radius: 34px;
+            font-weight: 500;
         }
 
-        .slider:before {
-            position: absolute;
-            content: "";
-            height: 26px;
-            width: 26px;
-            left: 4px;
-            bottom: 4px;
-            background-color: white;
-            transition: .4s;
-            border-radius: 50%;
-        }
-
-        input:checked+.slider {
-            background-color: #ff6a00;
-        }
-
-        input:checked+.slider:before {
-            transform: translateX(26px);
+        .toggle-container input {
+            accent-color: #ff6a00;
         }
 
         .items {
@@ -106,12 +71,9 @@
 
 <body>
     <div class="toggle-container">
-        <span>Unbewusst / Ohne Verschulden</span>
-        <label class="switch">
-            <input type="checkbox" id="v-toggle" onchange="update()">
-            <span class="slider"></span>
-        </label>
-        <span><strong>Vorsatz / Fahrlässigkeit</strong></span>
+        <label><input type="radio" name="v" value="0" checked onchange="update()"> Ohne Verschulden</label>
+        <label><input type="radio" name="v" value="1" onchange="update()"> Fahrlässigkeit</label>
+        <label><input type="radio" name="v" value="2" onchange="update()"> Vorsatz</label>
     </div>
 
     <div class="items">
@@ -128,28 +90,22 @@
             <span class="status-icon">✗</span>
         </div>
         <div id="i4" class="item inactive">
-            <span>Strafbarkeit (§ 106 UrhG)</span>
+            <span>Strafbarkeit (§ 106 UrhG, nur bei Vorsatz)</span>
             <span class="status-icon">✗</span>
         </div>
     </div>
 
     <script>
-        function update() {
-            const hasV = document.getElementById('v-toggle').checked;
-            const i3 = document.getElementById('i3');
-            const i4 = document.getElementById('i4');
+        function setItem(id, on) {
+            const el = document.getElementById(id);
+            el.className = on ? 'item active' : 'item inactive';
+            el.querySelector('.status-icon').innerText = on ? '✓' : '✗';
+        }
 
-            if (hasV) {
-                i3.className = 'item active';
-                i3.querySelector('.status-icon').innerText = '✓';
-                i4.className = 'item active';
-                i4.querySelector('.status-icon').innerText = '✓';
-            } else {
-                i3.className = 'item inactive';
-                i3.querySelector('.status-icon').innerText = '✗';
-                i4.className = 'item inactive';
-                i4.querySelector('.status-icon').innerText = '✗';
-            }
+        function update() {
+            const v = Number(document.querySelector('input[name="v"]:checked').value);
+            setItem('i3', v >= 1);
+            setItem('i4', v === 2);
         }
     </script>
 </body>

@@ -23,7 +23,7 @@ version: "2.0"
 format: moodle-html
 ---
 
-Willkommen bei **Urheber- und Medienrecht**, einem Pflichtmodul des Studiengangs Digitale Gesellschaft an der THWS. In fünfzehn Lerneinheiten führen wir vom Begriff und den Grundrechten des Medienrechts über die Regulierung von Presse, Rundfunk, Digitalen Diensten, Datenwirtschaft, Telekommunikation und Künstlicher Intelligenz bis zu den Grundlagen, Inhalten, Schranken und Rechtsfolgen des Urheberrechts. Vorkenntnisse werden vorausgesetzt, die Sie idealerweise im Modul "Einführung in das Recht" erworben haben.
+Willkommen bei **Urheber- und Medienrecht**, einem Pflichtmodul des Studiengangs Digitale Gesellschaft an der THWS. In fünfzehn Lerneinheiten führen wir vom Begriff und den Grundrechten des Medienrechts über die Regulierung von Presse, Rundfunk, Digitalen Diensten, Datenwirtschaft, Telekommunikation und Künstlicher Intelligenz bis zu den Grundlagen, Inhalten, Schranken und Rechtsfolgen des Urheberrechts. Vorausgesetzt werden Vorkenntnisse, die Sie idealerweise im Modul "Einführung in das Recht" erworben haben.
 
 Jede Einheit unten ist ein eigenständiges, interaktives Skript: Lesen Sie es im Browser, arbeiten Sie die eingebetteten Quick-Checks, Fallstudien und Übungen durch, und nutzen Sie bei Bedarf die PDF-Fassung zum Ausdrucken oder Nachschlagen.
 

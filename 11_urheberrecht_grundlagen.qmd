@@ -40,7 +40,7 @@ Eine Studentin fotografiert mit dem Handy ihr Mittagessen und stellt das Bild on
 
 Welches dieser drei Erzeugnisse ist urheberrechtlich geschützt?
 
-Die Antwort überrascht viele: **zwei von dreien** — und zwar nicht die beiden, die man zuerst vermuten würde. Warum das so ist, erklärt diese Einheit.
+Die Antwort überrascht viele: **zwei von dreien**, und zwar nicht die beiden, die man zuerst vermuten würde. Warum das so ist, erklärt diese Einheit.
 
 # Einleitung: Das Kapital der Kreativen
 
@@ -54,14 +54,14 @@ Das Urheberrecht ist Teil des sogenannten **Geistigen Eigentums** (Intellectual 
 
 Nach [§ 11 UrhG](http://www.gesetze-im-internet.de/urhg/__11.html) dient das Urhebergesetz zwei zentralen Zielen:
 
-1.  **Persönlichkeitsrechtlicher Schutz:** Das Werk wird als Ausdruck der Persönlichkeit des Schöpfers gesehen ("Das Werk ist mein Baby"). Der Urheber darf entscheiden, ob sein Name genannt wird und er kann sich gegen Entstellungen wehren. Diese Rechte sind unveräußerlich.
+1.  **Persönlichkeitsrechtlicher Schutz:** Das Werk wird als Ausdruck der Persönlichkeit des Schöpfers gesehen ("Das Werk ist mein Baby"). Der Urheber darf entscheiden, ob sein Name genannt wird, und er kann sich gegen Entstellungen wehren. Diese Rechte sind unveräußerlich.
 2.  **Ökonomischer Schutz (Verwertungsrechte):** Das Urheberrecht sichert dem Schöpfer die wirtschaftlichen Früchte seiner Arbeit. Es ermöglicht einen Markt für Kunst, Musik und Literatur, indem es "Trittbrettfahrer" (Free Rider) ausschließt.
 
 > Das deutsche Urheberrecht folgt der **monistischen Theorie**: Persönlichkeits- und Verwertungsrechte sind untrennbar miteinander verbunden. Man kann das eine nicht ohne das andere haben.
 
 ::: {.details}
 #### Historischer Exkurs: Vom Privileg zum Recht
-In der Antike gab es kein Urheberrecht. Künstler waren Handwerker. Erst die Erfindung des Buchdrucks und die anschließende "Nachdruckdebatte" der Aufklärung führten zum modernen Verständnis. Das heutige UrhG von 1965 ist eine Reaktion auf die Massenmedien – und wird heute durch die digitale Transformation erneut auf die Probe gestellt.
+In der Antike gab es kein Urheberrecht. Künstler waren Handwerker. Erst die Erfindung des Buchdrucks und die anschließende "Nachdruckdebatte" der Aufklärung führten zum modernen Verständnis. Das heutige UrhG von 1965 ist eine Reaktion auf die Massenmedien und wird heute durch die digitale Transformation erneut auf die Probe gestellt.
 :::
 
 # Das Schöpferprinzip: Der Mensch im Mittelpunkt
@@ -74,11 +74,11 @@ Einer der Grundsätze des deutschen Rechts ist das **Schöpferprinzip** ([§ 7 U
 
 ::: {.details}
 #### Was die Entstehung durch Realakt praktisch bedeutet
-Dass kein Register existiert, ist bequem — und hat eine unangenehme Kehrseite.
+Dass kein Register existiert, ist bequem und hat eine unangenehme Kehrseite.
 
 **Der Vorteil:** Schutz entsteht automatisch, ohne Formalien, ohne Gebühren, ohne Frist. Anders als beim Patent kann man ihn nicht versäumen.
 
-**Der Nachteil:** Es gibt keinen Nachweis. Im Streit muss darlegen, wer zuerst geschöpft hat — und das kann schwierig werden. Deshalb sind Zeitstempel, Rohdateien, Entwurfsversionen und Zeugen in der Praxis von erheblichem Wert. Ein Copyright-Vermerk begründet zwar kein Recht, kann aber die Urhebervermutung des § 10 UrhG auslösen, die die Beweislast verschiebt.
+**Der Nachteil:** Es gibt keinen Nachweis. Im Streit muss darlegen, wer zuerst geschöpft hat, und das kann schwierig werden. Deshalb sind Zeitstempel, Rohdateien, Entwurfsversionen und Zeugen in der Praxis von erheblichem Wert. Ein Copyright-Vermerk begründet zwar kein Recht, kann aber die Urhebervermutung des § 10 UrhG auslösen, die die Beweislast verschiebt.
 
 **Merken Sie sich die Unterscheidung:** Das © ist für die **Entstehung** bedeutungslos, für den **Beweis** nützlich.
 :::
@@ -96,14 +96,14 @@ Um die Schutzfähigkeit zu prüfen, nutzen wir in der juristischen Subsumtion **
 
 1.  **Persönliche Schöpfung:** Das Werk muss von einem Menschen stammen. Affen oder Algorithmen (KI) ohne menschliche Steuerung können keine Urheber sein.
 2.  **Geistiger Inhalt:** Es muss eine geistige Anstrengung oder ein kommunikativer Gehalt vorliegen. Ein bloßes handwerkliches Tätigwerden oder eine rein physische sportliche Leistung (z. B. ein geniales Tor im Fußball) hat keinen ausreichenden kommunikativen Gehalt.
-3.  **Formgebung:** Gedanken sind frei. Erst wenn die Idee die "Werkstatt des Kopfes" verlässt und in der Außenwelt wahrnehmbar wird (Skizze, Text, Ton), greift der Schutz. **Wichtig**: Bloße Ideen, Konzepte, Motive oder wissenschaftliche Erkenntnisse sind als solche nicht geschützt – sie müssen frei bleiben, um den kulturellen und wissenschaftlichen Fortschritt nicht zu blockieren.
+3.  **Formgebung:** Gedanken sind frei. Erst wenn die Idee die "Werkstatt des Kopfes" verlässt und in der Außenwelt wahrnehmbar wird (Skizze, Text, Ton), greift der Schutz. **Wichtig**: Bloße Ideen, Konzepte, Motive oder wissenschaftliche Erkenntnisse sind als solche nicht geschützt. Sie müssen frei bleiben, um den kulturellen und wissenschaftlichen Fortschritt nicht zu blockieren.
 4.  **Individualität (Schöpfungshöhe):** Dies ist die wichtigste Hürde. Das Werk muss sich vom Alltäglichen abheben. Es muss die "eigentümliche Note" des Schöpfers tragen.
 
 ::: {.details}
 #### Wie hoch liegt die Latte? Der "Geburtstagszug"
-Lange galt für **angewandte Kunst** – also Gebrauchsgegenstände mit Gestaltungsanspruch, etwa Möbel, Schmuck oder Spielzeug – eine **höhere** Schwelle als für die zweckfreie Kunst. Begründung: Für Designleistungen stehe ja das Geschmacksmuster- bzw. Designrecht zur Verfügung.
+Lange galt für **angewandte Kunst** (also Gebrauchsgegenstände mit Gestaltungsanspruch, etwa Möbel, Schmuck oder Spielzeug) eine **höhere** Schwelle als für die zweckfreie Kunst. Begründung: Für Designleistungen stehe ja das Geschmacksmuster- bzw. Designrecht zur Verfügung.
 
-Diese Zweiteilung hat der BGH 2013 aufgegeben (Urt. v. 13.11.2013 – I ZR 143/12, "Geburtstagszug"): An Werke der angewandten Kunst sind **grundsätzlich keine höheren Anforderungen** zu stellen als an Werke der zweckfreien Kunst. Seither gilt die "kleine Münze" auch hier – die Schwelle liegt also insgesamt **niedrig**.
+Diese Zweiteilung hat der BGH 2013 aufgegeben (Urt. v. 13.11.2013 – I ZR 143/12, "Geburtstagszug"): An Werke der angewandten Kunst sind **grundsätzlich keine höheren Anforderungen** zu stellen als an Werke der zweckfreien Kunst. Seither gilt die "kleine Münze" auch hier. Die Schwelle liegt also insgesamt **niedrig**.
 :::
 
 ::: {.drag-exercise}
@@ -112,7 +112,7 @@ Das Konzept der *Kleinen Münze* bedeutet, dass auch Werke mit sehr geringem kre
 
 ::: {.flip-card}
 #### Lichtbildwerk und Lichtbild
-Ein **Lichtbildwerk** (§ 2 Abs. 1 Nr. 5 UrhG) ist eine Fotografie mit Individualität — Bildausschnitt, Licht, Moment, Perspektive tragen eine persönliche Handschrift. Schutzdauer: 70 Jahre nach dem Tod.
+Ein **Lichtbildwerk** (§ 2 Abs. 1 Nr. 5 UrhG) ist eine Fotografie mit Individualität: Bildausschnitt, Licht, Moment, Perspektive tragen eine persönliche Handschrift. Schutzdauer: 70 Jahre nach dem Tod.
 
 Ein **Lichtbild** (§ 72 UrhG) ist jede andere Fotografie, auch die völlig alltägliche. Sie genießt ein **Leistungsschutzrecht**, das keine Schöpfungshöhe verlangt. Schutzdauer: 50 Jahre ab Erscheinen bzw. Herstellung.
 
@@ -123,8 +123,8 @@ Ein **Lichtbild** (§ 72 UrhG) ist jede andere Fotografie, auch die völlig allt
 
 Das Urheberrecht schützt niemals die Idee, sondern immer nur die **konkrete Ausgestaltung**. 
 
-*   **Idee:** "Ein Junge besucht eine Zauberschule" – Diese Idee ist frei.
-*   **Ausgestaltung:** Der konkrete Text von J.K. Rowling – Dieser ist geschützt.
+*   **Idee:** "Ein Junge besucht eine Zauberschule". Diese Idee ist frei.
+*   **Ausgestaltung:** Der konkrete Text von J.K. Rowling. Dieser ist geschützt.
 
 ::: {.case-study}
 #### Fall: Wo endet die freie Idee?
@@ -136,13 +136,13 @@ Eine Drehbuchautorin erfährt, dass ein Konkurrenzsender eine Serie plant, die i
 4.  Die konkrete Szenenfolge einer Episode.
 
 ::: {.solution}
-**Zu 1 — nicht schützbar.** Das ist eine bloße Idee. Sie muss frei bleiben, sonst könnte eine einzige Autorin ein ganzes Genre monopolisieren. Ideen, Konzepte, Stile und Methoden sind vom Schutz ausgenommen.
+**Zu 1: nicht schützbar.** Das ist eine bloße Idee. Sie muss frei bleiben, sonst könnte eine einzige Autorin ein ganzes Genre monopolisieren. Ideen, Konzepte, Stile und Methoden sind vom Schutz ausgenommen.
 
-**Zu 2 — schützbar.** Ein ausgearbeitetes Exposé hat **Form** angenommen: Die Figuren sind individualisiert, die Handlung strukturiert. Hier liegt eine persönliche geistige Schöpfung vor.
+**Zu 2: schützbar.** Ein ausgearbeitetes Exposé hat **Form** angenommen: Die Figuren sind individualisiert, die Handlung strukturiert. Hier liegt eine persönliche geistige Schöpfung vor.
 
-**Zu 3 — regelmäßig nicht urheberrechtlich.** Einzelne Wörter und Namen erreichen für sich genommen kaum die nötige Individualität. In Betracht kommen aber **andere** Rechte — Markenrecht, bei kommerzieller Verwertung auch wettbewerbsrechtliche Ansprüche.
+**Zu 3: regelmäßig nicht urheberrechtlich.** Einzelne Wörter und Namen erreichen für sich genommen kaum die nötige Individualität. In Betracht kommen aber **andere** Rechte: Markenrecht, bei kommerzieller Verwertung auch wettbewerbsrechtliche Ansprüche.
 
-**Zu 4 — schützbar.** Die konkrete Abfolge von Szenen ist Ausgestaltung, nicht Idee.
+**Zu 4: schützbar.** Die konkrete Abfolge von Szenen ist Ausgestaltung, nicht Idee.
 
 **Die Faustformel:** Je konkreter und detailreicher, desto eher Schutz. Fragen Sie sich: *Könnten zehn verschiedene Autorinnen aus dieser Vorgabe zehn völlig verschiedene Werke machen?* Wenn ja, ist es noch Idee.
 :::
@@ -175,15 +175,15 @@ Eine **Urheberrechtsverletzung** liegt nicht vor, da die Schutzfrist (70 Jahre n
 Prüfen Sie die Schutzfähigkeit.
 
 ::: {.solution}
-**Das Handyfoto vom Mittagessen — geschützt.** Das überrascht, ist aber eindeutig: Lichtbilder genießen nach § 72 UrhG auch dann Schutz, wenn ihnen jede Individualität fehlt. Der Gesetzgeber hat für Fotografien ein **Leistungsschutzrecht** geschaffen, das keine Schöpfungshöhe verlangt. Geschützt ist also selbst der banalste Schnappschuss — nur kürzer (50 Jahre) und als Lichtbild, nicht als Lichtbildwerk.
+**Das Handyfoto vom Mittagessen: geschützt.** Das überrascht, ist aber eindeutig: Lichtbilder genießen nach § 72 UrhG auch dann Schutz, wenn ihnen jede Individualität fehlt. Der Gesetzgeber hat für Fotografien ein **Leistungsschutzrecht** geschaffen, das keine Schöpfungshöhe verlangt. Geschützt ist also selbst der banalste Schnappschuss, nur kürzer (50 Jahre) und als Lichtbild, nicht als Lichtbildwerk.
 
-**Der Stuhlentwurf — geschützt.** Seit der *Geburtstagszug*-Entscheidung gelten für angewandte Kunst keine erhöhten Anforderungen mehr. Ein durchgestalteter Stuhl erreicht die „kleine Münze" ohne Weiteres. Parallel kann Designschutz bestehen — die Rechte schließen einander nicht aus.
+**Der Stuhlentwurf: geschützt.** Seit der *Geburtstagszug*-Entscheidung gelten für angewandte Kunst keine erhöhten Anforderungen mehr. Ein durchgestalteter Stuhl erreicht die „kleine Münze" ohne Weiteres. Parallel kann Designschutz bestehen. Die Rechte schließen einander nicht aus.
 
-**Das KI-Bild — nicht geschützt.** Hier fehlt die **persönliche** Schöpfung. Ein Prompt ist eine Anweisung, keine Formgestaltung; die konkrete Bildgestalt entsteht ohne menschliche Steuerung der Einzelheiten.
+**Das KI-Bild: nicht geschützt.** Hier fehlt die **persönliche** Schöpfung. Ein Prompt ist eine Anweisung, keine Formgestaltung; die konkrete Bildgestalt entsteht ohne menschliche Steuerung der Einzelheiten.
 
-**Die wichtige Präzisierung:** Sagen Sie nicht, das Bild sei „gemeinfrei". Gemeinfrei ist, was einmal geschützt war und es nicht mehr ist. Das KI-Bild war **nie schutzfähig** — es fällt gar nicht erst unter § 2 UrhG. Praktisch ist die Folge ähnlich (jeder darf es nutzen), die Begründung aber eine andere.
+**Die wichtige Präzisierung:** Sagen Sie nicht, das Bild sei „gemeinfrei". Gemeinfrei ist, was einmal geschützt war und es nicht mehr ist. Das KI-Bild war **nie schutzfähig**: Es fällt gar nicht erst unter § 2 UrhG. Praktisch ist die Folge ähnlich (jeder darf es nutzen), die Begründung aber eine andere.
 
-**Und die Gegenprobe:** Hätte die Redakteurin das Ergebnis anschließend erheblich überarbeitet, könnte an **ihrer Bearbeitung** ein Schutz entstehen — nicht am Output als solchem.
+**Und die Gegenprobe:** Hätte die Redakteurin das Ergebnis anschließend erheblich überarbeitet, könnte an **ihrer Bearbeitung** ein Schutz entstehen, nicht am Output als solchem.
 :::
 :::
 
@@ -202,9 +202,9 @@ Ein Angestellter schreibt im Auftrag seines Arbeitgebers ein Skript. Wer ist Urh
 
 Das Urheberrecht gehört zum **Geistigen Eigentum** und schützt nicht die Sache, sondern den geistigen Gehalt. Es verfolgt nach § 11 UrhG **zwei** Ziele zugleich: den Schutz der persönlichen Bindung zum Werk und die Sicherung der wirtschaftlichen Verwertung. Weil beide untrennbar verbunden sind (**monistische Theorie**), ist das Urheberrecht als Ganzes nicht übertragbar.
 
-Nach dem **Schöpferprinzip** (§ 7 UrhG) entsteht das Recht durch **Realakt** in der Person des Menschen, der schöpft — ohne Registrierung, ohne Vermerk, und niemals bei einer juristischen Person oder einer KI.
+Nach dem **Schöpferprinzip** (§ 7 UrhG) entsteht das Recht durch **Realakt** in der Person des Menschen, der schöpft. Es braucht weder Registrierung noch Vermerk, und bei einer juristischen Person oder einer KI entsteht es niemals.
 
-Geschützt ist nur, was eine **persönliche geistige Schöpfung** ist: persönliche Schöpfung, geistiger Inhalt, Formgebung und Individualität. Die Schwelle liegt dank der „kleinen Münze" niedrig — seit *Geburtstagszug* auch bei angewandter Kunst.
+Geschützt ist nur, was eine **persönliche geistige Schöpfung** ist: persönliche Schöpfung, geistiger Inhalt, Formgebung und Individualität. Die Schwelle liegt dank der „kleinen Münze" niedrig, seit *Geburtstagszug* auch bei angewandter Kunst.
 
 ::: {.flip-card}
 #### Die sechs Begriffe dieser Einheit
@@ -217,7 +217,7 @@ Wenn Sie jeden dieser Begriffe in einem Satz erklären können, haben Sie die Ei
 Ein Fotograf macht einen technisch einwandfreien, aber völlig alltäglichen Produktschnappschuss ohne jede gestalterische Eigenart. Besteht Schutz?
 
 - Nein, es fehlt die Schöpfungshöhe.
-- **Ja — als Lichtbild nach § 72 UrhG, das keine Individualität verlangt; nur die Schutzdauer ist kürzer.**
+- **Ja, als Lichtbild nach § 72 UrhG, das keine Individualität verlangt; nur die Schutzdauer ist kürzer.**
 - Nur wenn er das Bild registrieren lässt.
 - Nur wenn er einen Copyright-Vermerk anbringt.
 :::
