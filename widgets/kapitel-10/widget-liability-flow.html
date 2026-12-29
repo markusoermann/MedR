@@ -197,18 +197,13 @@
                 title.textContent = "Gefährdungshaftung";
                 desc.textContent = "Der Hersteller des KI-Systems haftet verschuldensunabhängig für den Defekt der Software. Sie müssen kein Verschulden nachweisen, lediglich den Fehler und den Schaden.";
             } else if (state.s1 === 'phys' && state.s2 === 'no') {
-                tag.textContent = "KI-Haftungsrichtlinie";
-                title.textContent = "Beweislastumkehr";
-                desc.textContent = "Es wird vermutet, dass der Sorgfaltspflichtverstoß des Betreibers/Anbieters den Schaden verursacht hat. Der Beklagte muss das Gegenteil beweisen.";
-            } else if (state.s1 === 'pure') {
-                tag.textContent = "KI-Haftungsrichtlinie / BGB";
+                tag.textContent = "§ 823 BGB (Deliktsrecht)";
                 title.textContent = "Verschuldenshaftung";
-                desc.textContent = "Bei reinen Vermögensschäden oder Diskriminierung greift die Beweislastumkehr der KI-Haftungsrichtlinie, sofern gegen Pflichten des AI Acts verstoßen wurde.";
+                desc.textContent = "Ohne Produktfehler bleibt es beim nationalen Deliktsrecht: Sie müssen grundsätzlich Pflichtverletzung, Verschulden, Schaden und Kausalität beweisen. Die geplante KI-Haftungsrichtlinie mit Beweiserleichterungen wurde 2025 zurückgezogen.";
             } else {
-                // Default fallback
-                tag.textContent = "KI-Haftungsrichtlinie";
-                title.textContent = "Einzelfallprüfung";
-                desc.textContent = "Hier greift die vermutete Kausalität, wenn eine Sorgfaltspflicht aus dem AI Act verletzt wurde.";
+                tag.textContent = "BGB (Vertrags- und Deliktsrecht)";
+                title.textContent = "Enge Voraussetzungen";
+                desc.textContent = "Reine Vermögensschäden ersetzt das Deliktsrecht nur in engen Grenzen, etwa nach § 823 Abs. 2 BGB (Verletzung eines Schutzgesetzes) oder § 826 BGB. Eine KI-spezifische Beweiserleichterung gibt es nicht, denn die KI-Haftungsrichtlinie wurde 2025 zurückgezogen. Bei Diskriminierung kommen Sonderregeln wie §§ 21, 22 AGG in Betracht.";
             }
 
             document.getElementById('step2').classList.remove('active');

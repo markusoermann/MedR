@@ -129,18 +129,17 @@
             <button onclick="next('q3')">Ja</button>
         </div>
 
-        <div id="q3" class="step decision" style="display:none">Mutmaßlich erlaubt (§ 9 UrhDaG)? <br><small>(Zitat,
-                Parodie, Pastiche, < 15 Sek. etc.)</small>
+        <div id="q3" class="step decision" style="display:none">Mutmaßlich erlaubt (§ 9 UrhDaG)? <br><small>Weniger als die Hälfte eines fremden Werks, mit anderem Inhalt kombiniert und geringfügig (§ 10) oder als erlaubt gekennzeichnet (§ 11); Abbildungen dürfen vollständig sein. Nicht bei Filmen und Laufbildern während der Erstwiedergabe, wenn der Rechtsinhaber dies verlangt (§ 7 Abs. 2 S. 3).</small>
         </div>
         <div class="btn-group" id="ctrl3" style="display:none">
-            <button onclick="go('review', 'Upload vorläufig erlaubt (mutmaßlich rechtmäßig)')">Ja</button>
-            <button onclick="next('q4')">Nein</button>
+            <button onclick="next('q4')">Ja</button>
+            <button class="secondary" onclick="go('blocked', 'Inhalt wird blockiert (§ 7 Abs. 1). Der Nutzer wird informiert und kann Beschwerde einlegen (§§ 7 Abs. 3, 14).')">Nein</button>
         </div>
 
-        <div id="q4" class="step decision" style="display:none">Hat Rechteinhaber "Red Button" gedrückt?</div>
+        <div id="q4" class="step decision" style="display:none">"Red Button" (§ 14 Abs. 4): Erklärt ein vertrauenswürdiger Rechtsinhaber nach menschlicher Prüfung, dass die Vermutung zu widerlegen ist und die weitere Wiedergabe die Verwertung erheblich beeinträchtigt?</div>
         <div class="btn-group" id="ctrl4" style="display:none">
-            <button onclick="go('blocked', 'Sofortige Blockierung (Echtzeit/Sensibel)')">Ja</button>
-            <button onclick="go('blocked', 'Inhalt wird blockiert')">Nein</button>
+            <button onclick="go('blocked', 'Sofortige Blockierung bis zum Abschluss des Beschwerdeverfahrens (§ 14 Abs. 4)')">Ja</button>
+            <button class="secondary" onclick="go('review', 'Inhalt bleibt bis zum Abschluss eines Beschwerdeverfahrens online (§ 9 Abs. 1)')">Nein</button>
         </div>
     </div>
 

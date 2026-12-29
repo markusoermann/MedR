@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="de">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Welches Aufsichtsmodell greift?</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 20px;
+            font-family: 'Inter', sans-serif;
+            background: #ffffff;
+            color: #212529;
+        }
+
+        .container {
+            max-width: 680px;
+            margin: 0 auto;
+        }
+
+        .case {
+            background: #f8f9fa;
+            border-left: 4px solid #ff6a00;
+            border-radius: 6px;
+            padding: 16px 18px;
+            margin-bottom: 18px;
+            font-size: 0.95rem;
+            line-height: 1.5;
+            min-height: 72px;
+        }
+
+        .counter {
+            font-size: 0.78rem;
+            color: #6c757d;
+            margin-bottom: 6px;
+            letter-spacing: .04em;
+            text-transform: uppercase;
+        }
+
+        .options {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        button.opt {
+            text-align: left;
+            padding: 12px 15px;
+            background: #fff;
+            border: 1px solid #ddd;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 0.9rem;
+            font-family: inherit;
+            transition: all .2s;
+        }
+
+        button.opt:hover:not(:disabled) {
+            border-color: #ff6a00;
+            background: #fff8f2;
+        }
+
+        button.opt:disabled { cursor: default; }
+
+        button.opt.correct {
+            background: #e6fcf5;
+            border-color: #28a745;
+            font-weight: 600;
+        }
+
+        button.opt.wrong {
+            background: #fff5f5;
+            border-color: #dc3545;
+        }
+
+        .explain {
+            margin-top: 16px;
+            padding: 14px 16px;
+            background: #f1f3f5;
+            border-radius: 6px;
+            font-size: 0.88rem;
+            line-height: 1.55;
+            display: none;
+        }
+
+        .explain.show { display: block; }
+
+        .bar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-top: 18px;
+        }
+
+        .score { font-size: 0.85rem; color: #6c757d; }
+
+        button.next {
+            padding: 9px 20px;
+            background: #ff6a00;
+            color: #fff;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 0.88rem;
+            font-family: inherit;
+            font-weight: 600;
+        }
+
+        button.next:disabled { background: #ced4da; cursor: default; }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <div class="counter" id="counter"></div>
+        <div class="case" id="case"></div>
+        <div class="options" id="options"></div>
+        <div class="explain" id="explain"></div>
+        <div class="bar">
+            <span class="score" id="score"></span>
+            <button class="next" id="next" disabled>Weiter</button>
+        </div>
+    </div>
+
+    <script>
+        const MODELS = [
+            "Staatliche Aufsicht (Landesmedienanstalt)",
+            "Regulierte Selbstregulierung",
+            "Reine Selbstregulierung",
+            "Keine Medienaufsicht – allgemeines Recht"
+        ];
+
+        const CASES = [
+            {
+                text: "Ein bundesweiter Privatsender beantragt eine Zulassung für ein neues Programm.",
+                answer: 0,
+                why: "Zulassung und Aufsicht über bundesweiten privaten Rundfunk liegen bei der <strong>ZAK</strong>, einem gemeinsamen Organ der Landesmedienanstalten. Klassische staatliche – wenn auch staatsfern organisierte – Aufsicht."
+            },
+            {
+                text: "Ein Computerspiel soll ein Alterskennzeichen erhalten, bevor es im Handel verkauft werden darf.",
+                answer: 1,
+                why: "Die <strong>USK</strong> steht für regulierte Selbstregulierung. Bei Spielen auf Datenträgern prüft sie im gemeinsamen Verfahren mit den Obersten Landesjugendbehörden (§ 14 Abs. 6 JuSchG); ihr Kennzeichen gilt als staatliche Freigabe, von der eine Landesbehörde für ihren Bereich abweichen kann."
+            },
+            {
+                text: "Eine Leserin beschwert sich über eine reportagehafte Schlagzeile in einer überregionalen Tageszeitung.",
+                answer: 2,
+                why: "Zuständig ist der <strong>Deutsche Presserat</strong> auf Grundlage des Pressekodex. Schärfste Sanktion ist die <strong>Rüge</strong> – ohne Vollstreckung. Eine staatliche Presseaufsicht gibt es aus gutem Grund nicht."
+            },
+            {
+                text: "Eine Suchmaschine soll offenlegen, nach welchen Kriterien sie journalistische Inhalte sortiert.",
+                answer: 0,
+                why: "Medienintermediäre unterliegen nach §§ 93, 94 MStV Transparenz- und Diskriminierungsfreiheitspflichten. Durchgesetzt werden sie von den <strong>Landesmedienanstalten</strong>."
+            },
+            {
+                text: "Ein Mobilfunkanbieter drosselt den Datenverkehr eines Streamingdienstes.",
+                answer: 3,
+                why: "Das ist <strong>keine</strong> Medienaufsicht. Netzneutralität ist Telekommunikationsrecht – zuständig ist die <strong>Bundesnetzagentur</strong>. Erinnern Sie sich an die Faustformel: Der Bund regelt das Rohr, die Länder regeln, was hindurchfließt."
+            },
+            {
+                text: "Ein Medienkonzern will einen weiteren Fernsehsender übernehmen; es droht zu viel Meinungsmacht.",
+                answer: 0,
+                why: "Die <strong>KEK</strong> prüft die Konzentration im Medienbereich – eigenständig <em>neben</em> der kartellrechtlichen Fusionskontrolle des Bundeskartellamts. Zwei Prüfungen, zwei Maßstäbe: Meinungsmacht und Marktmacht."
+            }
+        ];
+
+        let i = 0, score = 0, answered = false;
+        const $case = document.getElementById('case');
+        const $opts = document.getElementById('options');
+        const $exp = document.getElementById('explain');
+        const $next = document.getElementById('next');
+        const $score = document.getElementById('score');
+        const $counter = document.getElementById('counter');
+
+        function render() {
+            answered = false;
+            const c = CASES[i];
+            $counter.textContent = `Fall ${i + 1} von ${CASES.length}`;
+            $case.textContent = c.text;
+            $exp.className = 'explain';
+            $next.disabled = true;
+            $next.textContent = i === CASES.length - 1 ? 'Auswertung' : 'Weiter';
+            $opts.innerHTML = '';
+            MODELS.forEach((m, idx) => {
+                const b = document.createElement('button');
+                b.className = 'opt';
+                b.textContent = m;
+                b.onclick = () => pick(idx, b);
+                $opts.appendChild(b);
+            });
+            $score.textContent = `${score} von ${i} richtig`;
+        }
+
+        function pick(idx, btn) {
+            if (answered) return;
+            answered = true;
+            const c = CASES[i];
+            const buttons = $opts.querySelectorAll('button');
+            buttons.forEach((b, k) => {
+                b.disabled = true;
+                if (k === c.answer) b.classList.add('correct');
+            });
+            if (idx !== c.answer) btn.classList.add('wrong'); else score++;
+            $exp.innerHTML = c.why;
+            $exp.className = 'explain show';
+            $next.disabled = false;
+            $score.textContent = `${score} von ${i + 1} richtig`;
+        }
+
+        $next.onclick = () => {
+            if (i < CASES.length - 1) { i++; render(); }
+            else {
+                $counter.textContent = 'Auswertung';
+                $case.innerHTML = `<strong>${score} von ${CASES.length}</strong> Zuordnungen richtig.` +
+                    (score === CASES.length
+                        ? ' Sie unterscheiden die Aufsichtsmodelle sicher.'
+                        : ' Prüfen Sie noch einmal, wer jeweils entscheidet – und wer nur anerkennt.');
+                $opts.innerHTML = '';
+                $exp.className = 'explain';
+                $next.textContent = 'Neu starten';
+                $next.onclick = () => { i = 0; score = 0; location.reload(); };
+            }
+        };
+
+        render();
+    </script>
+</body>
+
+</html>

@@ -12,9 +12,10 @@ author:
     affiliation: THWS FIW
 
 # Semester-Daten
-semester: "SoSe 26"
+semester: "SoSe 27"
 course: "Urheber- und Medienrecht"
-version: "1.0"
+faculty: "Fakultät Informatik und Wirtschaftsinformatik"
+version: "2.0"
 
 # --- Ausgabe-Formate ---
 format:
@@ -22,15 +23,65 @@ format:
   reader-typst: default
 ---
 
+::: {.callout-note}
+## Was Sie nach dieser Einheit können sollen
+- Den Übergang vom TMG zum DDG und DSA einordnen
+- Zulassungsfreiheit und Herkunftslandprinzip als Grundprinzipien erklären
+- Die Impressumspflichten nach DDG und MStV auseinanderhalten
+- Die drei Typen von Vermittlungsdiensten des DSA unterscheiden und die Privilegierung prüfen
+- Das „Zu-eigen-Machen" als Haftungsfalle erkennen
+:::
+
+# Ein Fall zum Einstieg
+
+Ein Bäcker stellt seinen Gästen ein offenes WLAN zur Verfügung. Ein Gast lädt darüber einen Kinofilm in eine Tauschbörse hoch. Der Rechteinhaber ermittelt die IP-Adresse — sie führt zum Anschluss des Bäckers.
+
+Die Abmahnung kommt über 1.500 Euro. Der Bäcker weiß nicht einmal, wer an dem Nachmittag im Laden war.
+
+Haftet er? Die Antwort hat sich in den letzten fünfzehn Jahren mehrfach geändert — und sie erklärt, warum es ein eigenes Haftungsregime für digitale Dienste gibt. Denn ohne ein solches Regime wäre offenes WLAN in Deutschland praktisch ausgestorben.
+
 # Grundlagen: Vom TMG zum DDG und DSA
 
 Nun befassen wir uns mit Kernelementen des Internetrechts. Was wir früher als "Multimediarecht" oder "Telemedienrecht" bezeichneten, heißt heute **Recht der Digitalen Dienste**. Die alten nationalen Zöpfe (wie das Telemediengesetz TMG) wurden weitgehend abgeschnitten und durch ein mächtiges europäisches Regelwerk ersetzt: den [**Digital Services Act (DSA)**](https://eur-lex.europa.eu/eli/reg/2022/2065/oj/deu) und das ergänzende nationale [**Digitale-Dienste-Gesetz (DDG)**](https://www.gesetze-im-internet.de/ddg/).
+
+::: {.details}
+#### Warum der Wechsel mehr ist als eine Umbenennung
+Das TMG setzte die E-Commerce-Richtlinie von 2000 um — eine **Richtlinie**, also umsetzungsbedürftig. Jeder Mitgliedstaat goss die Haftungsregeln in eigene Worte, und die Gerichte legten sie unterschiedlich aus. Für Dienste, die in 27 Staaten tätig sind, bedeutete das 27 Rechtslagen.
+
+Der DSA ist eine **Verordnung**. Er gilt unmittelbar und einheitlich. Das deutsche DDG regelt deshalb nur noch das, was der DSA offenlässt: Zuständigkeiten, Verfahren, Impressumspflichten, Bußgeldrahmen.
+
+Erinnern Sie sich an die Unterscheidung aus Einheit 1 — hier sehen Sie, warum sie praktisch zählt.
+:::
 
 Zwei Prinzipien prägen den digitalen Binnenmarkt in der EU:
 
 - **Zulassungsfreiheit:** Wer einen Blog, einen Shop oder eine App startet, braucht keine Zulassung durch staatliche Organe.
 
 - **Herkunftslandprinzip:** Ein Anbieter muss grundsätzlich nur die Gesetze seines Sitzlandes (innerhalb der EU) beachten. Das ist der "Reisepass" für digitale Dienstleistungen.
+
+::: {.flip-card}
+#### Herkunftslandprinzip
+Ein in einem Mitgliedstaat niedergelassener Diensteanbieter unterliegt grundsätzlich nur dem Recht **dieses** Staates, auch wenn er seine Dienste in anderen Mitgliedstaaten anbietet. Die Zielstaaten dürfen ihm keine eigenen, strengeren Anforderungen auferlegen.
+
+Der Gedanke: Ohne dieses Prinzip müsste jeder Anbieter 27 Rechtsordnungen einhalten — faktisch ein Marktzutrittshindernis für alle außer den Größten.
+:::
+
+::: {.case-study}
+#### Fall: Der irische Dienst und das deutsche Verbot
+Ein soziales Netzwerk mit Sitz in Irland bietet seine Dienste auch in Deutschland an. Der deutsche Gesetzgeber erlässt ein Gesetz, das alle in Deutschland abrufbaren Netzwerke verpflichtet, bestimmte Inhalte binnen 24 Stunden zu löschen — strenger als das irische Recht. Eine deutsche Behörde will das gegen den Dienst durchsetzen.
+
+Geht das?
+
+::: {.solution}
+**Grundsatz: nein.** Nach dem Herkunftslandprinzip unterliegt der Dienst dem Recht seines Sitzstaates. Deutschland darf ihm keine zusätzlichen, strengeren Anforderungen im koordinierten Bereich auferlegen. Zuständig für die Aufsicht ist die irische Behörde.
+
+**Die Ausnahme:** Das Herkunftslandprinzip gilt nicht absolut. Der Bestimmungsstaat kann im Einzelfall Maßnahmen ergreifen, wenn ein konkreter Dienst bestimmte Schutzgüter gefährdet — und auch dann nur nach einem vorgeschalteten **Verfahren**: Der Sitzstaat ist zunächst um Tätigwerden zu ersuchen, die Kommission ist zu unterrichten.
+
+**Worauf es ankommt:** Die Ausnahme erlaubt Maßnahmen gegen **einen einzelnen Dienst** in einem konkreten Fall — sie erlaubt kein allgemeines Gesetz, das generell strengere Pflichten für alle ausländischen Anbieter aufstellt. Genau daran scheitern nationale Alleingänge regelmäßig.
+
+**Die Lehre:** Das Herkunftslandprinzip ist der Grund, warum wirksame Plattformregulierung in Europa **europäisch** sein muss. Ein nationaler Gesetzgeber kann gegenüber einem EU-ansässigen Dienst wenig ausrichten. Der DSA ist die Konsequenz daraus.
+:::
+:::
 
 ::: {.flip-card}
 #### DDG/DSA vs. MStV
@@ -45,8 +96,19 @@ Wer im Netz Dienste anbietet, erzeugt Haftungsrisiken und darf daher kein Phanto
 
 Ein Impressum dient nicht der Schikane, sondern dem Rechts- und Verbraucherschutz. Wir unterscheiden zwei Schienen:
 
-1.  **Die wirtschaftliche Schiene (§ 5 / § 6 DDG):** Wer Geld verdient (Shop, Affiliate-Links, Influencer), muss Ross und Reiter nennen.
-2.  **Die journalistische Schiene (§ 18 MStV):** Wer Inhalte mit Meinungsrelevanz anbietet (Blogs, Online-Magazine), muss zudem einen inhaltlich Verantwortlichen benennen.
+1.  **Die wirtschaftliche Schiene ([§ 5](https://www.gesetze-im-internet.de/ddg/__5.html) / [§ 6 DDG](https://www.gesetze-im-internet.de/ddg/__6.html)):** Wer Geld verdient (Shop, Affiliate-Links, Influencer), muss Ross und Reiter nennen.
+2.  **Die journalistische Schiene ([§ 18 MStV](https://www.gesetze-bayern.de/Content/Document/MStV-18)):** Wer Inhalte mit Meinungsrelevanz anbietet (Blogs, Online-Magazine), muss zudem einen inhaltlich Verantwortlichen benennen.
+
+::: {.details}
+#### Warum zwei Schienen — und warum sie sich überlagern
+Die beiden Pflichten verfolgen **verschiedene Zwecke** und haben deshalb verschiedene Adressaten.
+
+Die **wirtschaftliche** Schiene schützt den Rechtsverkehr: Wer mit jemandem Geschäfte macht, soll wissen, wen er verklagen kann. Anknüpfungspunkt ist die Geschäftsmäßigkeit.
+
+Die **journalistische** Schiene schützt die Meinungsbildung: Wer auf die öffentliche Meinung einwirkt, soll nicht anonym bleiben. Anknüpfungspunkt ist der journalistisch-redaktionelle Charakter.
+
+Ein geschäftsmäßiger Nachrichtenblog erfüllt **beide** Tatbestände und braucht daher beides: die Anbieterkennzeichnung *und* einen inhaltlich Verantwortlichen mit Namen und Anschrift. Ein rein privater Reiseblog ohne Einnahmen und ohne Meinungsrelevanz braucht dagegen keines von beiden.
+:::
 
 Welches Impressum brauchen Sie?
 
@@ -71,17 +133,24 @@ Wer haftet für den Hass-Post, das illegale Foto oder die Urheberrechtsverletzun
 
 ## Die Filterfunktion des DSA
 
-Bevor wir prüfen, ob jemand nach dem BGB oder StGB haftet, schauen wir in den DSA. Er fungiert als Schutzschild für Anbieter von Online-Diensten. Das (nicht unumstrittene) Argument: Würden Anbieter von Diensten, die im Internet Inhalte vermitteln oder speichern, für jeden rechtswidrigen Inhalt, den Nutzer hochladen, sofort haften, dann würde die Entwicklung des Internets und der digitalen Dienste massiv behindert. 
+Bevor wir prüfen, ob jemand nach dem BGB oder StGB haftet, schauen wir in den DSA. Er fungiert als Schutzschild für Anbieter von Online-Diensten. Das (nicht unumstrittene) Argument: Würden Anbieter von Diensten, die im Internet Inhalte vermitteln oder speichern, für jeden rechtswidrigen Inhalt, den Nutzer hochladen, sofort haften, dann würde die Entwicklung des Internets und der digitalen Dienste massiv behindert.
+
+Hinzu kommt ein Argument, das oft untergeht: Eine scharfe Haftung erzeugt **Overblocking**. Wer für jeden fremden Inhalt einstehen muss, löscht im Zweifel — auch das Rechtmäßige. Das Haftungsprivileg schützt deshalb nicht nur die Anbieter, sondern mittelbar die Meinungsfreiheit der Nutzerinnen und Nutzer.
 
 ## Die Diensteklassen
 
-Das Gesetz teilt Anbieter nach ihrem Risiko und ihrer Funktion ein:
+Hier lohnt Genauigkeit, denn eine verbreitete Darstellung ist schief. Der DSA privilegiert **nur Vermittlungsdienste** (Art. 3 lit. g DSA) – und davon kennt er **drei** Typen:
 
-- **Content Provider (Inhalteanbieter):** Stellt eigene Inhalte bereit (z. B. ein Verlag).**Haftung: Vollumfänglich.**
-- **Access Provider (Vermittlung):** Leitet Daten nur durch (z. B. Telekom). 
-**Haftung: Keine**, solange sie die Daten nicht verändern oder auswählen.
-- **Hosting-Dienste (Speicherung):** Speichern fremde Inhalte (z. B. YouTube, Meta, Cloud-Speicher).
-**Haftung: Privilegiert**, solange keine Kenntnis von Rechtswidrigkeit besteht.
+- **Reine Durchleitung ("mere conduit", [Art. 4 DSA](https://eur-lex.europa.eu/eli/reg/2022/2065/oj/deu)):** Leitet Daten nur durch (z. B. Telekom, offenes WLAN). Privilegiert, solange der Anbieter die Übermittlung nicht veranlasst, den Empfänger nicht auswählt und die Daten nicht verändert.
+- **Caching (Art. 5 DSA):** Automatische, zeitlich begrenzte Zwischenspeicherung zur effizienteren Weiterleitung (z. B. Proxy-Server, CDN). Diese Stufe wird in Übersichten gern vergessen – in der Klausur ist sie der Zwischenschritt zwischen Durchleitung und Hosting.
+- **Hosting (Art. 6 DSA):** Speichert fremde Inhalte auf Veranlassung der Nutzer (z. B. YouTube, Meta, Cloud-Speicher). Privilegiert, solange keine Kenntnis von der Rechtswidrigkeit besteht und bei Kenntnis unverzüglich gehandelt wird.
+
+::: {.flip-card}
+#### Warum der "Content Provider" hier fehlt
+Wer **eigene** Inhalte bereitstellt (ein Verlag auf seiner Website), ist schon begrifflich **kein Vermittlungsdienst**. Er fällt deshalb gar nicht erst in den Anwendungsbereich der Art. 4–6 DSA und haftet nach den allgemeinen Vorschriften voll. Das Privileg greift nicht etwa "nicht", es ist von vornherein nicht einschlägig – ein feiner, aber klausurrelevanter Unterschied.
+:::
+
+> **Vorsicht bei der Formulierung "keine Haftung".** Die Art. 4–6 DSA schließen die **Verantwortlichkeit für fremde Inhalte** aus, nicht jede Inanspruchnahme. Gerichte und Behörden können dem Anbieter weiterhin aufgeben, eine Rechtsverletzung abzustellen oder zu verhindern (Art. 4 Abs. 3, Art. 5 Abs. 2, Art. 6 Abs. 4 DSA). Sagen Sie also "**privilegiert**", nicht "haftet nicht".
 
 Visualisierung der Provider-Haftungskaskade:
 
@@ -90,30 +159,91 @@ Visualisierung der Provider-Haftungskaskade:
         title="DSA Provider-Haftungsfilter">
 </iframe>
 
+::: {.case-study}
+#### Zurück zum Eingangsfall: Der Bäcker und sein WLAN
+Prüfen Sie die Haftung des Bäckers.
+
+::: {.solution}
+**Schritt 1 — Welche Diensteklasse?** Der Bäcker stellt einen Zugang zum Kommunikationsnetz bereit, ohne Inhalte zu speichern oder auszuwählen. Das ist **reine Durchleitung** nach Art. 4 DSA.
+
+**Schritt 2 — Greift das Privileg?** Ja, wenn der Bäcker die Übermittlung nicht veranlasst, den Empfänger nicht ausgewählt und die Daten nicht verändert hat. All das trifft zu. Er ist damit für den fremden Inhalt **nicht verantwortlich** — und schuldet insbesondere keinen Schadensersatz.
+
+**Schritt 3 — Was bleibt trotzdem möglich?** Nach Art. 4 Abs. 3 DSA bleibt die Befugnis unberührt, vom Anbieter per Anordnung die Abstellung oder Verhinderung einer Rechtsverletzung zu verlangen. Ein Gericht kann ihm also unter Umständen aufgeben, künftige Verletzungen zu unterbinden — etwa durch eine Zugangssicherung.
+
+**Ergebnis:** Die Abmahnung auf Schadensersatz geht ins Leere. Der Bäcker haftet nicht für das, was sein Gast getan hat.
+
+**Historische Einordnung:** Vor der Reform des TMG 2017 wurde hier über die **Störerhaftung** gestritten; Anschlussinhaber wurden regelmäßig in Anspruch genommen, was offenes WLAN wirtschaftlich unattraktiv machte. Der Gesetzgeber hat das bewusst beendet. Wer in einer Klausur die Störerhaftung bemüht, arbeitet mit überholtem Recht.
+:::
+:::
 
 ::: {.flip-card}
 #### Überwachungsverbot
-Provider dürfen laut DSA nicht dazu gezwungen werden, alle Daten ihrer Nutzer proaktiv zu scannen. Es gibt keine allgemeine Überwachungspflicht.
+Nach **Art. 8 DSA** darf Vermittlungsdiensten keine allgemeine Pflicht auferlegt werden, die von ihnen übermittelten oder gespeicherten Informationen zu überwachen oder aktiv nach Rechtsverstößen zu forschen. *Freiwillige* Eigenprüfungen bleiben erlaubt und führen nach Art. 7 DSA nicht allein deshalb zum Verlust des Privilegs ("Barmherziger-Samariter-Klausel").
+:::
+
+::: {.quick-check}
+Warum gibt es die „Barmherziger-Samariter-Klausel" des Art. 7 DSA?
+
+- Weil Anbieter zur freiwilligen Prüfung verpflichtet sind.
+- **Weil Anbieter sonst davon abgeschreckt würden, freiwillig nach rechtswidrigen Inhalten zu suchen — die Suche könnte ihnen Kenntnis verschaffen und damit das Privileg kosten.**
+- Weil der DSA eine allgemeine Überwachungspflicht einführt.
+- Weil nur Hosting-Dienste privilegiert sind.
 :::
 
 ## "Notice and Action"
 
-Das Haftungsprivileg für Hosting-Provider ist kein Freibrief. Sobald der Anbieter von rechtswidrigen Inhalten erfährt (etwa durch eine "Notice" eines Nutzers), muss er unverzüglich handeln ("Action") und diese Inhalte sperren oder entfernen.
+Das Haftungsprivileg für Hosting-Provider ist kein Freibrief. Hosting-Dienste müssen nach **Art. 16 DSA** ein leicht zugängliches Melde- und Abhilfeverfahren bereitstellen. Sobald eine hinreichend präzise und begründete Meldung eingeht, begründet sie die **positive Kenntnis** – der Anbieter muss dann zügig handeln ("Action") und die Inhalte sperren oder entfernen, sonst entfällt das Privileg nach Art. 6 DSA.
+
+::: {.details}
+#### Die Falle in der Mitte
+Beachten Sie die unangenehme Lage, in die eine Meldung den Anbieter bringt. Löscht er zu schnell, verletzt er möglicherweise den Vertrag mit dem Nutzer und dessen Meinungsfreiheit. Löscht er zu spät, verliert er das Privileg und haftet.
+
+Der DSA löst das nicht auf, sondern **prozeduralisiert** es: Er verlangt Begründung (Art. 17), ein internes Beschwerdeverfahren (Art. 20) und außergerichtliche Streitbeilegung. Die Antwort des Gesetzgebers auf eine materiell unlösbare Abwägung ist ein Verfahren — ein Muster, das Ihnen im Digitalrecht häufig begegnet.
+:::
 
 # Das "Zu eigen machen" als Haftungsfalle
 
-Wenn ein Portalbetreiber fremde Inhalte prüft, redaktionell aufbereitet oder im eigenen Layout so präsentiert, dass sie wie eigene wirken, macht er sie sich **zu eigen**. Das bedeutet, dass er die Privilegierung als Hoster verliert und wie ein Inhalteanbietervoll haftet.
+Wenn ein Portalbetreiber fremde Inhalte prüft, redaktionell aufbereitet oder im eigenen Layout so präsentiert, dass sie wie eigene wirken, macht er sie sich **zu eigen**. Das bedeutet, dass er die Privilegierung als Hoster verliert und wie ein Inhalteanbieter voll haftet.
 
 ::: {.case-study}
-#### Der Chefkoch-Fall
-Ein Rezepte-Portal prüfte Nutzerfotos vor der Veröffentlichung und versah sie mit einem eigenen Logo. 
+#### Der Chefkoch-Fall (BGH, Urt. v. 12.11.2009 – I ZR 166/07, "marions-kochbuch.de")
+Das Rezepte-Portal chefkoch.de prüfte von Nutzern hochgeladene Fotos vor der Veröffentlichung inhaltlich und versah sie mit einem eigenen Logo. Die Betreiberin eines konkurrierenden Portals klagte wegen ihrer dort unerlaubt eingestellten Fotos.
 
 ::: {.solution}
-Resultat: Das Portal haftete voll als **Content Provider**, nicht mehr als privilegierter Hoster. Wer fremde Inhalte wie eigene behandelt, muss auch wie für eigene haften.
+Das Portal haftete **voll** – es hatte sich die fremden Inhalte **zu eigen gemacht**. Tragend war für den BGH, dass die Beklagte die Inhalte **vor** der Veröffentlichung kontrollierte und sie erst nach dieser Prüfung in das eigene Angebot einfügte; damit übernahm sie nach außen erkennbar die inhaltliche Verantwortung. Das Privileg für Hosting greift dann nicht mehr.
+
+> **Einordnung:** Die Entscheidung erging noch zum TMG und zur E-Commerce-Richtlinie, also **vor** dem DSA. Die Figur des "Zu-eigen-Machens" gilt aber fort: Sie entscheidet darüber, ob überhaupt ein *fremder* Inhalt vorliegt – und damit, ob man in Art. 6 DSA überhaupt hineinkommt.
 :::
 :::
 
-# Lernkontrolle
+::: {.details}
+#### Gegenbeispiel: Wann Inhalte fremd bleiben
+Nicht jede Befassung mit fremden Inhalten macht sie zu eigenen. Fremd bleiben sie typischerweise, wenn der Dienst
+
+- die Inhalte **nicht vorab** prüft, sondern nur auf Meldung reagiert,
+- sie **erkennbar als Nutzerbeiträge** kennzeichnet,
+- sie **nicht redaktionell auswählt** oder in eigene Zusammenhänge stellt,
+- sie nicht mit eigenen Kennzeichen versieht.
+
+Die rein **automatisierte** Sortierung durch einen Algorithmus genügt für das Zu-eigen-Machen grundsätzlich nicht — sonst verlöre jede Plattform mit Empfehlungssystem ihr Privileg.
+
+**Prüffrage:** Würde ein verständiger Durchschnittsnutzer den Eindruck gewinnen, der Betreiber übernehme inhaltliche Verantwortung?
+:::
+
+# Zusammenfassung und Begriffssicherung
+
+Das Recht der digitalen Dienste ruht auf zwei Prinzipien: **Zulassungsfreiheit** und **Herkunftslandprinzip**. Es wird heute vom **DSA** als unmittelbar geltender Verordnung dominiert; das **DDG** regelt nur noch das Ergänzende.
+
+**Transparenz** verlangen zwei Schienen mit verschiedenen Zwecken: die wirtschaftliche nach §§ 5, 6 DDG und die journalistische nach § 18 MStV.
+
+Beim **Haftungsregime** müssen Sie zuerst fragen, ob überhaupt ein **Vermittlungsdienst** vorliegt. Nur dann greifen die drei Privilegierungen: reine Durchleitung (Art. 4), Caching (Art. 5), Hosting (Art. 6 DSA). Wer eigene Inhalte verbreitet — oder sich fremde **zu eigen macht** — haftet voll. Und: Privilegierung bedeutet Ausschluss der Verantwortlichkeit, nicht Immunität gegen Anordnungen.
+
+::: {.flip-card}
+#### Die sieben Begriffe dieser Einheit
+**Zulassungsfreiheit** · **Herkunftslandprinzip** · **Vermittlungsdienst** · **reine Durchleitung** · **Caching** · **Hosting** · **Zu-eigen-Machen**
+
+Wenn Sie jeden dieser Begriffe in einem Satz erklären können, haben Sie die Einheit verstanden.
+:::
 
 ::: {.drag-exercise}
 Während ein *Content Provider* für alle Inhalte voll haftet, genießen *Hosting-Dienste* ein Haftungsprivileg, solange sie keine Kenntnis von Rechtswidrigkeit haben. Sobald sie informiert werden, müssen Sie nach dem Grundsatz von *Notice and Action* aktiv werden. Eine allgemeine *Überwachungspflicht* der Nutzerdaten durch die Provider enthält der DSA nicht.
@@ -123,6 +253,20 @@ Während ein *Content Provider* für alle Inhalte voll haftet, genießen *Hostin
 Ein Bäcker betreibt ein offenes WLAN für seine Kunden. Ein Gast begeht darüber eine Urheberrechtsverletzung. Haftet der Bäcker?
 
 - Ja, er ist als Access Provider immer verantwortlich.
-- **Nein, er ist nach dem DSA privilegiert, solange er die Daten nicht selbst verändert.**
+- **Nein, er ist nach Art. 4 DSA privilegiert, solange er die Daten nicht selbst verändert.**
 - Nur wenn er kein Passwort vergeben hat (historische Störerhaftung).
+:::
+
+::: {.quick-check}
+Ein Nachrichtenportal übernimmt Agenturmeldungen unverändert, kennzeichnet sie als solche und prüft sie nicht vorab. Macht es sich die Inhalte zu eigen?
+
+- Ja, weil es sie auf seiner Seite veröffentlicht.
+- **Nein, mangels redaktioneller Vorabprüfung und bei erkennbarer Kennzeichnung als fremde Inhalte.**
+- Ja, weil jede Veröffentlichung Verantwortung begründet.
+- Das richtet sich allein nach dem Nutzungsvertrag.
+:::
+
+::: {.details}
+#### Ausblick auf Einheit 7
+Sie wissen jetzt, **ob** ein Dienst haftet. In der nächsten Einheit geht es darum, **was** er aktiv tun muss: Der DSA knüpft an die Größe und Funktion eines Dienstes ein gestuftes System von Sorgfaltspflichten — von der Kontaktstelle bis zur Risikobewertung durch sehr große Plattformen.
 :::

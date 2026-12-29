@@ -12,15 +12,35 @@ author:
     affiliation: THWS FIW
 
 # Semester-Daten
-semester: "SoSe 26"
+semester: "SoSe 27"
 course: "Urheber- und Medienrecht"
-version: "1.0"
+faculty: "Fakultät Informatik und Wirtschaftsinformatik"
+version: "2.0"
 
 # --- Ausgabe-Formate ---
 format:
   moodle-html: default
   reader-typst: default
 ---
+
+::: {.callout-note}
+## Was Sie nach dieser Einheit können sollen
+- Den Paradigmenwechsel von der Ex-post- zur Ex-ante-Regulierung erklären
+- Die Gatekeeper-Benennung nach Art. 3 DMA mit allen Schwellenwerten prüfen
+- Zentrale Verhaltenspflichten des DMA benennen und auf Sachverhalte anwenden
+- Begründen, warum es kein „Dateneigentum" gibt
+- Data Governance Act und Data Act in ihren Regelungszielen unterscheiden
+:::
+
+# Ein Fall zum Einstieg
+
+Ein Landwirt kauft einen Mähdrescher für 400.000 Euro. Die Maschine erzeugt im Betrieb laufend Daten: Erntemengen je Quadratmeter, Feuchtigkeitswerte, Motorlast, Verschleiß.
+
+Als eine Reparatur ansteht, will er eine freie Werkstatt beauftragen. Die braucht die Diagnosedaten. Der Hersteller lehnt ab: Die Daten lägen auf seinen Servern, seien von seiner Software erzeugt und gehörten ihm.
+
+Der Landwirt ist verblüfft. Er hat die Maschine bezahlt, er hat sie betrieben, die Daten beschreiben **sein** Feld. Wieso soll er nicht herankommen?
+
+Die juristisch korrekte Antwort ist zunächst ernüchternd: Die Frage „Wem gehören die Daten?" führt ins Leere — es gibt kein Eigentum an Daten. Erst eine zweite, ganz anders gestellte Frage bringt den Landwirt weiter. Welche das ist, sehen Sie im zweiten Teil dieser Einheit.
 
 # Einleitung
 
@@ -36,7 +56,7 @@ Wenn der [DSA](https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32022R2
 
 Im klassischen Wettbewerbsrecht, etwa im deutschen [Gesetz gegen Wettbewerbsbeschränkungen (GWB)](http://www.gesetze-im-internet.de/gwb/index.html), agierten die Behörden oft wie eine Feuerwehr, die erst ausrückt, wenn das Haus bereits lichterloh brennt. Man sprach von der *Ex-post-Regulierung*: Erst musste ein Missbrauch nachgewiesen werden, dann folgten jahrelange Verfahren. In der schnelllebigen Plattformökonomie führt dies oft dazu, dass Wettbewerber bereits vom Markt gefegt wurden, bevor das letzte Urteil rechtskräftig war (**"Tipping-Effekt"**).
 
-Der DMA bricht mit dieser Tradition und etabliert eine **Ex-ante-Regulierung**. Er stellt Verhaltensregeln auf, *bevor* der Schaden eintritt. Sein Ziel ist die Gewährleistung unfairer und bestreitbarer Märkte.
+Der DMA bricht mit dieser Tradition und etabliert eine **Ex-ante-Regulierung**. Er stellt Verhaltensregeln auf, *bevor* der Schaden eintritt. Sein Ziel ist die Gewährleistung bestreitbarer und fairer Märkte.
 
 ::: {.flip-card}
 #### Tipping-Effekt
@@ -45,13 +65,17 @@ Der Punkt, an dem eine Plattform aufgrund von Netzeffekten so groß wird, dass d
 
 ## Die Adressaten: Wer sind die „Gatekeeper“?
 
-Der DMA ist kein Gesetz für das sympathische Start-up aus Unterfranken. Er zielt exzellent präzise auf die sogenannten **Gatekeeper (Torwächter)**. Das sind Unternehmen, die einen "zentralen Plattformdienst" betreiben und als unverzichtbare Schnittstelle zwischen gewerblichen Nutzern und Endnutzer/-innen fungieren.
+Der DMA ist kein Gesetz für das sympathische Start-up aus Unterfranken. Er zielt sehr präzise auf die sogenannten **Gatekeeper (Torwächter)**. Das sind Unternehmen, die einen "zentralen Plattformdienst" betreiben und als unverzichtbare Schnittstelle zwischen gewerblichen Nutzern und Endnutzer/-innen fungieren.
 
-Die EU-Kommission benennt diese Akteure anhand harter quantitativer Kriterien:
+Der DMA arbeitet zweistufig. Art. 3 Abs. 1 DMA nennt **qualitative** Merkmale (erheblicher Einfluss auf den Binnenmarkt, Kontrolle über einen wichtigen Zugangsbereich, gefestigte und dauerhafte Position). Art. 3 Abs. 2 DMA übersetzt diese in **quantitative Schwellenwerte**, bei deren Erreichen die Gatekeeper-Eigenschaft *vermutet* wird:
 
-*   **Finanzkraft:** Ein Jahresumsatz in der EU von mind. 7,5 Mrd. € oder ein Börsenwert von mind. 75 Mrd. € in den letzten drei Jahren.
-*   **Reichweite:** Mehr als 45 Millionen monatlich aktive Endnutzer in der EU.
-*   **Dauerhaftigkeit:** Die Kriterien wurden in den letzten drei Geschäftsjahren erfüllt.
+*   **Finanzkraft:** Jahresumsatz in der Union von mind. **7,5 Mrd. €** in jedem der letzten drei Geschäftsjahre – **oder** eine durchschnittliche Marktkapitalisierung von mind. **75 Mrd. €** im *letzten* Geschäftsjahr.
+*   **Reichweite (beides kumulativ!):** mind. **45 Millionen** monatlich aktive Endnutzer **und** mind. **10.000** jährlich aktive **gewerbliche** Nutzer in der Union.
+*   **Dauerhaftigkeit:** Die Nutzerschwellen wurden in den letzten drei Geschäftsjahren erfüllt.
+
+> **Der meistübersehene Schwellenwert:** die **10.000 gewerblichen Nutzer**. Der DMA schützt nicht nur Verbraucher, sondern die *zweiseitige* Marktstruktur – ein Dienst ist erst dann Torwächter, wenn er zwischen beiden Seiten steht. Vergessen Sie dieses Kriterium in der Klausur nicht.
+
+Die Vermutung ist **widerlegbar**: Das Unternehmen kann darlegen, dass es die qualitativen Merkmale ausnahmsweise nicht erfüllt. Umgekehrt kann die Kommission auch *unterhalb* der Schwellen benennen. Konstitutiv ist stets der **Benennungsbeschluss** der Kommission (Art. 3 Abs. 4 DMA).
 
 Prüfen Sie mit dem folgenden interaktiven Rechner, ob ein Unternehmen die quantitativen Schwellenwerte für einen Gatekeeper-Status erreicht:
 
@@ -62,8 +86,12 @@ Prüfen Sie mit dem folgenden interaktiven Rechner, ob ein Unternehmen die quant
 
 
 ::: {.details}
-#### Aktuell benannte Gatekeeper
-Bisher hat die Kommission u.a. Alphabet (Google), Amazon, Apple, Meta, Microsoft und ByteDance (TikTok) als Gatekeeper eingestuft. Interessant ist hierbei, dass nicht das gesamte Unternehmen "reguliert" wird, sondern spezifische Dienste (z.B. Google Search, iOS, Facebook, Amazon Marketplace).
+#### Aktuell benannte Gatekeeper (Stand: Dezember 2026)
+Den Anfang machte die Kommission 2023 mit **Alphabet (Google), Amazon, Apple, ByteDance (TikTok), Meta** und **Microsoft**; im Mai 2024 kam **Booking.com** hinzu.
+
+Am **8. Dezember 2026** hat die Kommission erstmals den zentralen Plattformdienst **Cloud-Computing** benannt und damit **Amazon (AWS)** und **Microsoft (Azure)** auch für ihre Cloud-Sparten erfasst. Das ist mehr als ein weiterer Name auf der Liste: Der DMA greift damit erstmals auf die Infrastrukturschicht durch, auf der die Dienste anderer Unternehmen überhaupt erst laufen.
+
+Beachten Sie die Logik der Benennung: Reguliert wird nie das Unternehmen als Ganzes, sondern immer der **einzelne zentrale Plattformdienst** (Google Search, iOS, Facebook, Amazon Marketplace, AWS …). Dasselbe Unternehmen kann für den einen Dienst Gatekeeper sein und für den anderen nicht.
 :::
 
 ## Die Verhaltenspflichten: Das „Sündenregister“ der Tech-Giganten
@@ -86,6 +114,30 @@ Visualisierung: So wirkt sich das Verbot der Selbstbevorzugung auf die Darstellu
         title="Self-Preferencing Visualizer">
 </iframe>
 
+::: {.case-study}
+#### Fall: Vier Praktiken eines Gatekeepers
+Welche Verhaltenspflicht des DMA ist jeweils betroffen — und ist die Praxis zulässig?
+
+1.  Ein Betriebssystem-Anbieter lässt die Installation von Apps nur über seinen eigenen Store zu.
+2.  Ein Suchmaschinenbetreiber zeigt eigene Vergleichsangebote prominent über den organischen Treffern.
+3.  Ein Netzwerk führt die Daten zweier eigener Dienste zusammen, nachdem Nutzer in einem Banner auf „Alle akzeptieren" geklickt haben.
+4.  Ein Gatekeeper verlangt von einem gewerblichen Nutzer, dass er seine Produkte nirgendwo günstiger anbietet als auf der Plattform.
+
+::: {.solution}
+**Zu 1 — unzulässig.** **Art. 6 Abs. 4 DMA** verpflichtet den Gatekeeper, Software-Anwendungen und App-Stores Dritter auf seinem Betriebssystem zuzulassen und deren Installation technisch zu ermöglichen. Der Nutzer muss Software auch außerhalb des hauseigenen Stores beziehen können.
+
+**Zu 2 — unzulässig.** **Selbstbevorzugungsverbot**, Art. 6 Abs. 5 DMA. Eigene Dienste dürfen im Ranking nicht günstiger behandelt werden als gleichartige Angebote Dritter.
+
+**Zu 3 — kommt darauf an, und zwar auf die Einwilligung.** Art. 5 Abs. 2 DMA verlangt für die Zusammenführung personenbezogener Daten aus verschiedenen zentralen Plattformdiensten eine **ausdrückliche Einwilligung** nach den Maßstäben der DSGVO. Ein pauschales „Alle akzeptieren" ohne echte Wahlmöglichkeit genügt dem nicht.
+
+Beachten Sie die Doppelung: Dieselbe Praxis kann **zugleich** gegen DSGVO und DMA verstoßen — zwei Regime, zwei Aufsichten, zwei Sanktionen.
+
+**Zu 4 — unzulässig.** Sogenannte Bestpreisklauseln hindern gewerbliche Nutzer daran, ihre Angebote über andere Kanäle zu anderen Konditionen zu vertreiben. Der DMA untersagt solche Beschränkungen.
+
+**Das Muster hinter allen vieren:** Der Gatekeeper nutzt seine Torwächterstellung, um entweder eigene Dienste zu bevorzugen oder die Abhängigkeit der Nutzer zu verfestigen. Genau diese zwei Mechanismen adressiert der Katalog der Art. 5 und 6 DMA.
+:::
+:::
+
 ::: {.quick-check}
 Welches Verbot verhindert, dass eine Suchmaschine ihre eigenen Shopping-Ergebnisse über die der Konkurrenz stellt?
 
@@ -97,15 +149,24 @@ Welches Verbot verhindert, dass eine Suchmaschine ihre eigenen Shopping-Ergebnis
 
 ## Durchsetzung: Wenn es teuer wird
 
-Die EU-Kommission ist die alleinige "Sheriffin" des DMA. Die Sanktionen sind drakonisch gestaltet, um auch Billionen-Konzerne zu beeindrucken:
-*   Geldbußen bis zu **10 %** des weltweiten Gesamtumsatzes.
-*   Im Wiederholungsfall bis zu **20 %**.
+Die EU-Kommission ist die alleinige "Sheriffin" des DMA – anders als beim DSA, wo nationale Koordinatoren den Großteil der Arbeit tragen. Die Sanktionen sind drakonisch gestaltet, um auch Billionen-Konzerne zu beeindrucken (Art. 30 DMA):
 
-Zusätzlich gibt es das **Private Enforcement**: Wettbewerber oder Verbraucher können vor nationalen Gerichten klagen. 
+*   Geldbußen bis zu **10 %** des weltweiten Gesamtumsatzes (Art. 30 Abs. 1 DMA).
+*   Bei **Wiederholung** eines gleichen oder ähnlichen Verstoßes bis zu **20 %** (Art. 30 Abs. 2 DMA).
+*   Bei *systematischer* Nichteinhaltung kann die Kommission nach Art. 18 DMA sogar **strukturelle Maßnahmen** bis zur Entflechtung anordnen – die schärfste und zugleich umstrittenste Waffe des DMA.
+
+Zusätzlich gibt es das **Private Enforcement**: Wettbewerber oder Verbraucher können vor nationalen Gerichten klagen. Und genau dort wurde der DMA in Deutschland zuerst praktisch.
 
 ::: {.case-study}
-#### Fall: Das Android-Setup (LG Mainz, Urt. v. 12.08.2025, Az. 12 HK O 32/24)
-Das Landgericht Mainz untersagte Google, den Dienst "Gmail" bei der Ersteinrichtung von Android-Smartphones derart zu bevorzugen, dass alternative E-Mail-Anbieter faktisch keine Chance auf Wahrnehmung hatten. Dies zeigt: Der DMA wirkt nicht nur in Brüssel, sondern auch in der Rheinhessen.
+#### Fall: Das Android-Setup (LG Mainz, Urt. v. 12.08.2025 – 12 HK O 32/24)
+Wer sich ein Google-Konto einrichtete – nötig für Play Store, Chrome oder YouTube –, bekam faktisch eine Gmail-Adresse: Entweder man gab eine an, oder Google legte im Hintergrund automatisch eine an. Der Konkurrent **1&1 Mail & Media** (GMX, WEB.DE) sah darin einen Verstoß gegen das **Kopplungsverbot des Art. 5 DMA** und klagte.
+
+Das Landgericht Mainz gab ihm recht: Google darf Gmail bei der Einrichtung von Android-Geräten nicht bevorzugen; E-Mail-Adressen anderer Anbieter müssen gleichberechtigt angelegt werden können.
+
+**Zwei Dinge sollten Sie daran mitnehmen:**
+
+1.  Nationale Gerichte können den DMA **unmittelbar anwenden** – sie müssen nicht auf ein Kommissionsverfahren warten. Das ist die praktische Folge der Verordnungsform (vgl. Einheit 1).
+2.  Das Urteil ist **erstinstanzlich und nicht rechtskräftig**; Google hat Berufung eingelegt. Zitieren Sie es also als ersten Anwendungsfall, nicht als gesicherte Rechtslage.
 :::
 
 # Datenwirtschaftsrecht – Das Gold des 21. Jahrhunderts
@@ -119,6 +180,17 @@ Ein häufiger Irrglaube lautet: "Meine Daten gehören mir." Juristisch ist das e
 *   Es gibt daher auch kein "Eigentum" an Daten nach dem Vorbild des Sacheigentums. 
 
 Das Datenwirtschaftsrecht fragt daher nicht: "Wem gehören die Daten?", sondern: **"Wer darf die Daten nutzen und die Wertschöpfung aus den Daten generieren?"**
+
+::: {.details}
+#### Warum ein „Dateneigentum" nicht nur fehlt, sondern auch nicht sinnvoll wäre
+Man könnte meinen, der Gesetzgeber habe schlicht vergessen, ein Datenrecht zu schaffen. Tatsächlich sprechen gute Gründe dagegen.
+
+Sacheigentum funktioniert, weil Sachen **rival** sind: Wer mein Fahrrad fährt, kann ich nicht gleichzeitig fahren. Daten sind das Gegenteil — sie lassen sich beliebig oft kopieren, ohne dass jemandem etwas fehlt. Ein Ausschließlichkeitsrecht würde hier künstliche Knappheit erzeugen, wo keine besteht.
+
+Hinzu kommt die **Zuordnungsfrage**: An den Mähdrescher-Daten sind der Landwirt, der Maschinenhersteller, der Sensorlieferant und der Softwareanbieter beteiligt. Wem genau sollte das Eigentum zustehen?
+
+Der Gesetzgeber hat sich deshalb für **relative Zugangsrechte** entschieden statt für ein absolutes Recht: nicht „Daten gehören X", sondern „X darf von Y verlangen, dass ihm Zugang gewährt wird". Das ist juristisch unspektakulärer, aber praktisch wirksamer.
+:::
 
 ::: {.flip-card}
 #### DSGVO vs. Data Act
@@ -143,7 +215,37 @@ Der Clou: Der Nutzer kann verlangen, dass der Dateninhaber (z.B. BMW) die Daten 
 *   **Schutz von Geschäftsgeheimnissen:** Der Dateninhaber kann die Herausgabe verweigern, wenn ein "schwerer wirtschaftlicher Schaden" durch die Offenlegung technischer Details droht (enge Ausnahme!).
 
 ### Cloud-Switching (Anbieterwechsel)
-Kapitel VIII des Data Act verpflichtet Cloud-Anbieter (AWS, Azure, Google Cloud), den Umzug zu einem anderen Anbieter technisch zu ermöglichen. Wechselgebühren werden schrittweise auf Null gesenkt.
+Kapitel VI des Data Act verpflichtet Anbieter von Datenverarbeitungsdiensten (AWS, Azure, Google Cloud), den Umzug zu einem anderen Anbieter technisch zu ermöglichen.
+
+> **Taggenau relevant für dieses Semester:** Die Wechselentgelte wurden schrittweise abgebaut – seit dem **12. Januar 2027** sind sie nach Art. 29 Data Act **vollständig verboten**, einschließlich der Gebühren für den Datenexport (*egress*). Zuvor durften nur noch die unmittelbar durch den Wechsel verursachten Kosten berechnet werden.
+>
+> Nicht erfasst bleiben: laufende Nutzungsentgelte, Vertragsstrafen bei vorzeitiger Kündigung und echte Zusatzleistungen über den gesetzlichen Mindeststandard hinaus.
+
+::: {.flip-card}
+#### Seit wann gilt der Data Act?
+Der Data Act ist am 11. Januar 2024 in Kraft getreten, **anwendbar** ist er aber erst seit dem **12. September 2025**. Merken Sie sich die Unterscheidung – *Inkrafttreten* und *Geltungsbeginn* fallen im EU-Recht regelmäßig auseinander (beim AI Act in Einheit 10 sogar mehrfach gestaffelt).
+:::
+
+::: {.case-study}
+#### Zurück zum Eingangsfall: Der Mähdrescher
+Kommt der Landwirt an seine Diagnosedaten?
+
+::: {.solution}
+**Die falsche Frage** lautet: „Wem gehören die Daten?" Darauf gibt es keine Antwort, weil es kein Dateneigentum gibt. Der Hersteller hat insofern sogar recht — nur hilft ihm das nicht.
+
+**Die richtige Frage** lautet: „Hat der Landwirt einen **Anspruch auf Zugang**?" Und die beantwortet der **Data Act**.
+
+**Schritt 1 — Anwendungsbereich.** Der Mähdrescher ist ein vernetztes Produkt, das Daten über seine Nutzung erzeugt. Der Landwirt ist Nutzer, der Hersteller Dateninhaber.
+
+**Schritt 2 — Zugangsanspruch.** Der Nutzer kann Zugang zu den bei der Nutzung erzeugten Daten verlangen. Mehr noch: Er kann verlangen, dass der Dateninhaber die Daten **an einen Dritten seiner Wahl** übermittelt — hier an die freie Werkstatt.
+
+**Schritt 3 — Grenzen.** Der Dritte darf die Daten nicht nutzen, um ein **Konkurrenzprodukt** zu entwickeln; eine Werkstatt tut das nicht. Der Hersteller kann sich auf **Geschäftsgeheimnisse** berufen, aber nur in engen Grenzen und nicht pauschal für Diagnosedaten.
+
+**Ergebnis:** Der Landwirt bekommt Zugang. Nicht weil ihm die Daten „gehören", sondern weil ihm das Gesetz einen Anspruch gibt.
+
+**Die wirtschaftspolitische Pointe:** Der Data Act zielt genau auf diese Konstellation — den Aftermarket. Wer die Daten kontrolliert, kontrolliert den Reparatur- und Servicemarkt. Das aufzubrechen ist erklärtes Ziel.
+:::
+:::
 
 ::: {.drag-exercise}
 Der *Data Governance Act* regelt primär den Rahmen für den Datenaustausch, während der *Data Act* konkrete Zugriffsrechte für Nutzer von *IoT-Geräten* schafft.
@@ -160,7 +262,34 @@ Ein Autohersteller weigert sich, einer unabhängigen Werkstatt Zugriff auf die D
 - Digital Services Act (DSA)
 :::
 
+# Zusammenfassung und Begriffssicherung
+
+Der **DMA** bricht mit der klassischen Ex-post-Logik des Kartellrechts: Statt Missbrauch nachzuweisen und jahrelang zu verfahren, stellt er **ex ante** Verhaltensregeln für eine klar benannte Gruppe auf. Adressaten sind **Gatekeeper**, die die Kommission durch Beschluss benennt — die quantitativen Schwellen begründen nur eine widerlegbare Vermutung.
+
+Das **Datenwirtschaftsrecht** beantwortet nicht die Eigentumsfrage, sondern die **Zugangsfrage**. Der **Data Governance Act** schafft den organisatorischen Rahmen (Datenintermediäre, Datenaltruismus), der **Data Act** die konkreten Ansprüche: Zugang zu Daten vernetzter Produkte, Weitergabe an Dritte, Cloud-Wechsel ohne Entgelt.
+
+::: {.flip-card}
+#### Die sieben Begriffe dieser Einheit
+**Ex-ante-Regulierung** · **Tipping-Effekt** · **Gatekeeper** · **zentraler Plattformdienst** · **Selbstbevorzugung** · **Dateninhaber** · **Cloud-Switching**
+
+Wenn Sie jeden dieser Begriffe in einem Satz erklären können, haben Sie die Einheit verstanden.
+:::
+
 ::: {.details}
 #### Zusammenfassung zum Mitnehmen
 Der DMA bricht die Macht der Großen (**Gatekeeper**), um faire Märkte zu sichern. Der Data Act bricht die Macht der Hersteller (**Dateninhaber**), um die Nutzung von Maschinendaten zu demokratisieren. Beides folgt dem europäischen Weg: Wettbewerb durch rechtsstaatlich geregelte Offenheit.
+:::
+
+::: {.quick-check}
+Ein Unternehmen überschreitet alle quantitativen Schwellen des Art. 3 Abs. 2 DMA. Ist es damit Gatekeeper?
+
+- Ja, die Schwellenwerte wirken automatisch.
+- **Nein, die Schwellen begründen nur eine widerlegbare Vermutung; konstitutiv ist der Benennungsbeschluss der Kommission.**
+- Nur wenn es seinen Sitz in der EU hat.
+- Nur wenn ein Wettbewerber dies beantragt.
+:::
+
+::: {.details}
+#### Ausblick auf Einheit 9
+DSA und DMA regelten die Dienste **auf** dem Netz. In der nächsten Einheit gehen wir eine Ebene tiefer — zur Infrastruktur selbst: Telekommunikationsrecht, Netzneutralität und das Fernmeldegeheimnis.
 :::

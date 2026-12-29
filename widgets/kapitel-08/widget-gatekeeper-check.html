@@ -89,18 +89,23 @@
             <label>Monatliche Endnutzer (EU) <span class="value-display"><span id="val-users">0</span> Mio.</span></label>
             <input type="range" id="users" min="0" max="100" value="30" step="1">
         </div>
+        <div class="input-group">
+            <label>J&auml;hrlich aktive gewerbliche Nutzer (EU) <span class="value-display"><span id="val-biz">0</span></span></label>
+            <input type="range" id="biz" min="0" max="30000" value="4000" step="500">
+        </div>
 
         <div id="result" class="result-box inactive">
             <div class="status-text" id="status">Kein Gatekeeper</div>
             <ul class="criteria-list">
                 <li id="crit-fin">Finanzkraft: <span id="stat-fin">Nicht erfüllt</span></li>
-                <li id="crit-user">Nutzerbasis: <span id="stat-user">Nicht erfüllt</span></li>
+                <li id="crit-user">Endnutzer: <span id="stat-user">Nicht erfüllt</span></li>
+                <li id="crit-biz">Gewerbliche Nutzer: <span id="stat-biz">Nicht erfüllt</span></li>
             </ul>
         </div>
     </div>
 
     <script>
-        const inputs = ['umsatz', 'cap', 'users'];
+        const inputs = ['umsatz', 'cap', 'users', 'biz'];
         const elements = {};
         inputs.forEach(id => {
             elements[id] = document.getElementById(id);
@@ -112,31 +117,38 @@
         const statusText = document.getElementById('status');
         const statFin = document.getElementById('stat-fin');
         const statUser = document.getElementById('stat-user');
+        const statBiz = document.getElementById('stat-biz');
 
         function update() {
             const u = parseFloat(elements.umsatz.value);
             const c = parseFloat(elements.cap.value);
             const user = parseFloat(elements.users.value);
+            const biz = parseFloat(elements.biz.value);
 
             elements['val-umsatz'].textContent = u;
             elements['val-cap'].textContent = c;
             elements['val-users'].textContent = user;
+            elements['val-biz'].textContent = biz.toLocaleString('de-DE');
 
             const finMet = u >= 7.5 || c >= 75;
             const userMet = user >= 45;
+            const bizMet = biz >= 10000;
 
-            statFin.textContent = finMet ? "Erfüllt (> 7.5 Mrd. € Umsatz ODER > 75 Mrd. € Börsenwert)" : "Nicht erfüllt";
+            statFin.textContent = finMet ? "Erfüllt (mind. 7,5 Mrd. € Umsatz ODER mind. 75 Mrd. € Marktkapitalisierung)" : "Nicht erfüllt";
             statFin.className = finMet ? "met" : "not-met";
-            
-            statUser.textContent = userMet ? "Erfüllt (> 45 Mio. Nutzer)" : "Nicht erfüllt";
+
+            statUser.textContent = userMet ? "Erfüllt (mind. 45 Mio. monatlich aktive Endnutzer)" : "Nicht erfüllt";
             statUser.className = userMet ? "met" : "not-met";
 
-            if (finMet && userMet) {
+            statBiz.textContent = bizMet ? "Erfüllt (mind. 10.000 jährlich aktive gewerbliche Nutzer)" : "Nicht erfüllt";
+            statBiz.className = bizMet ? "met" : "not-met";
+
+            if (finMet && userMet && bizMet) {
                 resultBox.className = "result-box active";
-                statusText.textContent = "Gatekeeper-Status erreicht";
+                statusText.textContent = "Schwellenwerte erreicht \u2013 Gatekeeper wird vermutet";
             } else {
                 resultBox.className = "result-box inactive";
-                statusText.textContent = "Kein Gatekeeper";
+                statusText.textContent = "Schwellenwerte nicht erreicht";
             }
         }
 

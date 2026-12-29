@@ -14,9 +14,10 @@ author:
     affiliation: THWS FIW
 
 # Semester-Daten
-semester: "SoSe 26"
+semester: "SoSe 27"
 course: "Urheber- und Medienrecht"
-version: "1.0"
+faculty: "Fakultät Informatik und Wirtschaftsinformatik"
+version: "2.0"
 
 # --- Ausgabe-Formate ---
 format: moodle-html
@@ -26,13 +27,20 @@ Willkommen bei **Urheber- und Medienrecht**, einem Pflichtmodul des Studiengangs
 
 Jede Einheit unten ist ein eigenständiges, interaktives Skript: Lesen Sie es im Browser, arbeiten Sie die eingebetteten Quick-Checks, Fallstudien und Übungen durch, und nutzen Sie bei Bedarf die PDF-Fassung zum Ausdrucken oder Nachschlagen.
 
+::: {.callout-note}
+## Rechtsstand dieser Auflage
+Die Einheiten sind auf den Stand **Dezember 2026** gebracht. Eingearbeitet sind unter anderem der Siebte Medienänderungsstaatsvertrag (seit 01.12.2025), die Digital-Omnibus-Verordnung zur KI (VO (EU) 2026/1744), der European Media Freedom Act, die Entscheidung des EuGH zum Pastiche-Begriff (*Pelham II*, C-590/23) sowie die aktuellen Gatekeeper-Benennungen nach dem DMA.
+
+Das Recht in diesem Feld altert schnell. Wo eine Einheit eine Jahreszahl oder einen Schwellenwert nennt, prüfen Sie vor der Prüfung bitte den aktuellen Stand.
+:::
+
 ## Kursdaten
 
 | | |
 |---|---|
 | **Studiengang** | Digitale Gesellschaft (B. Sc.), THWS FIW |
 | **Modul** | Urheber- und Medienrecht (BDGD 4), Pflichtmodul, 4. Semester |
-| **Semester** | Sommersemester 2026 |
+| **Semester** | Sommersemester 2027 |
 | **Dozent** | Prof. Dr. iur. Markus Oermann, M.A. (THWS FIW) |
 | **Format** | 15 Lerneinheiten, Single Source Publishing (interaktives Skript + PDF) |
 | **Prüfung** | Schriftliche Prüfung (90 Min.); Gesetzestexte als Hilfsmittel zugelassen |
@@ -64,12 +72,12 @@ Von der Aufsicht über Presse und Rundfunk zur europäischen Plattform-, Daten- 
 | Nr | Einheit | Was Sie lernen | Reader |
 |----|------|------|------|
 | 4 | [Regulierung, Aufsicht und Presserecht](04_regulierung_presserecht.html) | Akteure der Medienaufsicht, Selbstregulierung und regulierte Selbstregulierung, institutionelle Garantien, presserechtliche Pflichten | [PDF](04_regulierung_presserecht.pdf) |
-| 5 | [Grundstrukturen des Rundfunkrechts](05_rundfunkrecht.html) | Verfassungsrechtlicher und einfachgesetzlicher Rundfunkbegriff, die duale Rundfunkordnung, öffentlich-rechtlicher und privater Rundfunk | [PDF](05_rundfunkrecht.pdf) |
+| 5 | [Grundstrukturen des Rundfunkrechts](05_rundfunkrecht.html) | Verfassungsrechtlicher und einfachgesetzlicher Rundfunkbegriff, duale Rundfunkordnung, Auftrag und Staatsferne, Presseähnlichkeit nach dem 7. Medienänderungsstaatsvertrag, Telemedienkonzepte, Plattform- und Intermediärsregulierung | [PDF](05_rundfunkrecht.pdf) |
 | 6 | [Recht der Digitalen Dienste](06_digitale_dienste.html) | Impressumspflicht, Trennungsgebot, Filterfunktion und Diensteklassen des DSA, Notice-and-Action-Verfahren | [PDF](06_digitale_dienste.pdf) |
 | 7 | [Sorgfaltspflichten nach dem DSA](07_dsa_sorgfaltspflichten.html) | Gestuftes Pflichtenregime für Vermittlungsdienste, Hosting-Anbieter, Online-Plattformen und VLOPs/VLOSEs, DSA-Filter und Haftungsprüfung, digitales Hausrecht | [PDF](07_dsa_sorgfaltspflichten.pdf) |
-| 8 | [Digital Markets Act und Datenwirtschaftsrecht](08_dma_datenrecht.html) | Gatekeeper-Regulierung und Verhaltenspflichten des DMA, Durchsetzung, Ende des „Dateneigentums“, Data Governance Act und Data Act | [PDF](08_dma_datenrecht.pdf) |
+| 8 | [Digital Markets Act und Datenwirtschaftsrecht](08_dma_datenrecht.html) | Gatekeeper-Benennung und Verhaltenspflichten des DMA, private Durchsetzung vor nationalen Gerichten, Ende des „Dateneigentums“, Data Governance Act und Data Act | [PDF](08_dma_datenrecht.pdf) |
 | 9 | [Telekommunikationsrecht](09_telekommunikationsrecht.html) | Trennung von Technik und Inhalt, vom Staatsmonopol zum Regulierungsrecht, Netzneutralität, Anbieterwechsel, Fernmeldegeheimnis, Vorratsdatenspeicherung | [PDF](09_telekommunikationsrecht.pdf) |
-| 10 | [Der Rechtsrahmen für Künstliche Intelligenz](10_ki_rechtsrahmen.html) | Risikobasierter Ansatz des AI Act, Rollenverteilung zwischen Anbieter und Betreiber, Haftungsregime, Bezüge zum Urheberrecht | [PDF](10_ki_rechtsrahmen.pdf) |
+| 10 | [Der Rechtsrahmen für Künstliche Intelligenz](10_ki_rechtsrahmen.html) | Risikobasierter Ansatz des AI Act, gestaffelter Geltungsbeginn nach der Digital-Omnibus-Verordnung, Rollenverteilung zwischen Anbieter und Betreiber, GPAI, Produkthaftung für Software | [PDF](10_ki_rechtsrahmen.pdf) |
 
 ### Teil III · Urheberrecht
 
@@ -79,7 +87,7 @@ Vom Schöpferprinzip über die Verwertungs- und Persönlichkeitsrechte der Urheb
 |----|------|------|------|
 | 11 | [Grundlagen des Urheberrechts](11_urheberrecht_grundlagen.html) | Schöpferprinzip, Werkbegriff und Schutzvoraussetzungen | [PDF](11_urheberrecht_grundlagen.pdf) |
 | 12 | [Inhalt des Urheberrechts](12_urheberrecht_inhalt.html) | Veröffentlichungsrecht, Anerkennung der Urheberschaft, Entstellungsverbot, körperliche und unkörperliche Verwertungsrechte, Bearbeitungsrecht | [PDF](12_urheberrecht_inhalt.pdf) |
-| 13 | [Schranken des Urheberrechts](13_urheberrecht_schranken.html) | Allein- und Miturheberschaft, Privatkopie, Zitatrecht, Panoramafreiheit, Parodie und Pastiche | [PDF](13_urheberrecht_schranken.pdf) |
+| 13 | [Schranken des Urheberrechts](13_urheberrecht_schranken.html) | Allein- und Miturheberschaft, Schutzdauer, Privatkopie, Zitatrecht, Panoramafreiheit, Parodie und Pastiche nach *Pelham II*, Text und Data Mining als Grundlage des KI-Trainings | [PDF](13_urheberrecht_schranken.pdf) |
 | 14 | [Folgen von Urheberrechtsverletzungen](14_urheberrecht_folgen.html) | Unterlassungs- und Beseitigungsansprüche, Schadensersatz, Hilfsansprüche auf Auskunft und Vernichtung | [PDF](14_urheberrecht_folgen.pdf) |
 | 15 | [Lizenzen und Verwertungsgesellschaften](15_lizenzen_vgs.html) | Verwertungs- vs. Nutzungsrecht, Stufenleiter der Gestattungen, einfache und ausschließliche Nutzungsrechte, Zweckübertragungstheorie, Verwertungsgesellschaften nach dem VGG | [PDF](15_lizenzen_vgs.pdf) |
 
@@ -88,9 +96,10 @@ Vom Schöpferprinzip über die Verwertungs- und Persönlichkeitsrechte der Urheb
 Dieser Kurs ist auf Zenodo archiviert und über eine DOI zitierfähig. Der Badge oben verweist auf die *Concept-DOI*, die immer auf die jeweils neueste Version auflöst.
 
 - **Concept-DOI (alle Versionen):** [10.5281/zenodo.22932588](https://doi.org/10.5281/zenodo.22932588)
-- **Diese Version (SoSe 26, v1.0.0):** [10.5281/zenodo.22932589](https://doi.org/10.5281/zenodo.22932589)
+- **Vorauflage (SoSe 26, v1.0.0):** [10.5281/zenodo.22932589](https://doi.org/10.5281/zenodo.22932589)
+- **Diese Auflage (SoSe 27, v2.0.0):** Versions-DOI wird mit dem Zenodo-Release vergeben.
 
-> Oermann, M. (2026). *Urheber- und Medienrecht: Kursmaterialien* (Version 1.0.0) [Lehrmaterial]. Zenodo. <https://doi.org/10.5281/zenodo.22932588>
+> Oermann, M. (2027). *Urheber- und Medienrecht: Kursmaterialien* (Version 2.0.0) [Lehrmaterial]. Zenodo. <https://doi.org/10.5281/zenodo.22932588>
 
 ## Dozent
 

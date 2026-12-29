@@ -12,9 +12,10 @@ author:
     affiliation: THWS FIW
 
 # Semester-Daten
-semester: "SoSe 26"
+semester: "SoSe 27"
 course: "Urheber- und Medienrecht"
-version: "1.0"
+faculty: "Fakultät Informatik und Wirtschaftsinformatik"
+version: "2.0"
 
 # --- Ausgabe-Formate ---
 format:
@@ -22,21 +23,60 @@ format:
   reader-typst: default
 ---
 
+::: {.callout-note}
+## Was Sie nach dieser Einheit können sollen
+- Die Akteure der Medienaufsicht und ihre Zuständigkeiten benennen
+- Selbstregulierung und regulierte Selbstregulierung unterscheiden
+- Erklären, warum die Medienaufsicht staatsfern organisiert ist
+- Den Pressebegriff der Landespressegesetze anwenden
+- Presserechtliche Pflichten und institutionelle Garantien zuordnen
+:::
+
+# Ein Fall zum Einstieg
+
+Ein privater Fernsehsender zeigt um 20:15 Uhr einen Spielfilm mit drastischen Gewaltszenen. Eine Zuschauerin beschwert sich. Wer ist zuständig?
+
+Die naheliegende Antwort wäre: das Bundesministerium für Kultur und Medien. Sie ist falsch. Es gibt in Deutschland **keine Bundesbehörde**, die über Medieninhalte wacht — und das ist kein Versehen, sondern Verfassungsrecht.
+
+Zuständig ist vielmehr eine Landesmedienanstalt, genauer: ein Organ, in dem alle Landesmedienanstalten gemeinsam entscheiden. Und bevor es überhaupt so weit kommt, hat möglicherweise schon eine **private** Einrichtung über die Sendezeit entschieden, deren Votum die Aufsicht bindet.
+
+Warum diese verschlungene Konstruktion? Die Antwort heißt **Staatsferne** — und sie erklärt fast alles, was in dieser Einheit folgt.
+
 # Aufsicht, Regulierung und Selbstregulierung
 
 Wer regelt die Medien? In Deutschland ist die Antwort – wie so oft – föderal und kompliziert. Es ist ein Mehrebenensystem, das sicherstellen soll, dass niemand zu viel Macht über die Inhalte der Medien bekommt.
 
+## Warum der Staat sich zurückhält
+
+Das Gebot der Staatsferne ist keine Höflichkeitsregel, sondern folgt aus Art. 5 Abs. 1 Satz 2 GG. Die Überlegung dahinter ist einfach und bitter erlernt: Wer die Medien kontrolliert, kontrolliert die Meinungsbildung — und wer die Meinungsbildung kontrolliert, kann demokratische Kontrolle aushebeln. Eine Regierung, die über Sendelizenzen entscheidet, entscheidet mittelbar darüber, wer über sie berichtet.
+
+::: {.flip-card}
+#### Staatsferne
+Ein Verfassungsgrundsatz aus den Mediengrundrechten des Art. 5 Abs. 1 S. 2 GG, der besagt, dass der Staat keinen direkten Einfluss auf die Inhalte der Medien nehmen darf.
+:::
+
+Daraus folgt ein Aufbau, der auf den ersten Blick umständlich wirkt: Aufsicht findet statt, aber sie wird **organisatorisch vom Staat entkoppelt**. Die Landesmedienanstalten sind Anstalten des öffentlichen Rechts, ihre Entscheidungsgremien plural besetzt, ihre Finanzierung läuft nicht über den Landeshaushalt.
+
 ## Die wichtigsten Akteure
 
-Die technische Infrastruktur (Kabel, Funkfrequenzen) ist Bundes- und EU-Sache. Die **Bundesnetzagentur (BNetzA)** reguliert hier den Wettbewerb. Doch sobald es um *Inhalte* geht, schlägt die Stunde der Länder (Kulturhoheit). Es gibt keine "Bundesmedienbehörde" in Berlin. Stattdessen haben wir **14 staatsfern organisierte Landesmedienanstalten (LMA)** mit Zuständdikeiten für den Rundfunk, für Plattformen und mediale Internetangebote. Für bundesweite Themen gibt es spezialisierte gemeinsame Kommissionen dieser Landesmedienanstalten:
+Die technische Infrastruktur (Kabel, Funkfrequenzen) ist Bundes- und EU-Sache. Die **Bundesnetzagentur (BNetzA)** reguliert hier den Wettbewerb. Doch sobald es um *Inhalte* geht, schlägt die Stunde der Länder (Kulturhoheit). Es gibt keine "Bundesmedienbehörde" in Berlin. Stattdessen haben wir **14 staatsfern organisierte Landesmedienanstalten (LMA)** mit Zuständigkeiten für den Rundfunk, für Plattformen und mediale Internetangebote.
+
+::: {.details}
+#### Warum 14 und nicht 16?
+Deutschland hat sechzehn Länder, aber nur vierzehn Landesmedienanstalten. Zwei davon sind länderübergreifend organisiert: Berlin und Brandenburg teilen sich eine Anstalt, ebenso Hamburg und Schleswig-Holstein. Ein kleines, aber beliebtes Prüfungsdetail.
+:::
+
+Für bundesweite Themen gibt es spezialisierte gemeinsame Kommissionen dieser Landesmedienanstalten:
 
 - **ZAK:** Zulassung und Aufsicht (Wer darf senden?).
 - **KEK:** Meinungsmacht-Wächter (Verhindert Monopole im Medienbereich).
 - **KJM:** Jugendschutz (Pornografie, Gewalt).
 
-::: {.flip-card}
-#### Staatsferne
-Ein Verfassungsgrundsatz aus den Mediengrundrechten des Art. 5 Abs. 1 S. 2 GG, der besagt, dass der Staat keinen direkten Einfluss auf die Inhalte der Medien nehmen darf. 
+::: {.details}
+#### Die Logik hinter den Kommissionen
+Warum entscheiden nicht die vierzehn Anstalten jeweils für sich? Weil bundesweite Angebote sonst vierzehn verschiedene Bewertungen erhalten könnten. Ein Sender, der in ganz Deutschland ausstrahlt, bräuchte dann vierzehn Genehmigungen und müsste vierzehn Aufsichtsmaßstäbe erfüllen.
+
+Die Kommissionen lösen das: Sie sind **Organe aller Landesmedienanstalten**, ihre Entscheidung gilt bundesweit und wird von der jeweils örtlich zuständigen Anstalt nur noch vollzogen. Föderalismus mit zentraler Entscheidung — ein Konstruktionsprinzip, das Ihnen im Medienrecht öfter begegnet.
 :::
 
 ## Selbstregulierung und regulierte Selbstregulierung
@@ -45,7 +85,12 @@ Warum regulieren sich Medien oft selbst? Weil staatliche Regulierung und Aufsich
 
 1. **Selbstregulierung:** Die Branche gibt sich Regeln und kontrolliert sie (z. B. der **Presserat** mit dem Pressekodex). Freiwillig, ohne staatliches Druckmittel.
 
-2. **Regulierte Selbstregulierung:** Der Staat setzt den Rahmen (und hat damit den "Heavy Stick" des Verwaltungsaktes in der Hinterhand), aber die Kontrolle und Prüfung im Einzelfall übernehmen private Stellen (z. B. im Jugendschutz).
+2. **Regulierte Selbstregulierung:** Der Staat setzt den Rahmen (und hat damit den "Big Stick" des Verwaltungsaktes in der Hinterhand), aber die Kontrolle und Prüfung im Einzelfall übernehmen private Stellen (z. B. im Jugendschutz).
+
+::: {.flip-card}
+#### Regulierte Selbstregulierung
+Ein Modell, bei dem der Staat die Ziele und den Rahmen vorgibt, die konkrete Prüfung aber **anerkannten privaten Einrichtungen** überlässt. Deren Entscheidungen binden die staatliche Aufsicht, solange sie sich im Rahmen des Beurteilungsspielraums halten. Der Staat behält die Anerkennung — und kann sie entziehen.
+:::
 
 ::: {.details}
 #### Die Wächter des Jugendschutzes
@@ -54,15 +99,60 @@ Im Bereich der regulierten Selbstregulierung des Jugendschutzes finden wir die b
 - **USK:** Computerspiele.
 - **FSF:** Fernsehen.
 - **FSM:** Internetinhalte.
+
+Die Bindung wirkt nicht überall gleich: Die Begrenzung der Aufsicht auf den Beurteilungsspielraum stammt aus dem JMStV (FSF, FSM). Bei Kennzeichen für Filme und Spiele auf Datenträgern (FSK, USK) gilt § 14 Abs. 6 JuSchG: Die Freigaben gelten als solche der Obersten Landesjugendbehörden, die für ihren Bereich abweichend entscheiden können.
+:::
+
+::: {.case-study}
+#### Fall: Zwei Beschwerden
+Ordnen Sie zu, welches Regulierungsmodell jeweils greift und welche Folgen eine Beanstandung hat:
+
+1.  Eine Leserin beschwert sich beim Deutschen Presserat über eine reißerische Schlagzeile in einer Boulevardzeitung.
+2.  Ein Zuschauer beschwert sich über die Sendezeit eines Films, den die FSF zuvor für diese Zeitschiene freigegeben hatte.
+
+::: {.solution}
+**Zu 1 — reine Selbstregulierung.** Der Presserat kann eine **Rüge** aussprechen, mehr nicht. Es gibt keine Geldbuße, keine Untersagung, keine Vollstreckung. Die einzige Sanktion ist die Veröffentlichung der Rüge und der Reputationsschaden — und selbst der Abdruck erfolgt freiwillig.
+
+Das klingt zahnlos, hat aber einen Vorzug: Weil der Presserat keine Hoheitsgewalt ausübt, berührt er die Pressefreiheit nicht. Eine staatliche Presseaufsicht wäre verfassungsrechtlich kaum vorstellbar.
+
+**Zu 2 — regulierte Selbstregulierung.** Hier wird es interessant: Hat die anerkannte Einrichtung (FSF) im Rahmen ihres **Beurteilungsspielraums** entschieden, ist die KJM daran **gebunden**. Sie darf nicht einfach ihre eigene Bewertung an die Stelle setzen.
+
+Einschreiten kann die Aufsicht nur, wenn die Einrichtung die Grenzen des Spielraums **überschritten** hat. Das ist der Kern des Modells: Der Staat kontrolliert nicht die Entscheidung, sondern nur, ob sie vertretbar war.
+
+**Die Unterscheidung in einem Satz:** Bei der Selbstregulierung fehlt dem Staat der Zugriff; bei der regulierten Selbstregulierung hat er ihn, übt ihn aber nur subsidiär aus.
+:::
+:::
+
+Ordnen Sie die folgenden Fälle selbst zu — wer entscheidet jeweils, und mit welcher Durchsetzungskraft?
+
+<iframe src="widgets/kapitel-04/widget-aufsichtsmodell.html"
+        width="100%" height="520px" frameborder="0"
+        title="Welches Aufsichtsmodell greift?">
+</iframe>
+
+::: {.quick-check}
+Worin liegt der entscheidende Unterschied zwischen Selbstregulierung und regulierter Selbstregulierung?
+
+- Bei der Selbstregulierung sind die Regeln strenger.
+- **Bei der regulierten Selbstregulierung setzt der Staat den Rahmen und kann bei Überschreitung des Beurteilungsspielraums eingreifen.**
+- Regulierte Selbstregulierung gilt nur für den öffentlich-rechtlichen Rundfunk.
+- Es handelt sich um zwei Bezeichnungen für dasselbe Modell.
 :::
 
 # Das Presserecht
 
-Das Presserecht ist die "Old Academy" des Medienrechts. Viele seiner Prinzipien wurden direkt in das digitale Zeitalter für journalistische Blogs und Online-Magazine exportiert - mit einigen Updates aber nicht ohne Probleme und Bugs.
+Das Presserecht ist die "Old School" des Medienrechts. Viele seiner Prinzipien wurden direkt in das digitale Zeitalter für journalistische Blogs und Online-Magazine exportiert - mit einigen Updates aber nicht ohne Probleme und Bugs.
 
 ## Anwendungsbereich
 
-Presse ist laut Landespressegesetzen alles, was zur Verbreitung bestimmt ist und massenhaft vervielfältigt wird. 
+Presse ist laut Landespressegesetzen alles, was zur Verbreitung bestimmt ist und massenhaft vervielfältigt wird.
+
+::: {.flip-card}
+#### Druckwerk
+Alle mittels eines **zur Massenherstellung geeigneten Vervielfältigungsverfahrens** hergestellten und **zur Verbreitung bestimmten** Schriften, besprochenen Tonträger, bildlichen Darstellungen mit und ohne Schrift sowie Musikalien mit Text oder Erläuterungen.
+
+Beachten Sie: Es kommt auf die **Eignung** zur Massenherstellung an, nicht auf die tatsächliche Auflage. Und auf die **Bestimmung** zur Verbreitung, nicht auf die tatsächliche Verbreitung.
+:::
 
 ::: {.quick-check}
 Was fällt unter den Pressebegriff?
@@ -79,14 +169,55 @@ Die Presse genießt Privilegien, um ihre Funktion als "Vierte Gewalt" und "Publi
 
 - **Zulassungsfreiheit:** Jeder darf eine Zeitung gründen. Keine Lizenz nötig.
 - **Auskunftsanspruch:** Behörden müssen Fragen der Presse grundsätzlich beantworten.
-- **Informantenschutz:** Journalisten dürfen Quellen verschweigen (ziet sich etwa im Zeugnisverweigerungsrecht, [§ 53 StPO](https://www.gesetze-im-internet.de/stpo/__53.html)).
+- **Informantenschutz:** Journalisten dürfen Quellen verschweigen (zeigt sich etwa im Zeugnisverweigerungsrecht, [§ 53 StPO](https://www.gesetze-im-internet.de/stpo/__53.html)).
+
+### Der Auskunftsanspruch genauer betrachtet
+
+Von diesen drei Garantien ist der **Auskunftsanspruch** die praktisch wichtigste. Ohne ihn bliebe Recherche auf das beschränkt, was Behörden freiwillig herausgeben — investigativer Journalismus wäre kaum möglich.
+
+Geregelt ist er in den Landespressegesetzen. Dort steht sinngemäß: Behörden sind verpflichtet, der Presse die der Erfüllung ihrer öffentlichen Aufgabe dienenden Auskünfte zu erteilen. Verweigert werden darf die Auskunft nur aus bestimmten Gründen — etwa wenn ein schwebendes Verfahren vereitelt würde, Geheimhaltungsvorschriften entgegenstehen oder überwiegende private Interessen verletzt würden.
+
+Hier taucht allerdings ein föderales Problem auf, das Sie kennen sollten.
+
+::: {.case-study}
+#### Fall: Die Anfrage beim Bundesnachrichtendienst
+Ein Journalist verlangt von einer **Bundesbehörde** Auskunft. Die Behörde lehnt ab: Das Landespressegesetz binde sie nicht, denn die Länder könnten Bundesbehörden keine Pflichten auferlegen. Ein Bundespressegesetz existiere nicht. Also bestehe kein Anspruch.
+
+Hat die Behörde recht?
+
+::: {.solution}
+**Die Prämisse stimmt, die Schlussfolgerung nicht.**
+
+Richtig ist: Die Länder haben keine Kompetenz, Bundesbehörden zur Auskunft zu verpflichten. Und ein einfachgesetzliches Bundespressegesetz gibt es tatsächlich nicht — der Bund hat von einer entsprechenden Kompetenz keinen Gebrauch gemacht.
+
+Daraus folgt aber keine Lücke. Das Bundesverwaltungsgericht hat entschieden, dass sich der Anspruch in dieser Konstellation **unmittelbar aus Art. 5 Abs. 1 Satz 2 GG** ergibt (Urt. v. 20.02.2013 – 6 A 2.12). Solange der Bund seine Gesetzgebungskompetenz nicht nutzt, folgt der Auskunftsanspruch direkt aus der objektiv-institutionellen Dimension der Pressefreiheit.
+
+**Zwei Einschränkungen** sollten Sie mitnehmen:
+
+1.  Der verfassungsunmittelbare Anspruch reicht nur so weit wie ein **Minimalstandard**, den auch der Gesetzgeber nicht unterschreiten dürfte. Er ist also schwächer als ein ausformuliertes Landespressegesetz.
+2.  Er steht unter dem Vorbehalt einer **Abwägung im Einzelfall** zwischen dem Informationsinteresse der Presse und entgegenstehenden öffentlichen oder privaten Belangen.
+
+**Das Muster dahinter** kennen Sie aus Einheit 2: Grundrechte sind nicht nur Abwehrrechte. In ihrer objektiven Dimension können sie sogar Leistungsansprüche begründen, wenn der Gesetzgeber schweigt.
+:::
+:::
+
+::: {.details}
+#### Der Kontrast, der das Presserecht erklärt
+Stellen Sie die Zulassungsfreiheit der Presse neben die **Zulassungspflicht** für privaten Rundfunk (Einheit 5). Beide sind Medien, beide unterfallen Art. 5 Abs. 1 Satz 2 GG — und doch braucht das eine eine Lizenz und das andere nicht.
+
+Der historische Grund ist die **Frequenzknappheit**: Rundfunkfrequenzen waren ein knappes, staatlich zu verteilendes Gut; Druckerpressen waren es nie. Ob diese Begründung in Zeiten unbegrenzter Streaming-Kapazität noch trägt, ist eine der offenen Fragen des Medienrechts — und ein gutes Thema für eine mündliche Prüfung.
+:::
 
 ::: {.case-study}
 #### Das Gemeindeblatt-Problem
 Eine Gemeinde gibt ein Hochglanzmagazin heraus, das wie eine Lokalzeitung aussieht und die Politik des Bürgermeisters feiert.
 
 ::: {.solution}
-Verstoß gegen das Gebot der **Staatsferne**. Der Staat darf keine eigene Presse betreiben, die den privaten Pressemarkt verdrängt oder verzerrt. Gemeindliche Blätter müssen sich auf rein amtliche Mitteilungen beschränken.
+Verstoß gegen das Gebot der **Staatsferne der Presse**. Der BGH hat das in *Crailsheimer Stadtblatt II* (Urt. v. 20.12.2018 – I ZR 112/17) durchgespielt: Das Gebot ist eine **Marktverhaltensregelung** nach [§ 3a UWG](https://www.gesetze-im-internet.de/uwg_2004/__3a.html), ein Verlag kann also wettbewerbsrechtlich dagegen klagen.
+
+**Der Prüfungsmaßstab ist aber kein starres Verbot.** Entscheidend ist eine **wertende Gesamtbetrachtung**: Art und Inhalt der einzelnen Beiträge werden darauf geprüft, ob sie noch einen Bezug zum gemeindlichen Aufgabenbereich haben; hinzu kommt das äußere Erscheinungsbild. Eine Gemeinde darf also durchaus über das Stadtfest berichten – unzulässig wird es, wenn das Blatt in der Gesamtschau wie eine Zeitung *wirkt* und redaktionelle Beiträge ohne Gemeindebezug enthält.
+
+> **Häufiger Klausurfehler:** „Gemeindeblätter dürfen nur amtliche Mitteilungen enthalten." Das ist zu grob und entspricht nicht der Rechtsprechung. Argumentieren Sie mit der Gesamtbetrachtung.
 :::
 :::
 
@@ -94,18 +225,20 @@ Verstoß gegen das Gebot der **Staatsferne**. Der Staat darf keine eigene Presse
 
 Freiheit verpflichtet. Wer publiziert, muss sich an folgende Pflichten halten:
 
-- **Sorgfaltspflicht:** Jede Nachricht muss vor Veröffentlichung geprüft werden. Wer ungeprüfte Gerüchte druckt, haftet.
+- **Sorgfaltspflicht:** Jede Nachricht muss vor Veröffentlichung geprüft werden. Wer ungeprüfte Gerüchte druckt, haftet. Der Maßstab ist dabei **beweglich**: Je schwerer der Vorwurf und je größer die Breitenwirkung, desto intensiver muss recherchiert werden.
 - **Impressumspflicht:** Jedes Medium braucht eine "Adresse zum Verklagen". Transparenz ist zwingend.
 - **Trennungsgebot:** Werbung muss als solche erkennbar sein. Es muss klar sein, was redaktioneller Inhalt und was Werbung ist.
 
 # Die Gegendarstellung
 
-Ein scharfes Schwert des Betroffenen einer kritischen Berichterstattung ist die **Gegendarstellung**. 
+Ein scharfes Schwert des Betroffenen einer kritischen Berichterstattung ist die **Gegendarstellung**.
 
 ::: {.flip-card}
 #### Gegendarstellung
 Ein Anspruch, der das Medium zwingt, die Sachverhaltsdarstellung des Betroffenen ohne eigenen Kommentar an gleicher Stelle abzudrucken.
 :::
+
+Ihre Besonderheit kennen Sie bereits aus Einheit 3: Sie ist **unabhängig von der Wahrheit** der ursprünglichen Behauptung. Deshalb ist sie an strenge Formalien gebunden — nur tatsächliche Angaben, unverzüglich verlangt, keine Wertungen.
 
 ::: {.quick-check}
 Wann kann eine Gegendarstellung verlangt werden?
@@ -115,7 +248,29 @@ Wann kann eine Gegendarstellung verlangt werden?
 - Bei einer unliebsamen politischen Meinung.
 :::
 
-# Lernkontrolle
+::: {.details}
+#### Gegenbeispiel: Wogegen es *keine* Gegendarstellung gibt
+Gegen **Meinungsäußerungen** gibt es keine Gegendarstellung — auch nicht gegen sehr scharfe. „Der Minister ist eine Fehlbesetzung" ist ein Werturteil; dagegen hilft nur die eigene öffentliche Entgegnung, nicht das Recht.
+
+Ebenso wenig greift sie gegen **Fragen**, solange sie nicht verkappte Behauptungen sind, und gegen die bloße **Wiedergabe fremder Äußerungen**, wenn das Medium sie sich erkennbar nicht zu eigen macht.
+
+Erkennen Sie das Muster? Auch hier entscheidet die Weiche aus Einheit 2: Meinung oder Tatsachenbehauptung.
+:::
+
+# Zusammenfassung und Begriffssicherung
+
+Die deutsche Medienaufsicht ist durch ein einziges Prinzip geformt: **Staatsferne**. Daraus folgt, dass es keine Bundesmedienbehörde gibt, sondern **14 Landesmedienanstalten**, die für bundesweite Fragen in gemeinsamen Kommissionen (**ZAK**, **KEK**, **KJM**) entscheiden.
+
+Daneben steht die Selbstkontrolle der Branche in zwei Formen. Die **Selbstregulierung** (Presserat) ist rein freiwillig und kennt als Sanktion nur die Rüge. Die **regulierte Selbstregulierung** (FSK, USK, FSF, FSM) verbindet private Prüfung mit staatlichem Rahmen; nach dem JMStV (FSF, FSM) ist die Aufsicht gebunden, solange die anerkannte Einrichtung ihren Beurteilungsspielraum einhält.
+
+Das **Presserecht** gewährt institutionelle Garantien — Zulassungsfreiheit, Auskunftsanspruch, Informantenschutz — und verlangt im Gegenzug Sorgfalt, Impressum und die Trennung von Werbung und Redaktion.
+
+::: {.flip-card}
+#### Die sechs Begriffe dieser Einheit
+**Staatsferne** · **Landesmedienanstalt** · **Selbstregulierung** · **regulierte Selbstregulierung** · **Druckwerk** · **Gegendarstellung**
+
+Wenn Sie jeden dieser Begriffe in einem Satz erklären können, haben Sie die Einheit verstanden.
+:::
 
 ::: {.drag-exercise}
 Das System, bei dem sich die Branche unter staatlicher Aufsicht selbst kontrolliert, nennt man *regulierte Selbstregulierung*. Der *Presserat* überwacht den Pressekodex auf Basis rein freiwilliger Selbstkontrolle. Journalisten haben ein *Zeugnisverweigerungsrecht*, um ihre Quellen zu schützen.
@@ -124,7 +279,21 @@ Das System, bei dem sich die Branche unter staatlicher Aufsicht selbst kontrolli
 ::: {.quick-check}
 Darf die Presse Dokumente veröffentlichen, die illegal kopiert wurden?
 
-- Grundsätzlich nein, das ist Informationshehlerei.
+- Grundsätzlich nein, das ist Datenhehlerei.
 - **Ja, wenn das Informationsinteresse der Öffentlichkeit überwiegt.**
 - Nur wenn die Polizei zustimmt.
+:::
+
+::: {.quick-check}
+Warum gibt es in Deutschland keine Bundesbehörde für Medieninhalte?
+
+- Weil der Bund dafür kein Personal hat.
+- **Weil die Länder nach Art. 70 GG für Medieninhalte zuständig sind und das Gebot der Staatsferne staatliche Inhaltskontrolle begrenzt.**
+- Weil die EU die Zuständigkeit an sich gezogen hat.
+- Weil das Grundgesetz Medienaufsicht insgesamt verbietet.
+:::
+
+::: {.details}
+#### Ausblick auf Einheit 5
+Die Presse darf jeder gründen, der Rundfunk braucht eine Lizenz. In der nächsten Einheit sehen wir uns an, warum das so ist — und wie die **duale Rundfunkordnung** aus öffentlich-rechtlichen und privaten Anbietern funktioniert. Dort begegnet Ihnen die Staatsferne in ihrer schärfsten Ausprägung wieder.
 :::

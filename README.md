@@ -8,7 +8,9 @@ Dieses Projekt nutzt einen modernen **Single-Source-Publishing-Ansatz** auf Basi
 
 ## 🎓 Struktur der Lerneinheiten
 
-Das Repository ist in chronologische Einheiten gegliedert, die den Semesterverlauf abbilden.
+Das Repository ist in chronologische Einheiten gegliedert, die den Semesterverlauf abbilden. Die Kursstartseite mit vollständigem Inhaltsverzeichnis ist `index.qmd`; Zielgruppe, Lernziele und Umfangsregeln stehen in `_curriculum.md`.
+
+**Aktuelle Auflage:** Sommersemester 2027, Rechtsstand Dezember 2026.
 
 ## 🛠 Interaktive Elemente (Widgets)
 
@@ -29,16 +31,17 @@ Die Widgets befinden sich im Verzeichnis `/widgets`.
 Jedes Release dieses Repositories wird auf Zenodo archiviert und erhält eine zitierfähige DOI. Der Badge oben verweist auf die *Concept-DOI*, die immer auf die neueste Version auflöst.
 
 - **Concept-DOI (alle Versionen):** [10.5281/zenodo.22932588](https://doi.org/10.5281/zenodo.22932588)
-- **Diese Version (SoSe 26, v1.0.0):** [10.5281/zenodo.22932589](https://doi.org/10.5281/zenodo.22932589)
+- **Vorauflage (SoSe 26, v1.0.0):** [10.5281/zenodo.22932589](https://doi.org/10.5281/zenodo.22932589)
+- **Diese Auflage (SoSe 27, v2.0.0):** Versions-DOI wird mit dem Zenodo-Release vergeben.
 
-> Oermann, M. (2026). *Urheber- und Medienrecht: Kursmaterialien* (Version 1.0.0) [Lehrmaterial]. Zenodo. https://doi.org/10.5281/zenodo.22932588
+> Oermann, M. (2027). *Urheber- und Medienrecht: Kursmaterialien* (Version 2.0.0) [Lehrmaterial]. Zenodo. https://doi.org/10.5281/zenodo.22932588
 
 ```bibtex
 @misc{oermann_medr_2026,
   author       = {Oermann, Markus},
   title        = {Urheber- und Medienrecht: Kursmaterialien},
-  year         = {2026},
-  version      = {1.0.0},
+  year         = {2027},
+  version      = {2.0.0},
   publisher    = {Zenodo},
   doi          = {10.5281/zenodo.22932588},
   url          = {https://doi.org/10.5281/zenodo.22932588}

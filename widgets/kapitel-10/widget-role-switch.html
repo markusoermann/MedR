@@ -152,15 +152,15 @@
         <div class="trigger-list">
             <div class="trigger-item" onclick="toggleTrigger(this, 't1')">
                 <div class="checkbox"></div>
-                <div><b>Eigener Name:</b> KI-System wird unter eigener Marke vertrieben.</div>
+                <div><b>Eigener Name:</b> Hochrisiko-System wird unter eigener Marke geführt.</div>
             </div>
             <div class="trigger-item" onclick="toggleTrigger(this, 't2')">
                 <div class="checkbox"></div>
-                <div><b>Wesentliche Änderung:</b> Algorithmus wird massiv modifiziert.</div>
+                <div><b>Wesentliche Änderung:</b> Hochrisiko-System wird massiv modifiziert.</div>
             </div>
             <div class="trigger-item" onclick="toggleTrigger(this, 't3')">
                 <div class="checkbox"></div>
-                <div><b>Zweckänderung:</b> Einsatz in Hochrisiko-Bereich (nicht vorgesehen).</div>
+                <div><b>Zweckänderung:</b> System wird erst durch den neuen Zweck hochriskant.</div>
             </div>
         </div>
 
@@ -194,7 +194,7 @@
                 deployerBox.classList.remove('active-deployer');
                 providerBox.classList.add('active-provider');
                 arrow.style.color = 'var(--thws-orange)';
-                infoText.innerHTML = `⚠️ <b>Rollenwechsel!</b> Durch die Handlungen wurde Unternehmen X rechtlich zum <span class="provider-label">Anbieter</span>. Es muss nun alle Pflichten des AI Acts (Konformitätsbewertung, techn. Dokumentation) erfüllen.`;
+                infoText.innerHTML = `⚠️ <b>Rollenwechsel!</b> Durch die Handlungen wurde Unternehmen X rechtlich zum <span class="provider-label">Anbieter</span> eines Hochrisiko-Systems (Art. 25 Abs. 1 KI-VO). Es muss nun die Anbieterpflichten (Konformitätsbewertung, techn. Dokumentation) erfüllen.`;
                 infoText.style.background = '#fff5ed';
             } else {
                 deployerBox.classList.add('active-deployer');

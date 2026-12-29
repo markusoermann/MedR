@@ -120,8 +120,8 @@
         <div class="input-row">
             <label>Upload-Geschwindigkeit (Mbit/s)</label>
             <div class="slider-container">
-                <input type="range" id="ul" min="0" max="10" value="1" step="0.1">
-                <span class="value" id="ul-val">1 Mbit/s</span>
+                <input type="range" id="ul" min="0" max="15" value="2" step="0.5">
+                <span class="value" id="ul-val">2 Mbit/s</span>
             </div>
         </div>
 
@@ -159,8 +159,8 @@
             ulV.textContent = ul + ' Mbit/s';
             latV.textContent = lat + ' ms';
 
-            const dlOk = dl >= 10;
-            const ulOk = ul >= 1.7;
+            const dlOk = dl >= 15;
+            const ulOk = ul >= 5;
             const latOk = lat <= 150;
 
             if (dlOk && ulOk && latOk) {
@@ -171,8 +171,8 @@
                 res.className = 'result-box fail';
                 stat.textContent = 'Unterversorgt';
                 let reasons = [];
-                if (!dlOk) reasons.push('Download zu gering (< 10 Mbit/s)');
-                if (!ulOk) reasons.push('Upload zu gering (< 1.7 Mbit/s)');
+                if (!dlOk) reasons.push('Download zu gering (< 15 Mbit/s)');
+                if (!ulOk) reasons.push('Upload zu gering (< 5 Mbit/s)');
                 if (!latOk) reasons.push('Latenz zu hoch (> 150 ms)');
                 det.innerHTML = 'Gründe für Unterversorgung:<br>• ' + reasons.join('<br>• ');
             }

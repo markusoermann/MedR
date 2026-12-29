@@ -12,9 +12,10 @@ author:
     affiliation: THWS FIW
 
 # Semester-Daten
-semester: "SoSe 26"
+semester: "SoSe 27"
 course: "Urheber- und Medienrecht"
-version: "1.0"
+faculty: "Fakultät Informatik und Wirtschaftsinformatik"
+version: "2.0"
 
 # --- Ausgabe-Formate ---
 format:
@@ -22,13 +23,32 @@ format:
   reader-typst: default
 ---
 
+::: {.callout-note}
+## Was Sie nach dieser Einheit können sollen
+- Unterlassungs- und Beseitigungsanspruch prüfen und ihre Voraussetzungen benennen
+- Die drei Arten der Schadensberechnung anwenden
+- Verschuldensabhängige und verschuldensunabhängige Ansprüche auseinanderhalten
+- Die Hilfsansprüche auf Auskunft und Vernichtung zuordnen
+- Die Plattformhaftung nach dem UrhDaG in Grundzügen nachvollziehen
+:::
+
+# Ein Fall zum Einstieg
+
+Eine Fotografin entdeckt eines ihrer Bilder auf der Website eines mittelständischen Unternehmens. Es illustriert dort seit etwa zwei Jahren die Seite „Über uns". Eine Lizenz hat sie nie erteilt.
+
+Auf ihre Nachricht antwortet die Geschäftsführung freundlich und ehrlich verblüfft: Eine Agentur habe die Seite gebaut, man habe das Bild für frei verfügbar gehalten, und man nehme es selbstverständlich sofort herunter.
+
+Damit ist die Sache erledigt? Keineswegs. Die Fotografin hat gegen das Unternehmen mindestens **vier** verschiedene Ansprüche — und nur bei zweien davon kommt es überhaupt darauf an, ob jemandem ein Vorwurf zu machen ist.
+
+Welche das sind, und warum guter Glaube hier so wenig hilft, zeigt diese Einheit.
+
 # Einleitung
 
 Was passiert eigentlich, wenn die schönen Regeln der letzten Einheiten missachtet werden? Wenn fremde Werke ohne Lizenz und ohne Schranke genutzt werden, bietet das Urheberrecht vielen Reaktionsmöglichkeiten. Das Urheberrecht ist kein zahnloser Tiger – es bietet ein Arsenal an Rechtsfolgen und Instrumenten, von der teuren anwaltlichen Abmahnung bis zum Besuch der Staatsanwaltschaft.
 
 # Das zivilrechtliche Anspruchssystem
 
-Das Zivilrecht bietet für den Verletzten Anpruchsgrundlagen und prozessuale Mittel gegen den Verletzer. Es geht hierbei primär um zwei Ziele: Den Stopp der Verletzung und den Ausgleich des Schadens.
+Das Zivilrecht bietet für den Verletzten Anspruchsgrundlagen und prozessuale Mittel gegen den Verletzer. Es geht hierbei primär um zwei Ziele: Den Stopp der Verletzung und den Ausgleich des Schadens.
 
 ## Unterlassung und Beseitigung
 
@@ -91,6 +111,23 @@ Urheberrechtsverletzungen können Straftaten gemäß [§ 106 UrhG](https://www.g
 
 Ein wichtiger Mechanismus ist das **Strafantragserfordernis** ([§ 109 UrhG](https://www.gesetze-im-internet.de/urhg/__109.html)): Die Staatsanwaltschaft wird bei Urheberrechtsverstößen meist nur aktiv, wenn der Urheber explizit einen Strafantrag stellt.
 
+::: {.case-study}
+#### Fall: Drei Mal Schadensberechnung
+Ein Verlag nutzt unlizenziert eine Illustration auf einem Buchcover. Die Auflage beträgt 5.000 Exemplare. Welche Berechnungsart wählt die Urheberin?
+
+::: {.solution}
+**Konkreter Schaden:** Sie müsste darlegen, welchen Auftrag sie wegen der Verletzung verloren hat. Das gelingt selten — woher soll sie wissen, welcher Kunde deshalb absprang? **Praktisch kaum beweisbar.**
+
+**Gewinnabschöpfung:** Der Verletzergewinn wäre herauszugeben — allerdings nur, soweit er **gerade auf der Rechtsverletzung** beruht. Bei einem Buchcover ist das schwer zu isolieren: Verkauft sich das Buch wegen des Covers, wegen des Autors oder wegen des Themas? Der Anteil müsste geschätzt werden.
+
+**Lizenzanalogie:** Gefragt wird, was vernünftige Parteien für eine Coverlizenz bei 5.000 Exemplaren vereinbart hätten. Als Anhaltspunkt dienen übliche Honorartabellen. **Beweislastärmste und deshalb praktisch dominierende Variante.**
+
+**Ergebnis:** In aller Regel die Lizenzanalogie. Das Wahlrecht besteht theoretisch dreifach, praktisch ist es meist eine Entscheidung für den gangbaren Weg.
+
+**Ein häufiger Irrtum zum Schluss:** Die Lizenzanalogie ist keine Strafe. Sie stellt den Urheber so, als wäre ordentlich lizenziert worden — der Verletzer zahlt also im Grundsatz nicht mehr als ein redlicher Lizenznehmer. Deshalb diskutiert man Zuschläge, etwa bei fehlender Urheberbenennung.
+:::
+:::
+
 # Die Plattformhaftung 
 
 Denken Sie an die Einheiten zum Recht der Digitalen Dienste (6) und zu den Sorgfaltspflichten nach DSA (7) zurück: Danach stellt sich zunächst die Frage, inwieweit Plattformen für Urheberrechtsverletzungen ihrer Nutzer verantwortlich sind und ob auch in diesem Bereich die Haftungsprivilegien der DSA gelten. 
@@ -101,18 +138,39 @@ Seit Einführung des [**Urheberrechts-Diensteanbieter-Gesetzes (UrhDaG)**](https
 
 1.  **Lizenzprüfung:** Hat die Plattform eine Lizenz für den Content?
 2.  **Upload-Check:** Falls nein, muss sie Blockierverlangen der Rechteinhaber schon beim Upload durchsetzen.
-3.  **Mutmaßlich erlaubte Inhalte (§ 9 UrhDaG):** Kurze Schnipsel oder vom Nutzer als "Schranke" markierte Inhalte (z.B. Zitat) werden nicht sofort gesperrt.
-4.  **Der "Red Button" (§ 14 Abs. 4 UrhDaG):** Bei hochempfindlichen Inhalten (Live-Sport, Kinostart) können Rechteinhaber eine sofortige Sperrung erzwingen, bis der Streit geklärt ist.
+3.  **Mutmaßlich erlaubte Inhalte (§ 9 UrhDaG):** Nutzergenerierte Inhalte, die weniger als die Hälfte eines fremden Werks enthalten, es mit anderem Inhalt kombinieren und es nur geringfügig nutzen (§ 10) oder als gesetzlich erlaubt gekennzeichnet sind (§ 11), bleiben bis zum Abschluss eines Beschwerdeverfahrens online (Abbildungen dürfen dabei vollständig sein).
+4.  **Der "Red Button" (§ 14 Abs. 4 UrhDaG):** Er durchbricht diese Vermutung: Auch bei mutmaßlich erlaubten Nutzungen kann ein **vertrauenswürdiger** Rechtsinhaber eine sofortige Sperrung bis zum Abschluss des Beschwerdeverfahrens erzwingen. Voraussetzung: Er erklärt nach Prüfung durch eine natürliche Person, dass die Vermutung der erlaubten Nutzung zu widerlegen ist und die weitere Wiedergabe die Verwertung erheblich beeinträchtigt. Davon zu unterscheiden: Für Filme und Laufbilder gilt die Vermutung bis zum Abschluss ihrer Erstwiedergabe (etwa während einer Live-Sportübertragung) gar nicht, wenn der Rechtsinhaber dies verlangt (§ 7 Abs. 2 S. 3 UrhDaG).
 
 Hier können Sie den Entscheidungsprozess einer Plattform nach dem UrhDaG in den wesentlichen Schritten durchspielen:
 
 <iframe src="widgets/kapitel-14/widget-urhdag-flow.html" 
-        width="100%" height="550px" frameborder="0"
+        width="100%" height="720px" frameborder="0"
         title="UrhDaG Upload-Entscheidungs-Flowchart">
 </iframe>
 
 ::: {.drag-exercise}
 Der *Red Button* dient dem Schutz *zeitkritischer Inhalte*, während die *mutmaßliche Erlaubnis* die *Nutzerfreiheit* (Memes, Zitate) sichert.
+:::
+
+::: {.case-study}
+#### Zurück zum Eingangsfall: Vier Ansprüche
+Prüfen Sie, was die Fotografin verlangen kann.
+
+::: {.solution}
+**1. Beseitigung** (§ 97 Abs. 1 UrhG): Das Bild muss von der Website verschwinden. **Verschuldensunabhängig** — der gute Glaube ist irrelevant.
+
+**2. Unterlassung** (§ 97 Abs. 1 UrhG): Die bloße Löschung genügt nicht. Die **Wiederholungsgefahr** wird durch die begangene Verletzung vermutet und entfällt regelmäßig erst mit einer **strafbewehrten Unterlassungserklärung**. Genau deshalb reicht „wir haben es ja entfernt" nicht aus. Ebenfalls verschuldensunabhängig.
+
+**3. Schadensersatz** (§ 97 Abs. 2 UrhG): Hier kommt es auf **Verschulden** an — und hier scheitert der gute Glaube. Im Urheberrecht gilt eine **strenge Prüfungspflicht**: Wer fremde Inhalte nutzt, muss sich über die Rechtslage vergewissern. Die Annahme, ein Bild im Netz sei frei verwendbar, ist fahrlässig. Dass eine Agentur eingeschaltet war, entlastet das Unternehmen gegenüber der Fotografin nicht; es kann allenfalls intern Regress nehmen.
+
+Berechnet wird typischerweise nach der **Lizenzanalogie**: Was hätten vernünftige Parteien für zwei Jahre Nutzung auf einer Unternehmensseite vereinbart?
+
+**4. Auskunft** (§ 101 UrhG): Um den Schaden überhaupt beziffern zu können, muss die Fotografin wissen, wie lange und in welchem Umfang genutzt wurde.
+
+**Hinzu kommt** ein möglicher Zuschlag, wenn der Urhebervermerk entfernt wurde — das betrifft § 13 UrhG und damit eine eigenständige Verletzung (Einheit 12).
+
+**Die Lehre:** Sortieren Sie Ansprüche immer zuerst danach, ob sie **Verschulden** voraussetzen. Das halbiert die Prüfung.
+:::
 :::
 
 # Methodik
@@ -124,10 +182,30 @@ Bei der Prüfung von zivilrechtlichen Ansprüchen nach § 97 UrhG nutzen Sie die
 3.  **Verletzungshandlung:** In welches konkrete Recht wurde eingegriffen? (z. B. [§ 16 UrhG](https://www.gesetze-im-internet.de/urhg/__16.html) durch Kopieren, [§ 19a UrhG](https://www.gesetze-im-internet.de/urhg/__19a.html) durch Upload).
 4.  **Rechtfertigung:** 
     *   Liegt eine vertragliche **Lizenz** vor (§§ 31 ff. UrhG)?
-    *   Greift eine **gesetzliche Schranke** (z. B. Privatkopie § 53, Zitat § 51)? Dazu mehr in der nächsten Einheit.  
+    *   Greift eine **gesetzliche Schranke** (z. B. Privatkopie § 53, Zitat § 51, Pastiche § 51a)? Die Einzelheiten dazu haben Sie in Einheit 13 kennengelernt.
+
 5.  **Anspruchsspezifische Merkmale:**
     *   Unterlassung: Wiederholungsgefahr (Verschulden irrelevant).
     *   Schadensersatz: Verschulden (Vorsatz/Fahrlässigkeit) + Schadensberechnung.
+
+# Zusammenfassung und Begriffssicherung
+
+Das zivilrechtliche Anspruchssystem des § 97 UrhG ist zweigeteilt. **Beseitigung und Unterlassung** nach Absatz 1 sind **verschuldensunabhängig**; sie greifen also auch bei gutem Glauben. **Schadensersatz** nach Absatz 2 setzt **Verschulden** voraus — wobei die Rechtsprechung strenge Prüfungspflichten annimmt, sodass Fahrlässigkeit schnell vorliegt.
+
+Beim Schaden hat der Verletzte ein **Wahlrecht** zwischen drei Berechnungsarten: konkreter Schaden, Gewinnabschöpfung und — praktisch dominierend — **Lizenzanalogie**.
+
+Flankiert wird das durch **Hilfsansprüche**: Auskunft (§ 101 UrhG), ohne die sich der Schaden nicht beziffern lässt, und Vernichtung (§ 98 UrhG).
+
+Strafrechtlich sind Urheberrechtsverletzungen nach § 106 UrhG regelmäßig **Vergehen**, keine Verbrechen, und sie setzen grundsätzlich einen **Strafantrag** voraus.
+
+Für Upload-Plattformen schafft das **UrhDaG** ein eigenes Regime zwischen Lizenzpflicht, Blockierung und der Vermutung erlaubter Nutzung.
+
+::: {.flip-card}
+#### Die sieben Begriffe dieser Einheit
+**Beseitigungsanspruch** · **Wiederholungsgefahr** · **strafbewehrte Unterlassungserklärung** · **dreifache Schadensberechnung** · **Lizenzanalogie** · **Auskunftsanspruch** · **mutmaßlich erlaubte Nutzung**
+
+Wenn Sie jeden dieser Begriffe in einem Satz erklären können, haben Sie die Einheit verstanden.
+:::
 
 # Lernkontrolle
 
@@ -145,4 +223,9 @@ Was ist die "Lizenzanalogie"?
 - Eine Analogie zum Patentrecht.
 - Eine Schätzung des Schadens basierend auf dem Aktienkurs.
 - **Die Zahlung dessen, was vernünftige Parteien als fairen Preis vereinbart hätten.**
+:::
+
+::: {.details}
+#### Ausblick auf Einheit 15
+Bisher ging es darum, was passiert, wenn **ohne** Erlaubnis genutzt wird. Die letzte Einheit dreht die Perspektive um: Wie wird Erlaubnis eigentlich **erteilt**? Lizenzverträge, Creative Commons und die kollektive Wahrnehmung durch Verwertungsgesellschaften.
 :::

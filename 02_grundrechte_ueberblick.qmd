@@ -12,9 +12,10 @@ author:
     affiliation: THWS FIW
 
 # Semester-Daten
-semester: "SoSe 26"
+semester: "SoSe 27"
 course: "Urheber- und Medienrecht"
-version: "1.0"
+faculty: "Fakultät Informatik und Wirtschaftsinformatik"
+version: "2.0"
 
 
 # --- Ausgabe-Formate ---
@@ -22,6 +23,26 @@ format:
   moodle-html: default
   reader-typst: default
 ---
+
+::: {.callout-note}
+## Was Sie nach dieser Einheit können sollen
+- Abwehrrecht und objektive Wertentscheidung unterscheiden
+- Die mittelbare Drittwirkung anhand der Lüth-Entscheidung erklären und auf Fälle anwenden
+- Die fünf Kommunikationsfreiheiten des Art. 5 Abs. 1 GG voneinander abgrenzen
+- Meinungen von Tatsachenbehauptungen unterscheiden — und wissen, warum das entscheidend ist
+- Zensurverbot, Schrankentrias und Wechselwirkungslehre in der Fallprüfung anwenden
+- Die vierstufige Verhältnismäßigkeitsprüfung durchführen
+:::
+
+# Ein Fall zum Einstieg
+
+Hamburg, 1950. Der Leiter der Staatlichen Pressestelle, **Erich Lüth**, ruft öffentlich dazu auf, einen neuen Film zu boykottieren. Regisseur des Films ist Veit Harlan — derselbe Mann, der im Nationalsozialismus den Hetzfilm „Jud Süß" gedreht hatte.
+
+Die Filmgesellschaft klagt. Und nach dem Zivilrecht hat sie gute Karten: Ein Boykottaufruf, der den Absatz schädigt, ist eine sittenwidrige vorsätzliche Schädigung nach § 826 BGB. Das Landgericht verurteilt Lüth zur Unterlassung.
+
+Lüth zieht nach Karlsruhe. Und das Bundesverfassungsgericht steht vor einem Problem, das wie ein Konstruktionsfehler aussieht: Grundrechte binden nach Art. 1 Abs. 3 GG die **staatliche Gewalt**. Lüth und die Filmgesellschaft sind aber beide Private. Das Grundrecht der Meinungsfreiheit scheint im Zivilprozess gar nichts zu suchen zu haben.
+
+Wie das Gericht diesen Knoten löste, ist die Geburtsstunde des modernen Medienrechts — und der Gegenstand dieser Einheit.
 
 # Die Funktion der Grundrechte im Medienrecht
 
@@ -38,41 +59,98 @@ Doch Grundrechte können mehr. Sie sind eine **objektive Wertentscheidung** der 
 Das Recht des Einzelnen, vom Staat zu verlangen, unverhältnismäßige Eingriffe in seine Freiheitssphäre zu unterlassen.
 :::
 
+::: {.flip-card}
+#### Objektive Wertentscheidung
+Die Grundrechte wirken nicht nur als subjektive Rechte gegen den Staat, sondern errichten eine **Wertordnung**, die für alle Bereiche des Rechts verbindlich ist — auch für das Verhältnis Privater untereinander. Sie binden damit auch den Zivilrichter bei der Auslegung des BGB.
+:::
+
 ## Die mittelbare Drittwirkung: Das Lüth-Urteil
 
-Ein entscheidender Moment der deutschen Rechtsgeschichte: Das **Lüth-Urteil** (BVerfGE 7, 198) von 1958. Erich Lüth rief zum Boykott eines Films von Veit Harlan auf, einem Regisseur aus der NS-Zeit. Harlan klagte auf Unterlassung.
+Zurück zu unserem Eingangsfall. Die Lösung des Bundesverfassungsgerichts (Urt. v. 15.01.1958 – 1 BvR 400/51, BVerfGE 7, 198): Grundrechte binden zwar nur den Staat unmittelbar ([Art. 1 Abs. 3 GG](https://www.gesetze-im-internet.de/gg/art_1.html)), wirken unter Privaten aber **mittelbar**.
 
-Die Lösung des Bundesverfassungsgerichts: Grundrechte binden zwar nur den Staat unmittelbar ([Art. 1 Abs. 3 GG](https://www.gesetze-im-internet.de/gg/art_1.html)), wirken unter Privaten aber **mittelbar**. 
+Der gedankliche Trick liegt im Zivilrichter. Auch er ist Staatsgewalt und damit nach Art. 1 Abs. 3 GG grundrechtsgebunden. Wendet er § 826 BGB an, ohne die Meinungsfreiheit zu berücksichtigen, verletzt **er** das Grundrecht — nicht die Filmgesellschaft.
 
 ::: {.details}
 #### Exkurs: Wie wirken Grundrechte im Zivilrecht?
 Dies geschieht über sogenannte **Generalklauseln** und unbestimmte Rechtsbegriffe im BGB.
 - [§ 242 BGB](https://www.gesetze-im-internet.de/bgb/__242.html) (Treu und Glauben)
+- [§ 826 BGB](https://www.gesetze-im-internet.de/bgb/__826.html) („gegen die guten Sitten")
 - [§ 823 BGB](https://www.gesetze-im-internet.de/bgb/__823.html) (Widerrechtlichkeit als Tatbestandsmerkmal)
+
 Diese Begriffe dienen als "Einbruchstellen" für die verfassungsrechtlichen Wertungen, da sie so offen sind, dass sie durch die verfassungsrechtlichen Wertungen mit Inhalt gefüllt werden können und müssen.
+
+Im Lüth-Fall hieß das konkret: Ob ein Boykottaufruf „sittenwidrig" ist, lässt sich nicht ohne Blick auf die Meinungsfreiheit entscheiden. Wer aus geistiger Überzeugung zu einem Boykott aufruft und dabei allein mit Argumenten wirkt — nicht mit wirtschaftlichem Druck —, handelt nicht sittenwidrig.
+:::
+
+::: {.case-study}
+#### Fall: Der gekündigte Mietvertrag
+Ein Vermieter kündigt seinem Mieter, weil dieser in einem Leserbrief die Hausverwaltung scharf kritisiert hat. Der Mieter wehrt sich. Kann er sich auf Art. 5 Abs. 1 GG berufen — obwohl der Vermieter ein Privater ist?
+
+::: {.solution}
+**Ja, aber nicht unmittelbar.** Der Mieter hat gegen den Vermieter *keinen* grundrechtlichen Anspruch; Art. 1 Abs. 3 GG bindet nur die staatliche Gewalt.
+
+Die Meinungsfreiheit wirkt hier über die **mittelbare Drittwirkung**: Das Gericht, das über die Wirksamkeit der Kündigung entscheidet, muss bei der Auslegung der einschlägigen Vorschriften — etwa beim berechtigten Interesse an der Kündigung — berücksichtigen, dass der Mieter von einem Grundrecht Gebrauch gemacht hat.
+
+**Prüfungstechnisch** bedeutet das: Sie beginnen **nicht** mit Art. 5 GG, sondern mit der zivilrechtlichen Anspruchsgrundlage. Das Grundrecht kommt erst bei der Auslegung ihrer wertungsoffenen Merkmale ins Spiel. Wer in der Klausur mit „Der Mieter könnte in seiner Meinungsfreiheit verletzt sein" beginnt, prüft die falsche Ebene.
+:::
 :::
 
 # Der Ausgangspunkt: Das Grundgesetz
 
-Grundsätzlich gilt: Die spezielleren Grundrechte (Lex Specialis) verdrängen das allgemeinere Grundrecht. 
+Grundsätzlich gilt: Die spezielleren Grundrechte (*lex specialis*) verdrängen das allgemeinere Grundrecht.
 
 ## Die Kommunikationsfreiheiten ([Art. 5 Abs. 1 GG](https://www.gesetze-im-internet.de/gg/art_5.html))
 
 Der Artikel 5 gewährt nicht nur ein Grundrecht, sondern ein ganzes Bündel von Grundrechten. Es ist das Fundament unserer Medienordnung – ein liberales Bollwerk. Er schützt nicht nur das "Was" der Kommunikation (Meinung), sondern auch das "Wie" (Presse, Rundfunk, Film):
 
-1.  **Meinungsfreiheit:** Schützt Werturteile und Stellungnahmen. Wichtig: Bewusst unwahre Tatsachenbehauptungen sind *nicht* geschützt. Wer lügt, kann sich laut Bundesverfassungsgericht nicht auf die Meinungsfreiheit berufen.
+1.  **Meinungsfreiheit:** Schützt Werturteile und Stellungnahmen. Wichtig: **Bewusst oder erwiesen** unwahre Tatsachenbehauptungen sind *nicht* geschützt. Achten Sie auf die Genauigkeit: Nicht jede Unwahrheit fällt heraus – eine Behauptung, die sich später als falsch erweist, bleibt geschützt, wenn sie sorgfältig recherchiert war. Herausfallen nur die *bewusste* Lüge und die *erwiesen* unwahre Behauptung.
 2.  **Informationsfreiheit:** Das Recht, sich aus allgemein zugänglichen Quellen ungehindert zu unterrichten.
-3.  **Pressefreiheit:** Schützt das Medium Presse und alle Tätigkeiten, die notwenig sind, um journalstisch-redaktionelle Publikationen zu erstellen und zu verbreiten - also den klassischen Printjournalismus und seine digitalen Äquivalente.
+3.  **Pressefreiheit:** Schützt das Medium Presse und alle Tätigkeiten, die notwendig sind, um journalistisch-redaktionelle Publikationen zu erstellen und zu verbreiten - also den klassischen Printjournalismus und seine digitalen Äquivalente.
 4.  **Rundfunkfreiheit:** Schützt die Institution des Rundfunks (linear und teils non-linear). Dazu später mehr.
 5.  **Filmfreiheit:** Schützt die Produktion und Verbreitung von Filmen.
+
+::: {.details}
+#### Warum die Abgrenzung praktisch wichtig ist
+Es geht nicht um Etiketten. Die einzelnen Freiheiten haben **unterschiedliche Schutzrichtungen**, und davon hängt ab, was Sie prüfen.
+
+Die **Meinungsfreiheit** schützt die einzelne Äußerung — sie ist individualbezogen. Die **Presse- und Rundfunkfreiheit** schützen darüber hinaus die *Institution*: den Herstellungsprozess, die Vertraulichkeit der Redaktionsarbeit, das Verhältnis zu Informanten. Deshalb kann sich eine Journalistin auf ein Zeugnisverweigerungsrecht berufen, eine beliebige Bürgerin mit derselben Meinung aber nicht.
+
+Die **Rundfunkfreiheit** geht noch einen Schritt weiter: Sie ist nach ständiger Rechtsprechung ein **dienendes** Grundrecht. Sie schützt den Sender nicht primär um seiner selbst willen, sondern um der freien Meinungsbildung des Publikums willen. Daraus folgt, dass der Gesetzgeber hier nicht nur zurückhaltend sein darf, sondern sogar **gestalten muss** — ein Gedanke, der in Einheit 5 die gesamte Rundfunkordnung trägt.
+:::
 
 ::: {.drag-exercise}
 Die Meinungsfreiheit schützt *Werturteile*, während die Informationsfreiheit den Zugang zu *allgemein zugänglichen Quellen* garantiert. Die Institution der freien Medien wird oft als *Vierte Gewalt* in der Demokratie bezeichnet.
 :::
 
+## Meinung oder Tatsache? Die wichtigste Weichenstellung
+
 ::: {.flip-card}
 #### Meinung vs. Tatsache
 **Meinungen** sind Werturteile, geprägt durch das Element der Stellungnahme. Sie müssen nicht "richtig" sein. **Tatsachen** sind dem Beweis zugänglich. Bewusst unwahre Tatsachen ("Lügen", "Desinformationen") sind *nicht* vom Schutzbereich gedeckt.
+:::
+
+Diese Unterscheidung ist die wichtigste Weichenstellung im Äußerungsrecht, weil sich an ihr der **Prüfungsmaßstab** entscheidet:
+
+- Bei einer **Meinung** wird abgewogen. Auch scharfe, überzogene, polemische Kritik ist grundsätzlich geschützt.
+- Bei einer **Tatsachenbehauptung** kommt es zunächst auf die **Wahrheit** an. Ist sie unwahr und war das erkennbar, endet der Schutz schnell.
+
+::: {.case-study}
+#### Fall: Drei Äußerungen über ein Restaurant
+Ordnen Sie zu — Meinung oder Tatsachenbehauptung?
+
+1.  „Das Essen dort ist eine Zumutung."
+2.  „In der Küche wurden bei der letzten Kontrolle Schaben gefunden."
+3.  „Ein Laden, in dem es von Ungeziefer wimmelt — unglaublich, dass so etwas geöffnet bleiben darf."
+
+::: {.solution}
+**Zu 1 — Meinung.** „Zumutung" ist ein reines Werturteil, dem Beweis nicht zugänglich. Geschützt, auch wenn der Koch anderer Ansicht ist.
+
+**Zu 2 — Tatsachenbehauptung.** Ob bei einer Kontrolle Schaben gefunden wurden, lässt sich beweisen. Trifft es zu, ist die Äußerung zulässig; ist es frei erfunden, nicht.
+
+**Zu 3 — der praktisch häufigste Fall: eine Mischung.** Die Äußerung enthält einen Tatsachenkern („wimmelt von Ungeziefer") und eine Wertung („unglaublich, dass …"). Die Rechtsprechung behandelt solche Äußerungen **einheitlich** und ordnet sie danach ein, was ihr **Schwerpunkt** ist. Überwiegt die Wertung, gilt der großzügigere Maßstab der Meinungsfreiheit — allerdings nur, solange der Tatsachenkern stimmt.
+
+**Merksatz:** Trennen Sie nie künstlich in Einzelteile, was der Leser als eine Aussage versteht. Fragen Sie nach dem Schwerpunkt.
+:::
 :::
 
 In der Praxis ist die Abgrenzung oft schwierig. Testen Sie Ihr Urteilsvermögen:
@@ -84,7 +162,18 @@ In der Praxis ist die Abgrenzung oft schwierig. Testen Sie Ihr Urteilsvermögen:
 
 ## Das Zensurverbot ([Art. 5 Abs. 1 Satz 3 GG](https://www.gesetze-im-internet.de/gg/art_5.html))
 
-"Eine Zensur findet nicht statt." Klingt absolut, meint aber rechtstechnisch nur die **Vorzensur**. Das heißt, es ist verboten, eine Pflicht zur Vorlage von Werken vor Veröffentlichung bei einer Behörde einzuführen. Die Moderation von rechtswidrigen Inhalten durch Plattformanbieter ist also keine Zensur im Sinne des Grundgesetzes. 
+"Eine Zensur findet nicht statt." Klingt absolut, meint aber rechtstechnisch nur die **Vorzensur**. Das heißt, es ist verboten, eine Pflicht zur Vorlage von Werken vor Veröffentlichung bei einer Behörde einzuführen. Die Moderation von rechtswidrigen Inhalten durch Plattformanbieter ist also keine Zensur im Sinne des Grundgesetzes.
+
+::: {.details}
+#### Gegenbeispiel: Was alles *keine* Zensur ist
+Der Begriff wird im Alltag inflationär gebraucht. Juristisch **nicht** Zensur sind:
+
+- Die **nachträgliche** gerichtliche Untersagung einer Veröffentlichung. Sie ist ein Eingriff in Art. 5 Abs. 1 GG und muss gerechtfertigt werden — am Zensurverbot scheitert sie aber nicht.
+- Die **Löschung durch eine Plattform**. Private sind nicht Adressaten des Zensurverbots. Ob die Löschung zulässig war, richtet sich nach dem Nutzungsvertrag und der mittelbaren Drittwirkung (Einheit 7).
+- **Altersfreigaben** für Filme. Sie verbieten die Veröffentlichung nicht, sondern beschränken den Zugang bestimmter Gruppen.
+
+Das Zensurverbot ist also schmal, aber dafür **absolut**: Es kennt keine Rechtfertigung. Wo es greift, ist die Maßnahme ohne Abwägung verfassungswidrig.
+:::
 
 ::: {.quick-check}
 Was ist Zensur im Sinne des Grundgesetzes?
@@ -92,40 +181,69 @@ Was ist Zensur im Sinne des Grundgesetzes?
 - Das nachträgliche Verbot eines Mediums durch ein Gericht.
 - Die Moderation von Postings in Social Media durch die Plattformanbieter.
 - **Die Verpflichtung, Werke vor Veröffentlichung einer Behörde zur Genehmigung vorzulegen.**
+- Die Vergabe einer Altersfreigabe durch die FSK.
 :::
 
 # Schranken und Schranken-Schranken
 
-Freiheit ist kein absoluter Freifahrtschein, zu tun und zu lassen, was immer man will. Freiheit in der liberal-demokratisch verfassten Gesellschaft ist eine Freiheit, die mit Verantwortung für die Gemeinschaft und die Mitmenschen einhergeht. Grundrechte haben daher Grenzen ("Schranken"), und diese Grenzen haben wiederum rechtsstaatliche Bedingungen - die sogenannten Schranken-Schranken. So ist sichergestellt, das der Gebrauch von grundrechtlichen Freiheiten nicht übermäßig zu Lasten anderer geht und dass die freiheitliche Grundordnung nicht ausgehöhlt wird.
+Freiheit ist kein absoluter Freifahrtschein, zu tun und zu lassen, was immer man will. Freiheit in der liberal-demokratisch verfassten Gesellschaft ist eine Freiheit, die mit Verantwortung für die Gemeinschaft und die Mitmenschen einhergeht. Grundrechte haben daher Grenzen ("Schranken"), und diese Grenzen haben wiederum rechtsstaatliche Bedingungen - die sogenannten Schranken-Schranken. So ist sichergestellt, dass der Gebrauch von grundrechtlichen Freiheiten nicht übermäßig zu Lasten anderer geht und dass die freiheitliche Grundordnung nicht ausgehöhlt wird.
 
 ## Die Schrankentrias ([Art. 5 Abs. 2 GG](https://www.gesetze-im-internet.de/gg/art_5.html))
 
-Jeder staatliche Eingriff in ein Grundrecht bedarf einer Rechtfertigung. Erste Voraussetzung ist nach dem **Vorbehalt des Gesetzes**, dass dieser Eingriff auf einer gesetzlichen Grundlage beruhen muss, die einer Schranke des Grundrechts entspricht. 
+Jeder staatliche Eingriff in ein Grundrecht bedarf einer Rechtfertigung. Erste Voraussetzung ist nach dem **Vorbehalt des Gesetzes**, dass dieser Eingriff auf einer gesetzlichen Grundlage beruhen muss, die einer Schranke des Grundrechts entspricht.
 
 Die Schranken für die Kommunikationsfreiheiten sind:
+
 - Die **allgemeinen Gesetze** (z. B. das StGB oder BGB). Das sind Gesetze, die nicht speziell dazu erlassen wurden, um eine bestimmte Meinung oder Medienberichterstattung einzuschränken.
 - Die gesetzlichen Bestimmungen zum **Schutze der Jugend**.
 - Das Recht der **persönlichen Ehre** als Ausdruck des Allgemeinen Persönlichkeitsrechts. Dieses wird etwa durch die Straftatbestände der Beleidigung, üblen Nachrede oder Verleumdung und die zivilrechtlichen Ansprüche gegen Ehrverletzungen geschützt. Im Medienrecht ist dies von besonderer Bedeutung, da die Kommunikationsfreiheiten und der Ehrschutz oft in einem Spannungsverhältnis stehen.
+
+::: {.flip-card}
+#### Allgemeines Gesetz
+Ein Gesetz, das sich **nicht gegen eine bestimmte Meinung als solche** richtet, sondern dem Schutz eines Rechtsguts dient, das ohne Rücksicht auf eine konkrete Meinung geschützt werden soll. Ein Gesetz „Kritik an der Regierung ist verboten" wäre kein allgemeines Gesetz — ein Gesetz gegen Beleidigung schon.
+:::
 
 ## Die Wechselwirkungslehre
 
 Ein einfaches Gesetz darf das rechtshierarchisch höherstehende Grundrecht nicht völlig aushöhlen. Die Einschränkung muss daher ihrerseits im Lichte des Grundrechts ausgelegt werden. Dies nennen Jurist/-innen die **Wechselwirkungslehre**. Das Gesetz schränkt das Grundrecht ein, aber das Grundrecht wirkt auf die Auslegung des Gesetzes zurück.
 
+Auch diese Figur stammt aus dem Lüth-Urteil — und sie ist der Grund dafür, dass die Prüfung im Medienrecht so selten mit einem schlichten „verboten" endet. Die Schranke schneidet das Grundrecht nicht einfach ab; beide beeinflussen sich wechselseitig.
+
+::: {.quick-check}
+Ein Landtag beschließt ein Gesetz, das die Berichterstattung über laufende Verfahren gegen Landesminister untersagt. Ist das ein „allgemeines Gesetz" i.S.d. Art. 5 Abs. 2 GG?
+
+- Ja, weil es für alle Medien gleichermaßen gilt.
+- **Nein, es richtet sich gezielt gegen bestimmte Inhalte und ist daher kein allgemeines Gesetz.**
+- Ja, weil es dem Schutz der Persönlichkeitsrechte dient.
+- Die Frage ist unerheblich, weil Landesgesetze Grundrechte nie einschränken können.
+:::
+
 ## Die Verhältnismäßigkeitsprüfung als Kern der Schranken-Schranken
 
-Das Gesetz muss verhältnismäßig sein. Das heißt, es muss 
+Das Gesetz muss verhältnismäßig sein. Die Prüfung hat **vier** Stufen – die erste wird in Klausuren am häufigsten vergessen:
 
-- geeignet sein, den mit ihm angestrebten Zweck zu erreichen,
+- Es muss einen **legitimen Zweck** verfolgen (ein verfassungsrechtlich nicht zu beanstandendes Ziel). Ohne legitimen Zweck erübrigt sich alles Weitere.
 
-- erforderlich sein, um den angestrebten Zweck zu erreichen (es darf also kein milderes, weniger eingreifendes aber gleich geeignetes Mittel zur Zielerreichung geben) 
+- Es muss **geeignet** sein, diesen Zweck zu fördern.
 
-- und angemessen sein, um den angestrebten Zweck zu erreichen (die Intensität des Eingriffs darf nicht außer Verhältnis zum angestrebten Zweck stehen). 
+- Es muss **erforderlich** sein (es darf also kein milderes, weniger eingreifendes, aber gleich geeignetes Mittel zur Zielerreichung geben).
+
+- Und es muss **angemessen** sein (die Intensität des Eingriffs darf nicht außer Verhältnis zum angestrebten Zweck stehen). Dies ist die eigentliche Abwägungsstufe.
 
 Gleiches gilt für die Einzelmaßnahmen, die auf dem Gesetz beruhen. Gerade hier in der Verhältnismäßigkeitsprüfung spielt oft die Musik im Medienrecht.
 
+::: {.details}
+#### Wo Klausuren typischerweise scheitern
+Zwei Fehler sind so häufig, dass sie sich lohnen, eigens gemerkt zu werden.
+
+**Erstens** wird die **Erforderlichkeit** mit der Angemessenheit vermischt. Auf der Erforderlichkeitsstufe fragen Sie *nur*: Gibt es ein milderes Mittel, das **gleich gut** wirkt? Ein Mittel, das zwar milder, aber weniger wirksam ist, scheidet hier aus — es wird nicht abgewogen. Die Abwägung kommt erst auf der vierten Stufe.
+
+**Zweitens** wird auf der Angemessenheitsstufe behauptet statt abgewogen. „Das ist unverhältnismäßig" ist kein Argument. Benennen Sie die kollidierenden Positionen, gewichten Sie beide und begründen Sie, warum die eine im konkreten Fall überwiegt.
+:::
+
 # Methodik: Der Weg zur Lösung
 
-Wenn Sie einen Fall analysieren, müssen Sie zunächst erkennen, wer gegen wen vorgeht. 
+Wenn Sie einen Fall analysieren, müssen Sie zunächst erkennen, wer gegen wen vorgeht.
 
 ## Schema A: Staatlicher Eingriff
 1. **Schutzbereich:** Ist das Verhalten des Grundrechtsträgers grundrechtlich geschützt?
@@ -142,6 +260,25 @@ Wenn Sie einen Fall analysieren, müssen Sie zunächst erkennen, wer gegen wen v
 Der Grundsatz, dass im Falle einer Grundrechtskollision beide Rechte so weit wie möglich zur Geltung kommen müssen, ohne dass eines das andere komplett verdrängt.
 :::
 
+::: {.case-study}
+#### Fall: Welches Schema?
+Ordnen Sie zu, welches Schema jeweils einschlägig ist:
+
+1.  Eine Landesmedienanstalt untersagt einem Sender die Ausstrahlung einer Sendung.
+2.  Ein Unternehmer verlangt von einer Zeitung die Unterlassung einer kritischen Berichterstattung.
+3.  Ein Gericht verurteilt eine Bloggerin zur Zahlung von Schadensersatz an eine Privatperson.
+
+::: {.solution}
+**Zu 1 — Schema A.** Die Landesmedienanstalt ist eine Behörde, also Staatsgewalt. Klassischer Eingriff in die Rundfunkfreiheit; geprüft wird Schutzbereich, Eingriff, Rechtfertigung.
+
+**Zu 2 — Schema B.** Zwei Private stehen sich gegenüber. Einstieg über die zivilrechtliche Anspruchsgrundlage (§ 1004 BGB analog i.V.m. § 823 BGB), die Grundrechte wirken über die Abwägung hinein.
+
+**Zu 3 — Schema B, trotz des Gerichts.** Lassen Sie sich nicht davon irritieren, dass ein staatliches Gericht handelt. Materiell geht es um einen Streit zwischen Privaten; das Gericht wendet Zivilrecht an und ist dabei grundrechtsgebunden. Genau das ist die Lüth-Konstruktion.
+
+**Faustregel:** Fragen Sie nicht, *wer die Maßnahme ausspricht*, sondern *zwischen wem der materielle Konflikt besteht*.
+:::
+:::
+
 In der Fallbearbeitung hilft dieser basale Navigator, die richtige Prüfungsstruktur zu identifizieren:
 
 <iframe src="widgets/kapitel-02/widget-pruefschema.html" 
@@ -149,3 +286,40 @@ In der Fallbearbeitung hilft dieser basale Navigator, die richtige Prüfungsstru
         title="Interaktiver Prüfschema-Navigator">
 </iframe>
 
+# Zusammenfassung und Begriffssicherung
+
+Grundrechte wirken im Medienrecht auf zwei Weisen. Als **Abwehrrechte** schützen sie gegen den Staat. Als **objektive Wertentscheidung** strahlen sie in das gesamte Recht aus — auch in Streitigkeiten zwischen Privaten, wo sie über die Generalklauseln des Zivilrechts **mittelbar** wirken. Diese Konstruktion stammt aus dem Lüth-Urteil von 1958 und trägt bis heute fast jeden medienrechtlichen Fall.
+
+Art. 5 Abs. 1 GG bündelt **fünf** Freiheiten. Die wichtigste Weichenstellung innerhalb der Meinungsfreiheit ist die Unterscheidung von **Meinung und Tatsachenbehauptung**, weil sie den Prüfungsmaßstab bestimmt. Das **Zensurverbot** des Art. 5 Abs. 1 Satz 3 GG ist schmal (nur Vorzensur), dafür absolut.
+
+Eingeschränkt werden die Kommunikationsfreiheiten durch die **Schrankentrias** des Art. 5 Abs. 2 GG. Deren Anwendung wird ihrerseits begrenzt — durch die **Wechselwirkungslehre** und die **vierstufige Verhältnismäßigkeitsprüfung**.
+
+::: {.flip-card}
+#### Die sieben Begriffe dieser Einheit
+**Abwehrrecht** · **objektive Wertentscheidung** · **mittelbare Drittwirkung** · **Meinung vs. Tatsachenbehauptung** · **Zensur (Vorzensur)** · **Schrankentrias** · **Wechselwirkungslehre**
+
+Wenn Sie jeden dieser Begriffe in einem Satz erklären können, haben Sie die Einheit verstanden.
+:::
+
+::: {.quick-check}
+Warum konnte sich Erich Lüth gegenüber der Filmgesellschaft auf die Meinungsfreiheit berufen, obwohl beide Private waren?
+
+- Weil Grundrechte auch unmittelbar zwischen Privaten gelten.
+- **Weil der Zivilrichter grundrechtsgebunden ist und die Generalklauseln im Lichte des Grundrechts auslegen muss.**
+- Weil Lüth als Beamter Teil der Staatsgewalt war.
+- Weil die Filmgesellschaft auf ihre Grundrechte verzichtet hatte.
+:::
+
+::: {.quick-check}
+Eine Journalistin behauptet, ein Politiker habe Spenden nicht angegeben. Die Behauptung erweist sich später als falsch, war aber sorgfältig recherchiert. Wie ist das zu bewerten?
+
+- Unwahre Tatsachenbehauptungen sind nie geschützt; die Journalistin haftet in jedem Fall.
+- **Die Äußerung fällt in den Schutzbereich, weil nur bewusst oder erwiesen unwahre Behauptungen herausfallen; die Sorgfalt wird in der Abwägung berücksichtigt.**
+- Es handelt sich um eine Meinung, weil die Journalistin subjektiv überzeugt war.
+- Das Zensurverbot schützt sie unabhängig vom Inhalt.
+:::
+
+::: {.details}
+#### Ausblick auf Einheit 3
+Sie kennen jetzt die Grundrechte der Kommunizierenden. In der nächsten Einheit wechseln wir die Perspektive und sehen uns an, wie diejenigen geschützt sind, über die kommuniziert wird: das **Allgemeine Persönlichkeitsrecht**. Dort begegnet Ihnen die Abwägung wieder — diesmal als Hauptinstrument.
+:::

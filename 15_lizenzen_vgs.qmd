@@ -12,15 +12,35 @@ author:
     affiliation: THWS FIW
 
 # Semester-Daten
-semester: "SoSe 26"
+semester: "SoSe 27"
 course: "Urheber- und Medienrecht"
-version: "1.0"
+faculty: "Fakultät Informatik und Wirtschaftsinformatik"
+version: "2.0"
 
 # --- Ausgabe-Formate ---
 format:
   moodle-html: default
   reader-typst: default
 ---
+
+::: {.callout-note}
+## Was Sie nach dieser Einheit können sollen
+- Verwertungsrecht und Nutzungsrecht unterscheiden
+- Die Stufenleiter der Gestattungen anwenden
+- Einfache und ausschließliche Nutzungsrechte voneinander abgrenzen
+- Die Zweckübertragungstheorie auf unklare Verträge anwenden
+- Aufgaben und Rechtsrahmen der Verwertungsgesellschaften darstellen
+:::
+
+# Ein Fall zum Einstieg
+
+Ein Café spielt im Gastraum Radio. Die Betreiberin hat dafür niemanden um Erlaubnis gefragt — das Radio läuft schließlich ohnehin, und die GEZ zahlt sie auch.
+
+Eines Tages liegt Post der GEMA im Briefkasten: eine Rechnung für die öffentliche Wiedergabe von Musik.
+
+Die Betreiberin versteht die Welt nicht mehr. Sie hat nichts kopiert, nichts hochgeladen, nichts verkauft. Sie hat ein Gerät eingeschaltet.
+
+Und doch hat die GEMA recht. Warum — und was eine Verwertungsgesellschaft überhaupt ist, die Rechte von Menschen geltend macht, die weder die Betreiberin noch die GEMA je getroffen haben: darum geht es in dieser letzten Einheit.
 
 # Einleitung: Die Monetarisierung kreativer Leistungen
 
@@ -46,6 +66,25 @@ Nicht jede Erlaubnis ist sofort ein Vertrag. Wir unterscheiden nach der Intensit
 2.  **Schuldrechtliche Gestattung:** Ein bloßer Anspruch zwischen zwei Personen.
 3.  **Konstitutive Rechtseinräumung:** Ein echtes, rechtlich wie Eigentum geschütztes ("dinglich wirkendes") Nutzungsrecht. Das ist die "Gold-Standard-Lizenz".
 
+::: {.case-study}
+#### Fall: Die Stufenleiter in der Praxis
+Ordnen Sie zu, welche Stufe der Gestattung jeweils vorliegt — und welche Folgen das hat.
+
+1.  Eine Fotografin schreibt unter ein Bild auf ihrer Website: „Teilen ausdrücklich erwünscht."
+2.  Sie vereinbart mit einem Blog per E-Mail, dass dieser das Bild einmalig verwenden darf.
+3.  Sie schließt mit einem Verlag einen Vertrag über die exklusive Nutzung für eine Buchreihe.
+
+::: {.solution}
+**Zu 1 — schlichte Einwilligung.** Einseitig, formlos, **grundsätzlich widerruflich**. Wer auf eine solche Erklärung vertraut, hat keine gesicherte Position: Nimmt die Fotografin den Hinweis von der Seite, entfällt die Grundlage für künftige Nutzungen.
+
+**Zu 2 — schuldrechtliche Gestattung.** Es besteht ein **Anspruch**, aber nur zwischen diesen beiden. Veräußert die Fotografin ihre Rechte an einen Dritten, kann sich der Blog gegenüber diesem Dritten nicht auf die Abrede berufen — er hätte nur Ansprüche gegen die Fotografin.
+
+**Zu 3 — konstitutive Rechtseinräumung.** Hier entsteht ein **dinglich wirkendes** Nutzungsrecht. Es wirkt gegenüber jedermann und bleibt grundsätzlich auch dann bestehen, wenn die Rechte weitergegeben werden (sogenannter Sukzessionsschutz). Nur auf dieser Stufe hat der Verlag eine wirklich sichere Position.
+
+**Die praktische Lehre:** Je höher die Stufe, desto belastbarer die Position — und desto mehr gibt der Urheber aus der Hand. Wer als Nutzer Investitionen tätigt, sollte Stufe 3 anstreben.
+:::
+:::
+
 ## Einfache vs. Ausschließliche Nutzungsrechte
 
 Die Unterscheidung zwischen **einfachen** und **ausschließlichen** Nutzungsrechten nach [§ 31 Abs. 2/3 UrhG](https://www.gesetze-im-internet.de/urhg/__31.html) ist sehr wichtig für die Gestaltung von Lizenzverträgen:
@@ -67,9 +106,18 @@ Vergleichen Sie die Auswirkungen der beiden Lizenzmodelle in der folgenden Grafi
         title="Interaktiver Vergleich: Einfaches vs. Ausschließliches Nutzungsrecht">
 </iframe>
 
+::: {.flip-card}
+#### Einfaches und ausschließliches Nutzungsrecht
+Beim **einfachen** Nutzungsrecht darf der Inhaber das Werk nutzen — der Urheber aber auch, und er darf weitere einfache Rechte vergeben. Typisch bei Stockfotos und Software-Abos.
+
+Beim **ausschließlichen** Nutzungsrecht darf nur der Inhaber nutzen, unter Ausschluss aller anderen **einschließlich des Urhebers**. Nur er kann eigenständig gegen Dritte vorgehen.
+
+**Die Merkhilfe:** „Einfach" heißt nicht „einfacher Vertrag", sondern „nicht exklusiv".
+:::
+
 ## Die Zweckübertragungstheorie
 
-Dies ist "Rettungsring" für Urheber bei unklaren Verträgen. Wenn nicht ausdrücklich geregelt ist, welche Nutzungsarten übertragen werden, bestimmt sich der Umfang nach dem **Zweck des Vertrages**, [§ 31 Abs. 5 UrhG](https://www.gesetze-im-internet.de/urhg/__31.html).
+Dies ist der "Rettungsring" für Urheber bei unklaren Verträgen. Wenn nicht ausdrücklich geregelt ist, welche Nutzungsarten übertragen werden, bestimmt sich der Umfang nach dem **Zweck des Vertrages**, [§ 31 Abs. 5 UrhG](https://www.gesetze-im-internet.de/urhg/__31.html).
 
 > **Merksatz:** Im Zweifel bleiben alle Rechte beim Urheber, die für die Erfüllung des konkreten Vertragszwecks nicht zwingend nötig sind. Wer eine Lizenz für Print kauft, bekommt nicht automatisch die Online-Rechte dazu.
 
@@ -86,6 +134,28 @@ Für die "Open Economy" sind individuelle Verhandlungen zu langsam. Creative Com
 
 Schauen Sie sich doch einmal den CC-Lizenz-Finder an unter: [Creative Commons License Chooser](https://creativecommons.org/choose/)
 
+::: {.case-study}
+#### Fall: Vier CC-Nutzungen
+Ein Foto steht unter **CC BY-NC-SA 4.0**. Welche Nutzung ist zulässig?
+
+1.  Eine Studentin verwendet es in einer Hausarbeit und nennt den Fotografen.
+2.  Ein Verein nutzt es unverändert auf seiner Website, nennt den Fotografen, verkauft nichts.
+3.  Ein Unternehmen nutzt es im Jahresbericht und nennt den Fotografen.
+4.  Eine Bloggerin schneidet es zu, nennt den Fotografen und stellt ihr Ergebnis unter CC BY-NC-SA 4.0.
+
+::: {.solution}
+**Zu 1 — zulässig.** Namensnennung erfüllt (BY), nicht kommerziell (NC), keine Bearbeitung.
+
+**Zu 2 — zulässig.** Dieselbe Prüfung; die Veröffentlichung auf einer Vereinswebsite ist nicht schon deshalb kommerziell, weil sie öffentlich ist.
+
+**Zu 3 — unzulässig.** Ein Jahresbericht dient dem Unternehmenszweck; das verstößt gegen **NC**. Die Namensnennung ändert daran nichts — die Module sind **kumulativ** zu erfüllen, nicht alternativ.
+
+**Zu 4 — zulässig.** Bearbeitung ist erlaubt, weil **kein ND-Modul** gesetzt ist; die Weitergabe unter derselben Lizenz erfüllt **SA**.
+
+**Die Warnung, die dazugehört:** „Nicht kommerziell" ist das streitanfälligste Modul überhaupt. Ist die Website eines Vereins mit Spendenbutton kommerziell? Ein Blog mit Werbebanner? Wer Rechtssicherheit braucht, meidet NC — oder holt eine individuelle Lizenz ein.
+:::
+:::
+
 # Verwertungsgesellschaften – Kollektives Inkasso
 
 Eine Komponistin kann nicht in jeden Club der Welt checken, ob gerade ihr Song läuft. Hier kommen die **Verwertungsgesellschaften (VG)** ins Spiel. Sie verwalten Rechte treuhänderisch für ihre Mitglieder.
@@ -96,6 +166,17 @@ Urheber schließen einen **Wahrnehmungsvertrag** mit der Verwertungsgesellschaft
 
 Ein wichtiger Schutz für Nutzer ist der **Kontrahierungszwang (§ 34 VGG)**: Da die VGs oft Monopolisten sind, müssen sie jedem Nutzer zu angemessenen Bedingungen eine Lizenz geben. Sie dürfen niemanden willkürlich ausschließen.
 
+::: {.details}
+#### Warum eine Verwertungsgesellschaft Pflichten in beide Richtungen hat
+Eine Verwertungsgesellschaft steht zwischen zwei Seiten und ist zu beiden verpflichtet.
+
+**Gegenüber den Nutzern** gilt der **Abschlusszwang** (§ 34 VGG): Weil faktisch ein Monopol besteht, darf niemand willkürlich ausgeschlossen werden; die Tarife müssen angemessen sein.
+
+**Gegenüber den Berechtigten** besteht ein **Wahrnehmungszwang**: Wer in den Tätigkeitsbereich fällt, hat Anspruch darauf, dass seine Rechte wahrgenommen werden. Hinzu kommen Pflichten zu Transparenz und zu einem nachvollziehbaren Verteilungsplan.
+
+Diese doppelte Bindung ist der Preis für die Monopolstellung — und zugleich der Grund, warum Verwertungsgesellschaften staatlicher Aufsicht unterliegen (beim DPMA).
+:::
+
 ## Die wichtigsten Player in Deutschland
 
 *   **GEMA:** Musik (Komponisten & Texter).
@@ -103,14 +184,35 @@ Ein wichtiger Schutz für Nutzer ist der **Kontrahierungszwang (§ 34 VGG)**: Da
 *   **VG Wort:** Texter, Autoren, Journalisten.
 *   **VG Bild-Kunst:** Fotografen, Designer, Filmer.
 
+::: {.case-study}
+#### Zurück zum Eingangsfall: Das Radio im Café
+Warum schuldet die Betreiberin etwas?
+
+::: {.solution}
+**Schritt 1 — welches Recht ist betroffen?** Das Einschalten des Radios im Gastraum ist eine **öffentliche Wiedergabe** (§ 15 Abs. 2, 3 UrhG). Entscheidend ist der Begriff der Öffentlichkeit: Die Gäste sind eine Mehrzahl von Personen, die nicht durch persönliche Beziehungen verbunden sind. Im privaten Wohnzimmer wäre dieselbe Handlung folgenlos.
+
+**Schritt 2 — warum hilft die Rundfunkbeitragszahlung nicht?** Der Rundfunkbeitrag finanziert den öffentlich-rechtlichen Rundfunk (Einheit 5). Er hat mit den Rechten der Komponisten und Textdichter nichts zu tun. Zwei völlig verschiedene Zahlungen mit zwei verschiedenen Gründen — eine der häufigsten Verwechslungen in der Praxis.
+
+**Schritt 3 — warum die GEMA?** Die Betreiberin könnte theoretisch jeden einzelnen Rechteinhaber jedes gespielten Titels um Erlaubnis bitten. Das ist praktisch unmöglich. Genau diese Lücke schließen **Verwertungsgesellschaften**: Sie nehmen die Rechte treuhänderisch für eine Vielzahl von Urhebern wahr und erteilen pauschale Lizenzen.
+
+**Schritt 4 — und wenn die GEMA unangemessene Preise verlangt?** Dann greift der **Abschlusszwang** (§ 34 VGG). Weil Verwertungsgesellschaften faktisch Monopolisten sind, müssen sie jedem zu angemessenen Bedingungen eine Lizenz erteilen. Die Angemessenheit ist überprüfbar.
+
+**Die Pointe:** Die Verwertungsgesellschaft ist keine Schikane, sondern die **Lösung** eines Koordinationsproblems — für beide Seiten. Ohne sie könnte das Café legal gar keine Musik spielen.
+:::
+:::
+
 # Lernkontrolle
 
 ::: {.case-study}
 #### Der "Bestseller-Paragraph"
-Kameramann Jost Vacano erhielt für den Film "Das Boot" ursprünglich eine Pauschale von ca. 100.000 DM als Vergütung. Der Film wurde ein Welterfolg. Vacano klagte Jahrzehnte später auf eine Beteiligung.
+Kameramann Jost Vacano erhielt für den Film "Das Boot" (1981) ein Pauschalhonorar von rund **204.000 DM** (etwa 104.000 €) und räumte dafür sämtliche Nutzungsrechte ein. Der Film wurde ein Welterfolg und läuft bis heute. Vacano klagte Jahrzehnte später auf eine nachträgliche Beteiligung.
 
 ::: {.solution}
-Hier greift [§ 32a UrhG](https://www.gesetze-im-internet.de/urhg/__32a.html) (Fairness-Paragraph/Bestseller-Paragraph). Bei einem auffälligen Missverhältnis zwischen Vergütung und Ertrag hat der Urheber einen Anspruch auf weitere Beteiligung. Vacano wurden nachträglich erhebliche Summen zugesprochen.
+Hier greift [§ 32a UrhG](https://www.gesetze-im-internet.de/urhg/__32a.html) (Fairness-Paragraph/Bestseller-Paragraph). Bei einem **auffälligen Missverhältnis** zwischen vereinbarter Vergütung und den Erträgen hat der Urheber einen Anspruch auf weitere angemessene Beteiligung – und zwar **unabhängig davon**, ob die Parteien das Missverhältnis bei Vertragsschluss vorhersehen konnten. Das ist der entscheidende Unterschied zum allgemeinen Wegfall der Geschäftsgrundlage.
+
+Vacano setzte sich in mehreren Verfahren durch: Das LG München I sprach ihm 2016 rund 475.000 € zu, das OLG München später 438.000 €; in einem gesonderten Verfahren gegen die Rundfunkanstalten kamen über das OLG Stuttgart weitere rund 315.000 € hinzu. Am Ende stand ein außergerichtlicher Vergleich.
+
+> **Praktische Pointe:** Der Fall zeigt beides – dass § 32a UrhG wirkt, und dass seine Durchsetzung Jahrzehnte dauern kann.
 :::
 :::
 
@@ -130,4 +232,50 @@ Ein Nutzer sieht ein Foto unter der Lizenz "CC BY-NC-ND". Er baut das Bild in se
 - Ja, solange er das Bild nicht bearbeitet (ND).
 :::
 
+::: {.quick-check}
+Warum unterliegen Verwertungsgesellschaften einem Abschlusszwang?
+
+- Weil sie staatliche Behörden sind.
+- **Weil sie faktisch Monopolstellungen innehaben und niemand auf einen anderen Anbieter ausweichen kann.**
+- Weil das Urheberrecht nicht übertragbar ist.
+- Weil sie gemeinnützig arbeiten müssen.
+:::
+
+# Zusammenfassung und Begriffssicherung
+
+Weil das Urheberrecht als Ganzes nicht übertragbar ist, führt der Weg zur wirtschaftlichen Verwertung über die **Einräumung von Nutzungsrechten**. Zu unterscheiden sind das **Verwertungsrecht** als Stammrecht des Urhebers und das daraus abgeleitete **Nutzungsrecht**.
+
+Die **Stufenleiter der Gestattungen** reicht von der widerruflichen Einwilligung über die schuldrechtliche Gestattung bis zur dinglich wirkenden **konstitutiven Rechtseinräumung**. Nutzungsrechte sind **einfach** (§ 31 Abs. 2) oder **ausschließlich** (§ 31 Abs. 3 UrhG).
+
+Bei unklaren Verträgen schützt die **Zweckübertragungstheorie** (§ 31 Abs. 5 UrhG) den Urheber: Im Zweifel bleiben alle Rechte bei ihm, die der Vertragszweck nicht zwingend erfordert. Gerät die Vergütung in ein **auffälliges Missverhältnis** zu den Erträgen, greift § 32a UrhG.
+
+**Verwertungsgesellschaften** lösen ein Koordinationsproblem: Sie nehmen Rechte kollektiv wahr und unterliegen dafür dem **Abschlusszwang** nach § 34 VGG.
+
+::: {.flip-card}
+#### Die sieben Begriffe dieser Einheit
+**Verwertungsrecht** · **Nutzungsrecht** · **Stufenleiter der Gestattungen** · **einfaches Nutzungsrecht** · **ausschließliches Nutzungsrecht** · **Zweckübertragungstheorie** · **Abschlusszwang**
+
+Wenn Sie jeden dieser Begriffe in einem Satz erklären können, haben Sie die Einheit verstanden.
+:::
+
+::: {.quick-check}
+Eine Illustratorin räumt einem Verlag Rechte „zur Nutzung in der Jubiläumsbroschüre" ein. Der Verlag verwendet die Illustration später auch auf Werbeplakaten. Zulässig?
+
+- Ja, mit der Rechteeinräumung sind alle Nutzungsarten erfasst.
+- **Nein, nach der Zweckübertragungstheorie (§ 31 Abs. 5 UrhG) sind im Zweifel nur die vom Vertragszweck erfassten Nutzungsarten eingeräumt.**
+- Ja, sofern die Illustratorin genannt wird.
+- Nur wenn die Plakate nicht kommerziell sind.
+:::
+
 Und damit sind wir am Ende der Lerneinheiten zum Urheber- und Medienrecht angekommen. **Viel Erfolg für die Prüfung!**
+
+::: {.details}
+#### Damit schließt sich der Kreis
+Diese Einheit beendet den Kurs — und sie führt zugleich dorthin zurück, wo er begonnen hat.
+
+In Einheit 1 stand der Gedanke, dass Medienfreiheit kein Privileg der Verlage ist, sondern der Freiheit aller dient, sich aus einer Vielfalt von Quellen zu informieren. Das Urheberrecht sieht zunächst aus wie das Gegenteil: ein Ausschließlichkeitsrecht, das Nutzung verbietet.
+
+Beides gehört jedoch zusammen. Ohne die Aussicht, von eigener Arbeit leben zu können, entstünde ein großer Teil dessen gar nicht, woraus man sich informieren soll. Und ohne Schranken, begrenzte Schutzdauer und kollektive Lizenzierung bliebe das Entstandene unzugänglich.
+
+Das Medienrecht löst diesen Konflikt nirgends endgültig auf. Es hält ihn in der Schwebe — durch Abwägung, durch Verfahren, durch Fristen. Wer das verstanden hat, hat mehr mitgenommen als einen Normenkatalog.
+:::

@@ -12,9 +12,10 @@ author:
     affiliation: THWS FIW
 
 # Semester-Daten
-semester: "SoSe 26"
+semester: "SoSe 27"
 course: "Urheber- und Medienrecht"
-version: "1.0"
+faculty: "Fakultät Informatik und Wirtschaftsinformatik"
+version: "2.0"
 
 # --- Ausgabe-Formate ---
 format:
@@ -22,22 +23,36 @@ format:
   reader-typst: default
 ---
 
+::: {.callout-note}
+## Was Sie nach dieser Einheit können sollen
+- Allein-, Miturheberschaft und Werkverbindung unterscheiden
+- Die Schutzdauer bestimmen und Gemeinfreiheit einordnen
+- Die Systematik der Schranken erklären und vom Fair Use abgrenzen
+- Privatkopie, Zitatrecht und Panoramafreiheit prüfen
+- Parodie und Pastiche nach den Maßstäben des EuGH abgrenzen
+- Text und Data Mining als Grundlage des KI-Trainings einordnen
+:::
+
+# Ein Fall zum Einstieg
+
+Ein Musikproduzent entnimmt einem fremden Stück eine zwei Sekunden lange Rhythmussequenz, verlangsamt sie, verschiebt sie metrisch und legt sie einem völlig anderen Genre unter. Wer das Original kennt, erkennt die Anspielung. Wer es nicht kennt, hört nichts Besonderes.
+
+Ist das eine Rechtsverletzung — oder eine erlaubte künstlerische Auseinandersetzung?
+
+Diese Frage hat deutsche Gerichte **über 25 Jahre** beschäftigt, das Bundesverfassungsgericht, den Bundesgerichtshof und zweimal den Europäischen Gerichtshof. Die Antwort kam im April 2026 — und sie entschied zugleich, was der lange rätselhafte Begriff des **Pastiches** eigentlich bedeutet.
+
+Sie finden die Auflösung im Abschnitt zu Parodie und Pastiche.
+
 # Die Rechtsinhaberschaft – Wer ist der Schöpfer?
 
-Im deutschen Urheberrecht gilt ein eherner Grundsatz, der uns fundamental von den "Work-for-hire"-Konzepten des anglo-amerikanischen Rechts abgrenzt, wonach dem Arbeitgeber das Copyright an Werken seiner Angestellten zusteht: das **Schöpferprinzip**.
+::: {.details}
+#### Kurze Rückschau auf Einheit 11
+Das **Schöpferprinzip** ([§ 7 UrhG](https://www.gesetze-im-internet.de/urhg/__7.html)) kennen Sie bereits: Urheber ist der Schöpfer des Werkes – immer ein Mensch, nie eine GmbH, eine Behörde oder eine KI. Das Recht entsteht ohne Registrierung und ist als Ganzes nicht übertragbar ([§ 29 Abs. 1 UrhG](https://www.gesetze-im-internet.de/urhg/__29.html)); weitergeben lassen sich nur **Nutzungsrechte**.
 
-## Das Schöpferprinzip
-
-Gemäß [§ 7 UrhG](https://www.gesetze-im-internet.de/urhg/__7.html) ist der Urheber immer der Schöpfer des Werkes. Dies klingt trivial, hat aber weitreichende Konsequenzen:
-
-*   **Nur natürliche Personen:** Da eine "persönliche geistige Schöpfung" (§ 2 Abs. 2) verlangt wird, kann Urheber immer nur ein Mensch sein. Keine GmbH, keine Behörde und – nach aktuellem Stand – auch keine KI.
-*   **Keine juristischen Personen:** Firmen können niemals Urheber sein. Wenn ein Programmierer bei SAP eine geniale Software schreibt, bleibt er der Urheber. Die Firma erwirbt lediglich Nutzungsrechte.
-*   **Unübertragbarkeit:** Das Urheberrecht als Ganzes ist nicht übertragbar ([§ 29 Abs. 1 UrhG](https://www.gesetze-im-internet.de/urhg/__29.html)). Sagt jemand: "Ich verkaufe dir mein Urheberrecht", meint er juristisch korrekt: "Ich räume dir exklusive Nutzungsrechte (Lizenzen) ein".
-
-::: {.flip-card}
-#### Schöpferprinzip
-Das Recht entsteht "unmittelbar und unteilbar" in der Person des Schöpfers. Es bedarf keiner Registrierung (wie beim Patent) und kann nicht wie eine Sache als Ganzes übereignet werden.
+Darin liegt der grundlegende Unterschied zum anglo-amerikanischen **"work made for hire"**, wo das Copyright an Werken von Angestellten originär dem Arbeitgeber zustehen kann. Schreibt eine Programmiererin bei SAP eine geniale Software, bleibt sie nach deutschem Recht Urheberin – das Unternehmen erwirbt lediglich Nutzungsrechte.
 :::
+
+In dieser Einheit geht es um die Fragen, die sich **daran anschließen**: Was gilt, wenn mehrere Menschen gemeinsam schöpfen? Wie lange dauert der Schutz? Und wo endet er zugunsten der Allgemeinheit?
 
 ## Allein-, Miturheber und Werkverbindung
 
@@ -78,40 +93,134 @@ Damit das Urheberrecht nicht zum Showstopper für die Kultur und Wissenschaft wi
 
 ## Die Privatkopie
 
-Wir dürfen Kopien für den rein privaten Gebrauch anfertigen. Vorauaussetzungen nach ([§ 53 Abs. 1 UrhG](https://www.gesetze-im-internet.de/urhg/__53.html)):
+Wir dürfen Kopien für den rein privaten Gebrauch anfertigen. Voraussetzungen nach ([§ 53 Abs. 1 UrhG](https://www.gesetze-im-internet.de/urhg/__53.html)):
 
 *   **Kein Kommerz:** Die Nutzung darf keinen Erwerbszwecken dienen.
 *   **Keine offensichtlich rechtswidrige Vorlage:** Downloads von Piraterie-Seiten (z.B. kinox.to) sind auch durch § 53 UrhG nicht gedeckt.
 *   **Vergütung:** Da der Staat das Kopieren im Privaten nicht kontrollieren kann (und will), zahlen wir beim Kauf von Scannern oder Handys pauschal eine "Geräteabgabe" ([§ 54 UrhG](https://www.gesetze-im-internet.de/urhg/__54.html)).
 
+::: {.details}
+#### Der Mythos von den "sieben Kopien"
+Sie werden häufig lesen, die Privatkopie erlaube **sieben** Exemplare. Das steht so **nirgends im Gesetz**: § 53 Abs. 1 UrhG spricht von "**einzelnen** Vervielfältigungsstücken".
+
+Die Zahl stammt aus einer BGH-Entscheidung von 1978 (Urt. v. 14.04.1978 – I ZR 111/76), und auch dort steht sie anders, als sie meist zitiert wird: Der BGH hat entschieden, dass **nicht mehr als** sieben Kopien zulässig sind – nicht, dass sieben stets erlaubt wären. Es handelt sich also um eine **Obergrenze aus der Rechtsprechung**, nicht um einen Anspruch. Ein Teil der Literatur hält heute schon drei für die Grenze des sprachlich noch "Einzelnen".
+
+**Für die Klausur:** Zitieren Sie "einzelne Vervielfältigungsstücke" und argumentieren Sie am Einzelfall. Wer "sieben sind immer erlaubt" schreibt, zitiert eine Entscheidung gegen ihren Inhalt.
+:::
+
 ::: {.drag-exercise}
-Die Privatkopie erlaubt maximal *sieben Exemplare* für den *privaten Gebrauch*, sofern die Vorlage nicht *offensichtlich rechtswidrig* ist.
+Das Gesetz erlaubt *einzelne Vervielfältigungsstücke* für den *privaten Gebrauch*, sofern die Vorlage nicht *offensichtlich rechtswidrig* ist.
 :::
 
 ## Das Zitatrecht
 
-Zitieren ist kein Selbstzweck zur Verschönerung, sondern ein Werkzeug der geistigen Auseinandersetzung. Vorraussetzungen des Zitatrechts nach [§ 51 UrhG](https://www.gesetze-im-internet.de/urhg/__51.html):
+Zitieren ist kein Selbstzweck zur Verschönerung, sondern ein Werkzeug der geistigen Auseinandersetzung. Voraussetzungen des Zitatrechts nach [§ 51 UrhG](https://www.gesetze-im-internet.de/urhg/__51.html):
 
 *   **Belegfunktion:** Das Zitat muss die eigene Argumentation stützen.
 *   **Umfang:** Nur so viel wie nötig, so wenig wie möglich.
 *   **Quellenangabe:** Wer den Urheber nicht nennt, begeht eine Urheberrechtsverletzung ([§ 63 UrhG](https://www.gesetze-im-internet.de/urhg/__63.html)).
 
+::: {.case-study}
+#### Fall: Vier Zitate
+Welche Nutzung ist vom Zitatrecht des § 51 UrhG gedeckt?
+
+1.  Eine Hausarbeit zitiert drei Sätze aus einem Aufsatz und setzt sich damit auseinander; Quelle genannt.
+2.  Ein Blog übernimmt einen vollständigen Zeitungsartikel und schreibt darunter „Quelle: XY-Zeitung".
+3.  Eine Rezension zeigt das Cover des besprochenen Buches.
+4.  Ein Reiseblog bebildert einen Beitrag mit einem fremden Foto, weil es gut zum Text passt; der Fotograf wird genannt.
+
+::: {.solution}
+**Zu 1 — gedeckt.** Belegfunktion (+), Umfang angemessen (+), Quellenangabe (+). Der Musterfall.
+
+**Zu 2 — nicht gedeckt.** Die Quellenangabe allein genügt nicht. Es fehlt die **Auseinandersetzung**: Der Artikel wird nicht belegend herangezogen, sondern ersetzt den eigenen Inhalt. Ein Vollzitat ohne eigene Leistung ist kein Zitat, sondern eine Übernahme.
+
+**Zu 3 — regelmäßig gedeckt.** Das Cover belegt den Gegenstand der Besprechung; die Auseinandersetzung mit dem Werk trägt die Nutzung.
+
+**Zu 4 — nicht gedeckt.** Hier liegt der häufigste Irrtum: Das Foto dient nur der **Illustration**, nicht dem Beleg. Die Namensnennung ändert daran nichts — sie ist eine *zusätzliche* Pflicht, kein Ersatz für die Belegfunktion.
+
+**Die Faustformel:** Ein Zitat muss etwas **beweisen oder erläutern**. Wenn Sie den zitierten Inhalt weglassen könnten, ohne dass Ihr Argument leidet, war es kein Zitat.
+:::
+:::
+
 ## Panoramafreiheit
 
 Was dauerhaft auf der Straße steht, gehört nach [§ 59 UrhG](https://www.gesetze-im-internet.de/urhg/__59.html) optisch der Allgemeinheit. Fassaden, Denkmäler und Brunnen dürfen fotografiert und die Bilder kommerziell genutzt werden. 
 
-> **Achtung:** Dies gilt nur für Werke, die **bleibend** sind. Christos verhüllter Reichstag war eine temporäre Installation – hier galt die Panoramafreiheit nicht!
+> **Achtung:** Dies gilt nur für Werke, die **bleibend** sind. Christos verhüllter Reichstag stand nur zwei Wochen – der BGH verneinte deshalb die Panoramafreiheit (Urt. v. 24.01.2002 – I ZR 102/99, "Verhüllter Reichstag"). Maßgeblich ist die geplante Dauer der Aufstellung, nicht die tatsächliche Lebensdauer des Werkes.
 
 ## Parodie und Pastiche
 
-Seit 2021 haben wir in ([§ 51a UrhG](https://www.gesetze-im-internet.de/urhg/__51a.html)) eine explizite Schranke für Parodien und Karikaturen. Wichtig ist der "innere Abstand" zum Original: Das neue Werk muss eine eigene kritische oder humoristische Aussage treffen.
+Seit 2021 haben wir in [§ 51a UrhG](https://www.gesetze-im-internet.de/urhg/__51a.html) eine explizite Schranke – und zwar für **drei** Nutzungsformen: Karikatur, Parodie **und Pastiche**. Der dritte Begriff war lange der unklarste. Inzwischen ist er geklärt.
 
-Und - alles verstanden? Machen Sie den  **"Schranken-Check"**:
+### Der Pastiche-Begriff nach *Pelham II*
+
+Der Streit um zwei Sekunden Rhythmus aus Kraftwerks "Metall auf Metall" beschäftigt die Gerichte seit 1999. Der BGH legte dem EuGH die Frage vor, was ein "Pastiche" eigentlich ist. Die Große Kammer antwortete am **14. April 2026** (EuGH – C-590/23, ECLI:EU:C:2026:290).
+
+::: {.flip-card}
+#### Pastiche (§ 51a UrhG / Art. 5 Abs. 3 lit. k InfoSoc-RL)
+Eine Schöpfung, die (1) an ein oder mehrere bestehende Werke **erinnert**, (2) zugleich **wahrnehmbare Unterschiede** zu ihnen aufweist und (3) deren geschützte Elemente – auch im Wege des **Samplings** – nutzt, um mit ihnen einen als solchen **erkennbaren künstlerischen oder kreativen Dialog** zu führen.
+:::
+
+Drei Punkte sollten Sie sich dabei merken:
+
+*   **Kein Auffangtatbestand.** Pastiche ist nicht die Generalklausel für jede kreative Nachnutzung. Versteckte Imitationen und Plagiate fallen ausdrücklich **nicht** darunter.
+*   **Keine Absicht erforderlich.** Es kommt **nicht** darauf an, was die Nutzerin sich dachte. Maßgeblich ist, ob der Pastiche-Charakter für diejenigen **objektiv erkennbar** ist, die das Ausgangswerk kennen. Das schafft Rechtssicherheit – eine innere Tatsache müsste sonst bewiesen werden.
+*   **Der Dialog darf freundlich sein.** Anders als bei der Parodie braucht es keine Kritik und keinen Humor. Auch die offene Nachahmung eines Stils oder eine **Hommage** genügt.
+
+> **Abgrenzung zur Parodie:** Die Parodie verlangt eine wahrnehmbare Verschiedenheit **und** einen Ausdruck von Humor oder Verspottung. Der Pastiche verlangt den Dialog, nicht die Spitze. Wer eine Hommage verteidigt, argumentiert also mit dem Pastiche – nicht mit der Parodie.
+
+## Text und Data Mining – die Schranke, an der das KI-Training hängt
+
+Keine Schranke ist derzeit praktisch so umstritten wie [§ 44b UrhG](https://www.gesetze-im-internet.de/urhg/__44b.html). Er erlaubt **Text und Data Mining**: die automatisierte Analyse digitaler Werke, um Muster, Trends und Korrelationen zu gewinnen. Die Norm ist nicht zweckgebunden und gilt auch für kommerzielle Nutzungen (für die wissenschaftliche Forschung gibt es mit § 60d UrhG eine eigene Schranke). Entschieden wird an ihr heute auch, ob generative KI auf urheberrechtlich geschütztem Material trainiert werden darf.
+
+**Warum das Urheberrecht überhaupt betroffen ist:** Die Analyse von Informationen als solche ist urheberrechtlich neutral. Relevant sind die **Vervielfältigungen** (§ 16 UrhG), die beim Aufbau des Trainingskorpus entstehen.
+
+::: {.flip-card}
+#### Opt-out statt Opt-in
+§ 44b UrhG dreht die Grundregel des Urheberrechts um. Normalerweise gilt: Nutzung nur mit Erlaubnis (*Opt-in*). Beim TDM gilt: Nutzung **erlaubt**, solange der Rechtsinhaber sich die Nutzung nicht **vorbehalten** hat (*Opt-out*). Bei online zugänglichen Werken ist der Vorbehalt nur wirksam, wenn er **maschinenlesbar** erklärt wird (§ 44b Abs. 3 Satz 2 UrhG).
+:::
+
+**Zwei offene Fragen, die Sie kennen sollten:**
+
+1.  **Wie weit reicht die Schranke?** Das LG München I hat im Verfahren der GEMA gegen OpenAI zwischen Phasen unterschieden: Die Erstellung des Trainingsdatensatzes sei von § 44b UrhG gedeckt, die Vervielfältigung **im Modell** dagegen nicht – sie diene nicht mehr der Datenanalyse. Ob das Bestand hat, ist offen.
+2.  **Funktioniert das Opt-out überhaupt?** Wie ein maschinenlesbarer Vorbehalt auszusehen hat, ist ungeklärt. In der Praxis wird er selten erklärt – wer ihn setzt, riskiert, in Suchmaschinen nicht mehr aufzutauchen. Diskutiert werden deshalb kollektive Lizenzierung über Verwertungsgesellschaften (Einheit 15) oder eine "KI-Abgabe" nach dem Vorbild der Geräteabgabe.
+
+> **Trennen Sie Input und Output.** § 44b UrhG betrifft **nur** das Training (Input). Ob ein KI-**Ergebnis** Rechte verletzt, beurteilt sich nach §§ 23, 51a UrhG – also nach Bearbeitung, Parodie und Pastiche. Zwei Prüfungen, zwei Normen.
+
+Und - alles verstanden? Machen Sie den **"Schranken-Check"**:
 
 <iframe src="widgets/kapitel-13/widget-schranken-check.html" 
         width="100%" height="350px" frameborder="0"
         title="Interaktiver Schranken-Check">
 </iframe>
+
+::: {.quick-check}
+Ein Musikstück greift den unverwechselbaren Stil einer bekannten Band auf, ohne sie zu kritisieren oder zu verspotten. Wer das Original kennt, erkennt den Bezug. Kommt § 51a UrhG in Betracht?
+
+- Nein, ohne Kritik oder Humor scheidet die Schranke aus.
+- **Ja, als Pastiche — der EuGH verlangt einen erkennbaren künstlerischen Dialog, aber weder Kritik noch Humor.**
+- Nein, Stile sind urheberrechtlich ohnehin frei.
+- Nur wenn der Produzent den Pastiche-Charakter ausdrücklich beabsichtigt hat.
+:::
+
+# Zusammenfassung und Begriffssicherung
+
+Das Urheberrecht ist ein **zeitlich begrenztes** Ausschließlichkeitsrecht: 70 Jahre nach dem Tod des Urhebers, danach **Gemeinfreiheit**. Bei mehreren Beteiligten unterscheiden Sie **Miturheberschaft** (§ 8 UrhG, untrennbare Anteile) und **Werkverbindung** (§ 9 UrhG, selbstständige Werke).
+
+Die **Schranken** der §§ 44 ff. UrhG sind ein **geschlossener Katalog** — anders als das US-amerikanische Fair Use mit seiner Generalklausel. Was nicht erlaubt ist, bleibt verboten.
+
+Die praktisch wichtigsten: **Privatkopie** (§ 53 — „einzelne" Vervielfältigungsstücke, keine offensichtlich rechtswidrige Vorlage, pauschal vergütet), **Zitat** (§ 51 — Belegfunktion, Umfangsgrenze, Quellenangabe), **Panoramafreiheit** (§ 59 — nur bei bleibenden Werken) sowie **Karikatur, Parodie und Pastiche** (§ 51a).
+
+Der **Pastiche** verlangt nach *Pelham II* einen objektiv erkennbaren künstlerischen Dialog — keine Absicht, keine Kritik, aber auch kein Auffangtatbestand für jede Nachnutzung.
+
+Für das **KI-Training** ist § 44b UrhG die zentrale Weiche: Er kehrt die Grundregel in ein **Opt-out** um. Er betrifft den **Input**; Verletzungen durch den **Output** beurteilen sich nach §§ 23, 51a UrhG.
+
+::: {.flip-card}
+#### Die acht Begriffe dieser Einheit
+**Miturheberschaft** · **Werkverbindung** · **Gemeinfreiheit** · **Schrankenkatalog** · **Privatkopie** · **Zitatrecht** · **Pastiche** · **Text und Data Mining**
+
+Wenn Sie jeden dieser Begriffe in einem Satz erklären können, haben Sie die Einheit verstanden.
+:::
 
 # Lernkontrolle
 
@@ -120,7 +229,7 @@ Ein Unternehmen lässt von einer KI ein Logo entwerfen. Wer ist der gesetzliche 
 
 - Das Unternehmen
 - Der Programmierer der KI
-- **Niemand (das Logo ist gemeinfrei, da keine menschliche Schöpfung)**
+- **Niemand – mangels menschlicher Schöpfung entsteht kein Urheberrecht**
 :::
 
 ::: {.quick-check}
@@ -129,4 +238,9 @@ In einem YouTube-Video wird ein Foto nur eingeblendet, weil es "hübsch aussieht
 - Ja, Bilder darf man immer zitieren.
 - **Nein, es fehlt die Belegfunktion (Auseinandersetzung mit dem Werk).**
 - Ja, sofern der Name des Fotografen genannt wird.
+:::
+
+::: {.details}
+#### Ausblick auf Einheit 14
+Sie kennen jetzt die Rechte und ihre Grenzen. Die nächste Einheit fragt, was passiert, wenn beides missachtet wird: **Rechtsfolgen** von Urheberrechtsverletzungen — von der Abmahnung über die dreifache Schadensberechnung bis zur Plattformhaftung nach dem UrhDaG.
 :::

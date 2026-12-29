@@ -12,9 +12,10 @@ author:
     affiliation: THWS FIW
 
 # Semester-Daten
-semester: "SoSe 26"
+semester: "SoSe 27"
 course: "Urheber- und Medienrecht"
-version: "1.0"
+faculty: "Fakultät Informatik und Wirtschaftsinformatik"
+version: "2.0"
 
 # --- Ausgabe-Formate ---
 format:
@@ -22,9 +23,30 @@ format:
   reader-typst: default
 ---
 
+::: {.callout-note}
+## Was Sie nach dieser Einheit können sollen
+- Den risikobasierten Ansatz des AI Act erklären und auf Systeme anwenden
+- Die Rollen von Anbieter und Betreiber unterscheiden und Pflichten zuordnen
+- Den gestaffelten Geltungsbeginn nach der Digital-Omnibus-Verordnung wiedergeben
+- GPAI-Modelle und Modelle mit systemischem Risiko einordnen
+- Das Haftungsregime für fehlerhafte KI-Systeme bestimmen
+:::
+
+# Ein Fall zum Einstieg
+
+Eine Stadtverwaltung kauft eine Software ein, die eingehende Bürgeranträge automatisch vorsortiert und eine Bearbeitungsempfehlung ausspricht. Der Hersteller hat das Produkt als „Workflow-Assistent" auf den Markt gebracht.
+
+Nach einem halben Jahr fällt auf: Anträge aus bestimmten Stadtteilen werden systematisch häufiger als „nachrangig" eingestuft. Die Verwaltung hatte die Software mit eigenen Altdaten nachtrainiert.
+
+Drei Fragen, die diese Einheit beantwortet:
+
+- Ist das überhaupt ein **Hochrisiko-System** — und seit wann gelten dafür Pflichten?
+- Die Verwaltung ist Kundin. Kann sie trotzdem rechtlich zur **Anbieterin** geworden sein?
+- Und wenn ein Schaden entsteht: Wer haftet wofür?
+
 # Einleitung
 
- Nach eigener Aussage hat die Europäische Union mit der [KI-Verordnung (VO (EU) 2024/1689)](https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32024R1689) – besser bekannt als **AI Act** – den weltweit ersten umfassenden Rechtsrahmen für Künstliche Intelligenz geschaffen. Ihr Ziel: Innovation fördern und dabei gleichzeitig die gesellschaftlichen Risiken von KI präventiv verringern. 
+Nach eigener Aussage hat die Europäische Union mit der [KI-Verordnung (VO (EU) 2024/1689)](https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32024R1689) – besser bekannt als **AI Act** – den weltweit ersten umfassenden Rechtsrahmen für Künstliche Intelligenz geschaffen. Ihr Ziel: Innovation fördern und dabei gleichzeitig die gesellschaftlichen Risiken von KI präventiv verringern. 
 
 # Die KI-Verordnung (AI Act)
 
@@ -34,7 +56,7 @@ Der AI Act ist keine klassische Verbotsgesetzgebung, sondern folgt einer Logik, 
 
 Das Herzstück der Verordnung ist die Einstufung in Risikoklassen. Je tiefer die KI in unsere Grundrechte eingreift oder je höher das Risiko für gesellschaftliche Schäden ist, desto dicker wird das Pflichtenheft.
 
-1.  **Inakzeptables Risiko (Verbotene Praktiken):** Hier versteht die EU keinen Spaß. Praktiken mit KI, wie menschliches Verhalten zu manipulieren, "Social Scoring" nach Pekinger Vorbild oder Emotionen am Arbeitsplatz zu erkennen sind schlicht verboten (Art. 5 KI-VO).
+1.  **Inakzeptables Risiko (Verbotene Praktiken):** Hier versteht die EU keinen Spaß. Praktiken mit KI, wie menschliches Verhalten zu manipulieren, "Social Scoring" nach Pekinger Vorbild oder Emotionen am Arbeitsplatz zu erkennen, sind schlicht verboten (Art. 5 KI-VO). **Neu seit dem 2. Dezember 2026:** Der Katalog wurde um zwei Tatbestände erweitert – KI-Systeme zur Erzeugung oder Manipulation realistischer intimer Darstellungen ohne Zustimmung der abgebildeten Person ("Nudify"-Anwendungen, Art. 5 Abs. 1 lit. ba) sowie zur Erzeugung von Darstellungen sexuellen Kindesmissbrauchs (lit. bb).
 2.  **Hohes Risiko (Strenge Auflagen):** Das ist die "Champions League" der Regulierung. Wer KI für die Kreditwürdigkeitsprüfung, im Personalmanagement (CV-Scanning) oder in der kritischen Infrastruktur als Steuerungs- oder Entscheidungssystem einsetzt, muss hohe Hürden nehmen (Risikomanagement, Datengovernance, menschliche Aufsicht).
 3.  **Begrenztes Risiko (Transparenz):** Hier geht es vor allem darum, dass wir nicht mit und von KI getäuscht werden. Chatbots oder Deepfakes müssen als solche erkennbar sein (Art. 50 KI-VO).
 4.  **Minimales Risiko:** Spam-Filter oder KI in Videospielen bleiben weitgehend unreguliert.
@@ -65,24 +87,108 @@ Simulation: Wann wird ein Betreiber rechtlich zum Anbieter?
         title="Anbieter vs. Betreiber Rollenwechsel">
 </iframe>
 
-> **Vorsicht, Falle:** Ein Betreiber kann rechtlich zum Anbieter "aufsteigen", wenn er das System so wesentlich verändert, dass es plötzlich in eine höhere Risikoklasse rutscht oder er es unter seinem eigenen Namen vermarktet.
+> **Vorsicht, Falle:** Ein Betreiber kann rechtlich zum Anbieter eines Hochrisiko-Systems "aufsteigen" (Art. 25 Abs. 1 KI-VO): wenn er ein Hochrisiko-System mit seinem eigenen Namen oder seiner Marke versieht oder wesentlich verändert, oder wenn er den Zweck eines Systems so ändert, dass es dadurch erst hochriskant wird.
+
+::: {.case-study}
+#### Zurück zum Eingangsfall: Wird die Stadtverwaltung zur Anbieterin?
+Die Verwaltung hat eine eingekaufte Software mit eigenen Altdaten nachtrainiert.
+
+::: {.solution}
+**Ausgangspunkt:** Wer ein KI-System in eigener Verantwortung beruflich einsetzt, ist **Betreiber**. Das trifft auf die Verwaltung zunächst zu. Betreiberpflichten sind überschaubar: Verwendung gemäß Betriebsanleitung, menschliche Aufsicht sicherstellen, Protokolle aufbewahren.
+
+**Der Rollenwechsel:** Nach Art. 25 Abs. 1 KI-VO wird ein Betreiber zum **Anbieter**, wenn er ein Hochrisiko-System wesentlich verändert oder mit eigenem Namen oder eigener Marke versieht, oder wenn er den Zweck eines Systems so ändert, dass es dadurch hochriskant wird. Ist die Software hochriskant (dazu unten), ist ein Nachtrainieren mit eigenen Daten ein starker Kandidat für eine **wesentliche Veränderung** — zumal es genau die Eigenschaft betrifft, auf die es ankommt: das Entscheidungsverhalten.
+
+**Die Folge wäre gravierend:** Als Anbieterin träfen die Verwaltung die vollen Pflichten — Risikomanagement, Datengovernance, technische Dokumentation, Konformitätsbewertung. Eine Behörde, die „nur" eine Software angepasst hat, stünde plötzlich wie eine Herstellerin da.
+
+**Und die Einstufung?** Eine Software, die Bearbeitungsempfehlungen für Bürgeranträge ausspricht, kann je nach betroffener Leistung dem Hochrisiko-Bereich unterfallen — etwa wenn über den Zugang zu wesentlichen öffentlichen Diensten entschieden wird. Dann käme für Behörden zusätzlich die **Grundrechte-Folgenabschätzung** in Betracht.
+
+**Aber der Zeitpunkt entscheidet:** Die Hochrisiko-Pflichten sind für Anhang-III-Systeme erst **ab dem 2. Dezember 2027** anwendbar. Für einen Sachverhalt davor tragen sie nicht — wohl aber das allgemeine Verwaltungs- und Antidiskriminierungsrecht.
+
+**Die Lehre:** Prüfen Sie bei KI-Fällen stets drei Dinge nacheinander — **Einstufung**, **Rolle**, **Zeitpunkt**. Wer eine der drei Fragen überspringt, kommt zum falschen Ergebnis.
+:::
+:::
 
 ::: {.flip-card}
-#### KI-Kompetenz (AI Literacy)
-Seit Februar 2025 verpflichtet Art. 4 KI-VO Unternehmen dazu, sicherzustellen, dass das mit KI arbeitende Personal ein ausreichendes Maß von KI-Kompetenz hat. In der Praxis hat diese Pflicht zu viel Unsicherheit geführt.
+#### KI-Kompetenz (AI Literacy) – Art. 4 KI-VO, **neu gefasst**
+Seit Februar 2025 adressiert Art. 4 KI-VO die KI-Kompetenz des mit KI arbeitenden Personals. Die ursprüngliche Fassung verlangte, ein ausreichendes Kompetenzniveau **sicherzustellen** – was in der Praxis erhebliche Unsicherheit auslöste.
+
+Die Digital-Omnibus-Verordnung (s. u.) hat die Pflicht **abgeschwächt**: Aus dem Sicherstellen wurde die Pflicht, die Entwicklung von KI-Kompetenz zu **unterstützen**, ausdrücklich ohne Garantie eines bestimmten Niveaus. Achten Sie in Prüfungsfällen also darauf, welche Fassung gemeint ist.
 :::
+
+# Wann gilt was? Der gestaffelte Geltungsbeginn
+
+Beim AI Act genügt es nicht zu wissen, *was* geregelt ist – Sie müssen wissen, *ab wann*. Die Verordnung ist am 1. August 2024 in Kraft getreten, ihre Pflichten greifen aber gestaffelt. Und mitten in diese Staffelung hinein hat der Gesetzgeber noch einmal eingegriffen.
+
+::: {.details}
+#### Die Digital-Omnibus-Verordnung (VO (EU) 2026/1744)
+Am **27. Juli 2026** ist die „Digital-Omnibus-Verordnung zur KI" in Kraft getreten. Sie ist keine Neuregelung, sondern eine **Novelle**: Sie greift an rund 70 Stellen in den AI Act ein, lässt dessen Architektur aber unangetastet. Erklärtes Ziel ist die Vereinfachung der Umsetzung – ausdrücklich ohne Absenkung des Schutzniveaus.
+
+Zwei ihrer Eingriffe laufen einander entgegen: Sie **verschiebt** den Geltungsbeginn des Hochrisiko-Regimes erheblich und **erweitert** zugleich den Verbotskatalog sowie die Durchsetzungsbefugnisse des KI-Büros.
+:::
+
+| Ab wann | Was gilt |
+|---|---|
+| 2. Februar 2025 | Verbotene Praktiken (Art. 5), KI-Kompetenz (Art. 4) |
+| 2. August 2025 | Pflichten für GPAI-Modelle, Sanktionsvorschriften, Governance |
+| 2. August 2026 | **Allgemeiner** Geltungsbeginn, u. a. Transparenzpflichten (Art. 50) |
+| 2. Dezember 2026 | Neue Verbote: Nudify-Anwendungen und Missbrauchsdarstellungen |
+| **2. Dezember 2027** | Hochrisiko-Systeme nach **Anhang III** (verschoben von 2026) |
+| **2. August 2028** | Hochrisiko-Systeme nach **Anhang I** (verschoben von 2026) |
+
+> **Für dieses Semester entscheidend:** Das **Hochrisiko-Regime gilt noch nicht**. Die Anforderungen an Risikomanagement, Datengovernance und menschliche Aufsicht, die Sie oben kennengelernt haben, stehen zwar im Gesetz – anwendbar werden sie für Anhang-III-Systeme erst im Dezember 2027, für Anhang-I-Systeme erst 2028. Begründet wurde die Verschiebung nicht mit einer neuen Risikoeinschätzung, sondern mit verzögerten technischen Normen und einem verzögerten Behördenaufbau.
+>
+> Das ist ein gutes Beispiel für eine wiederkehrende Beobachtung im Digitalrecht: Die Last einer Verzögerung im Vollzug trägt am Ende nicht der Regulierte, sondern der Geschützte.
 
 # GPAI: Die Multitools der Informatik
 
 Systeme mit allgemeinem Verwendungszweck (General Purpose AI), wie LLMs, passen nicht in das Schema der Risikostufen, da sich ihr Verwendungszweck nicht im Vorfeld festlegen lässt. Sie können alles – vom Gedichteschreiben bis zum Programmieren von Schadcode. 
 
-Für diese Modelle gelten spezielle Transparenzpflichten und – bei sehr rechenintensiven Modellen (> 10^25 FLOPs) von **systemischen Risiko** – erweiterte Sorgfaltspflichten. Hier muss der Anbieter Modellbewertungen und Cybersicherheitsmaßnahmen nachweisen.
+Für diese Modelle gelten spezielle Transparenzpflichten und – bei sehr rechenintensiven Modellen (> 10^25 FLOPs) mit **systemischem Risiko** – erweiterte Sorgfaltspflichten. Hier muss der Anbieter Modellbewertungen und Cybersicherheitsmaßnahmen nachweisen.
+
+::: {.flip-card}
+#### GPAI-Modell und systemisches Risiko
+Ein **GPAI-Modell** (General Purpose AI) ist ein Modell mit allgemeinem Verwendungszweck, das eine große Bandbreite von Aufgaben erfüllen kann und in nachgelagerte Systeme eingebettet wird. Seine Regulierung setzt am **Modell** an, nicht am Anwendungsfall.
+
+Ab einer Rechenleistung von **10²⁵ FLOPs** beim Training wird ein **systemisches Risiko** vermutet. Dann treten verschärfte Pflichten hinzu: Modellbewertung, Prüfung auf Angriffsrobustheit, Meldung schwerwiegender Vorfälle, Cybersicherheit.
+:::
+
+::: {.case-study}
+#### Fall: Drei Einsätze eines Sprachmodells
+Ein Unternehmen nutzt ein großes Sprachmodell. Welche Pflichten greifen jeweils, und wen treffen sie?
+
+1.  Ein Chatbot beantwortet Kundenanfragen auf der Website.
+2.  Dasselbe Modell erzeugt für eine Werbekampagne ein täuschend echtes Video einer bekannten Person.
+3.  Der Anbieter des Modells trainiert eine neue Version mit erheblichem Rechenaufwand.
+
+::: {.solution}
+**Zu 1 — begrenztes Risiko, Transparenzpflicht.** Nach Art. 50 KI-VO müssen Menschen darüber informiert werden, dass sie mit einem KI-System interagieren — es sei denn, das ist aus den Umständen offensichtlich. Adressat ist hier der **Anbieter** (Art. 50 Abs. 1): Er muss das System so konzipieren und entwickeln, dass diese Information erfolgt. Das Unternehmen trifft die Pflicht nur, wenn es selbst Anbieter ist – etwa bei einem eigenen Chatbot unter eigenem Namen.
+
+**Zu 2 — Transparenzpflicht für Deepfakes.** Künstlich erzeugte oder manipulierte Bild-, Ton- oder Videoinhalte, die wirklichen Personen, Gegenständen, Orten, Einrichtungen oder Ereignissen ähneln und fälschlich als echt erscheinen würden (Deepfakes, Art. 3 Nr. 60), sind als künstlich erzeugt oder manipuliert **offenzulegen**. Das trifft den Betreiber (Art. 50 Abs. 4).
+
+Ein Hinweis zur Abgrenzung: Würde dieselbe Technik für intime Darstellungen ohne Einwilligung eingesetzt, wäre das seit Dezember 2026 kein Transparenzproblem mehr, sondern eine **verbotene Praktik** nach Art. 5 Abs. 1 lit. ba KI-VO.
+
+**Zu 3 — GPAI-Pflichten, und zwar beim Anbieter.** Oberhalb der Schwelle von 10²⁵ FLOPs wird ein **systemisches Risiko** vermutet; der Modellanbieter schuldet dann Modellbewertung, Risikominderung und Vorfallmeldung. Das Unternehmen als Nutzer trifft davon nichts.
+
+**Die Lehre:** Dieselbe Technologie, drei verschiedene Pflichtenlagen — abhängig von **Einsatzzweck** und **Rolle**. Fragen Sie nie „Was gilt für KI?", sondern „Was gilt für *wen* bei *diesem* Einsatz?"
+:::
+:::
 
 # Die Reform der Haftung: Wenn die KI Schaden anrichtet
 
 Klassisches Schadensersatzrecht stößt bei "Black Box" KI-Systemen an Grenzen. Wie beweist man, dass ein Programmierfehler schuld war, wenn das System selbstständig lernt?
 
-Die neue **Produkthaftungsrichtlinie (PLD)** stellt klar: Software ist ein Produkt. Wer eine fehlerhafte KI-Software in Verkehr bringt, haftet verschuldensunabhängig für Körper- und Sachschäden. Wer den Schaden hat, braucht also keinen Vorsatz mehr nachzuweisen.
+Die neue **Produkthaftungsrichtlinie** (RL (EU) 2024/2853, kurz PLD) stellt klar: **Software ist ein Produkt** – und zwar auch dann, wenn sie nicht auf einem körperlichen Datenträger geliefert wird. Wer ein fehlerhaftes KI-System in Verkehr bringt, haftet **verschuldensunabhängig** für Körper- und Sachschäden.
+
+> **Formulieren Sie hier präzise:** Die Geschädigten müssen **kein Verschulden** nachweisen – also weder Vorsatz *noch Fahrlässigkeit*. Das war im Produkthaftungsrecht allerdings schon immer so; neu ist nicht die Verschuldensunabhängigkeit, sondern die Erstreckung auf Software und digitale Inhalte. Hinzu kommen Beweiserleichterungen für technisch komplexe Fälle.
+
+Deutschland hat die Richtlinie bereits umgesetzt: Das **Gesetz zur Modernisierung des Produkthaftungsrechts** wurde im Oktober 2026 verkündet und ist zum **9. Dezember 2026** vollständig in Kraft getreten. Prüfen Sie im Fall also das novellierte ProdHaftG, nicht die Richtlinie.
+
+::: {.details}
+#### Die Lücke, die geblieben ist
+Ursprünglich war ein zweiter Rechtsakt geplant: eine **KI-Haftungsrichtlinie**, die die *verschuldensabhängige* Haftung harmonisieren und vor allem Beweislastprobleme bei undurchsichtigen Systemen lösen sollte. Die Kommission hat diesen Entwurf 2025 **zurückgezogen** – mangels absehbarer Einigung – und nicht ersetzt.
+
+Damit bleibt es außerhalb des Produkthaftungsrechts beim **nationalen Deliktsrecht** (§§ 823 ff. BGB) mit seinen allgemeinen Beweisregeln. Praktisch heißt das: Reine Vermögensschäden und Fälle ohne Produkteigenschaft sind weiterhin schwer durchzusetzen. Das ist kein Versehen des Gesetzgebers, sondern eine bewusst offen gelassene Flanke – und ein lohnendes Prüfungsthema.
+:::
 
 Erkunden Sie die Haftungslogik bei verschiedenen Schadensszenarien:
 
@@ -97,8 +203,42 @@ Erkunden Sie die Haftungslogik bei verschiedenen Schadensszenarien:
 Ein Unternehmen setzt eine KI ein, die über Einstellungen entscheidet und die systematisch Bewerberinnen aussortiert, weil sie in der Trainingsphase nur Daten erfolgreicher männlicher Manager erhalten hat.
 
 ::: {.solution}
-Hier liegt ein Verstoß gegen die Datengovernance-Pflichten des AI Act vor (Hochrisiko-Anwendung).
+**Einstufung:** KI zur Auswahl von Bewerberinnen und Bewerbern ist ein **Hochrisiko-System** nach Anhang III (Beschäftigung). Das Unternehmen setzt das System beruflich ein, ist also **Betreiber** – hat es die KI selbst entwickelt oder unter eigenem Namen vermarktet, zusätzlich **Anbieter**.
+
+**AI Act:** Einschlägig sind die Datengovernance-Pflichten des Art. 10 KI-VO. Trainingsdatensätze müssen hinreichend repräsentativ sein und auf mögliche Verzerrungen untersucht werden – ein Datensatz aus ausschließlich männlichen Lebensläufen verfehlt das. Hinzu kommt die Pflicht zu wirksamer menschlicher Aufsicht (Art. 14 KI-VO).
+
+**Aber Vorsicht mit dem Zeitpunkt:** Diese Pflichten sind für Anhang-III-Systeme erst **ab dem 2. Dezember 2027** anwendbar (s. o.). Für einen Sachverhalt davor tragen sie noch nicht.
+
+**Was ohnehin gilt:** Das **AGG** ist von der Verschiebung unberührt. Die Bewerberin kann nach §§ 7, 15 AGG wegen Benachteiligung aufgrund des Geschlechts vorgehen – unabhängig davon, ob eine KI oder ein Mensch aussortiert hat. Dass die Entscheidung automatisiert fiel, entlastet den Arbeitgeber nicht; er haftet für das von ihm eingesetzte Werkzeug.
+
+> **Die Lehre daraus:** Neues Regulierungsrecht verdrängt das allgemeine Recht nicht. Prüfen Sie immer beides – sonst übersehen Sie den Anspruch, der tatsächlich durchsetzbar ist.
 :::
+:::
+
+# Zusammenfassung und Begriffssicherung
+
+Der AI Act reguliert **nicht die Technologie, sondern ihre Anwendung**. Er folgt dem Muster des Produktsicherheitsrechts: Je höher das Risiko für Gesundheit, Sicherheit und Grundrechte, desto dichter das Pflichtenheft. Vier Stufen — von verbotenen Praktiken über Hochrisiko und begrenztes Risiko bis zum weitgehend unregulierten Minimalrisiko.
+
+Entscheidend für die Pflichtenverteilung ist die **Rolle**: Der **Anbieter** entwickelt und bringt in Verkehr, der **Betreiber** setzt ein. Ein Betreiber kann zum Anbieter **aufsteigen** (Art. 25 Abs. 1) — durch wesentliche Veränderung eines Hochrisiko-Systems, Versehen mit eigenem Namen oder eine Zweckänderung, die das System hochriskant macht.
+
+**GPAI-Modelle** passen nicht in das Risikoraster, weil ihr Verwendungszweck offen ist; für sie gelten eigene Transparenz- und, oberhalb einer Rechenschwelle, verschärfte Sorgfaltspflichten.
+
+Beim **Geltungsbeginn** müssen Sie genau sein: Verbote und KI-Kompetenz seit Februar 2025, GPAI seit August 2025, der allgemeine Geltungsbeginn August 2026 — das **Hochrisiko-Regime aber erst ab Dezember 2027 bzw. August 2028**.
+
+::: {.quick-check}
+Ein Unternehmen setzt ab März 2027 ein KI-System zur Bewerberauswahl ein (Anhang III). Welche Aussage trifft zu?
+
+- Die Hochrisiko-Pflichten des AI Act gelten bereits seit August 2026.
+- **Die Hochrisiko-Pflichten gelten erst ab dem 2. Dezember 2027; das AGG ist davon unberührt und gilt sofort.**
+- KI-gestützte Bewerberauswahl ist eine verbotene Praktik.
+- Es gelten keinerlei rechtliche Anforderungen bis 2028.
+:::
+
+::: {.flip-card}
+#### Die sieben Begriffe dieser Einheit
+**risikobasierter Ansatz** · **verbotene Praktik** · **Hochrisiko-System** · **Anbieter** · **Betreiber** · **GPAI-Modell** · **systemisches Risiko**
+
+Wenn Sie jeden dieser Begriffe in einem Satz erklären können, haben Sie die Einheit verstanden.
 :::
 
 # Lernkontrolle
@@ -110,4 +250,9 @@ Ein Startup nutzt einen Standard-LLM-Chatbot für den Kundensupport auf seiner W
 - **Begrenztes Risiko; der Nutzer muss informiert werden, dass er mit einer KI spricht.**
 - Inakzeptables Risiko; Kundensupport durch KI ist verboten.
 - Minimales Risiko; es bestehen keinerlei Pflichten.
+:::
+
+::: {.details}
+#### Ausblick auf Einheit 11
+Damit endet der Teil zur Medienregulierung. Ab der nächsten Einheit wechseln wir das Rechtsgebiet: Es geht um das **Urheberrecht** — zunächst um seine Grundlagen, also um die Frage, wer überhaupt Urheber wird und was ein Werk ist. Eine Frage, die durch generative KI gerade neu gestellt wird.
 :::

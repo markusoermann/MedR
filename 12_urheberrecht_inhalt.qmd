@@ -12,9 +12,10 @@ author:
     affiliation: THWS FIW
 
 # Semester-Daten
-semester: "SoSe 26"
+semester: "SoSe 27"
 course: "Urheber- und Medienrecht"
-version: "1.0"
+faculty: "Fakultät Informatik und Wirtschaftsinformatik"
+version: "2.0"
 
 # --- Ausgabe-Formate ---
 format:
@@ -22,9 +23,30 @@ format:
   reader-typst: default
 ---
 
+::: {.callout-note}
+## Was Sie nach dieser Einheit können sollen
+- Die monistische Theorie erklären und ihre Folgen ableiten
+- Die Urheberpersönlichkeitsrechte benennen und anwenden
+- Körperliche und unkörperliche Verwertung unterscheiden
+- Den Erschöpfungsgrundsatz und seine Grenzen bestimmen
+- Bearbeitung und hinreichenden Abstand voneinander abgrenzen
+:::
+
+# Ein Fall zum Einstieg
+
+Eine Fotografin verkauft einem Verlag das Recht, ihr Bild in einem gedruckten Reiseführer zu verwenden. Der Verlag zahlt, druckt — und stellt das Buch zwei Jahre später zusätzlich als E-Book ins Netz. Den Namen der Fotografin lässt er dabei weg, weil im Layout kein Platz war. Außerdem beschneidet er das Bild, damit es ins Hochformat passt.
+
+Die Fotografin ist dreifach verletzt — und zwar in drei **verschiedenen** Rechten:
+
+- Die Online-Nutzung war nicht lizenziert. Das betrifft ihre **Verwertungsrechte**.
+- Die fehlende Namensnennung betrifft ihr Recht auf **Anerkennung der Urheberschaft**.
+- Der Beschnitt könnte eine **Entstellung** sein.
+
+Diese Dreiteilung ist kein Zufall, sondern Bauplan. Diese Einheit zeigt ihn.
+
 # Der Inhalt des Urheberrechts: Die Doppelstruktur
 
-Das Urheberrecht ist kein bloßes Monopol zur wirtschaftlichen Ausbeutung, sondern tief in der Persönlichkeit des Schöpfers verwurzelt. Wir folgen wie schon erwähntim deutschen Recht der sogenannten **monistischen Theorie**. Gemäß [§ 11 UrhG](https://www.gesetze-im-internet.de/urhg/__11.html) schützt das Urheberrecht den Urheber in seinen geistigen und persönlichen Beziehungen zum Werk (Urheberpersönlichkeitsrecht) und ermöglicht die Verwertung des Werkes (Verwertungsrechte).
+Das Urheberrecht ist kein bloßes Monopol zur wirtschaftlichen Ausbeutung, sondern tief in der Persönlichkeit des Schöpfers verwurzelt. Wir folgen wie schon erwähnt im deutschen Recht der sogenannten **monistischen Theorie**. Gemäß [§ 11 UrhG](https://www.gesetze-im-internet.de/urhg/__11.html) schützt das Urheberrecht den Urheber in seinen geistigen und persönlichen Beziehungen zum Werk (Urheberpersönlichkeitsrecht) und ermöglicht die Verwertung des Werkes (Verwertungsrechte).
 
 Dies entspricht den Motiven des Urhebers: Er (oder Sie) hat ein Interesse daran, dass das Werk nicht entstellt wird (ideell) und dass er/sie von seinem Erfolg profitiert (materiell).
 
@@ -94,6 +116,21 @@ Bei der körperlichen Verwertung im Sinne des [§ 15 Abs. 1 UrhG](https://www.ge
 Hat der Urheber ein physisches Werkstück (z. B. ein Buch) einmal in der EU mit seiner Zustimmung verkauft, ist sein Verbreitungsrecht an *genau diesem* Exemplar erschöpft, ([§ 17 Abs. 2 UrhG](https://www.gesetze-im-internet.de/urhg/__17.html)). Der Käufer darf es also gebraucht weiterverkaufen.
 :::
 
+::: {.case-study}
+#### Fall: Der Erschöpfungsgrundsatz an seiner Grenze
+Ein Kunde kauft ein gedrucktes Buch und verkauft es nach dem Lesen über eine Kleinanzeige weiter. Ein zweiter Kunde kauft dasselbe Werk als E-Book und möchte die Datei ebenso weitergeben. Dürfen beide?
+
+::: {.solution}
+**Das gedruckte Buch: ja.** Mit dem Verkauf durch den Rechtsinhaber in der EU ist das Verbreitungsrecht an *diesem Exemplar* **erschöpft** (§ 17 Abs. 2 UrhG). Der Gebrauchtbuchhandel beruht auf dieser Regel.
+
+**Das E-Book: nein.** Hier liegt gar keine Verbreitung eines körperlichen Werkstücks vor. Die Weitergabe einer Datei ist technisch eine **Vervielfältigung** (§ 16 UrhG) verbunden mit einer **öffentlichen Zugänglichmachung** (§ 19a UrhG) — und auf diese unkörperlichen Verwertungsformen ist der Erschöpfungsgrundsatz nicht anwendbar.
+
+**Der Grund dahinter:** Erschöpfung setzt voraus, dass ein *Stück* den Verkehr betritt und der Rechtsinhaber dafür bereits vergütet wurde. Bei einer Datei entsteht beim Weitergeben eine **neue Kopie**; das Original bleibt beim Veräußerer. Es gibt kein Stück, das weiterwandert.
+
+**Für die Klausur:** Prüfen Sie zuerst, ob **körperliche** Verwertung vorliegt. Nur dort kommt § 17 Abs. 2 UrhG überhaupt in Betracht.
+:::
+:::
+
 ## Unkörperliche Verwertung
 
 Im digitalen Zeitalter ist die unkörperliche Verwertung im Sinne des [§ 15 Abs. 2 UrhG](https://www.gesetze-im-internet.de/urhg/__15.html) der Standardfall: Die Wiedergabe erfolgt ohne physischen Träger. Einziger Ankerpunkt: Die Wiedergabe muss **öffentlich** sein.
@@ -104,7 +141,7 @@ Wiedergabe ist *öffentlich*, wenn sie für eine *Mehrzahl von Personen* bestimm
 
 Die wichtigsten Rechte hierbei:
 
-*   **Offentliche Zugänglichmachung ([§ 19a UrhG](https://www.gesetze-im-internet.de/urhg/__19a.html)):** Das Internetrecht schlechthin. On-Demand-Streaming (YouTube, Netflix) oder das Posten eines Bildes auf Instagram. Der Nutzer wählt Ort und Zeit selbst.
+*   **Öffentliche Zugänglichmachung ([§ 19a UrhG](https://www.gesetze-im-internet.de/urhg/__19a.html)):** Das Internetrecht schlechthin. On-Demand-Streaming (YouTube, Netflix) oder das Posten eines Bildes auf Instagram. Der Nutzer wählt Ort und Zeit selbst.
 
 *   **Senderecht ([§ 20 UrhG](https://www.gesetze-im-internet.de/urhg/__20.html)):** Die lineare Ausstrahlung (klassisches TV, Live-Radio). Zeit und Ort werden vom Sender vorgegeben.
 
@@ -115,6 +152,21 @@ Darf man einen Roman verfilmen oder einen Remix erstellen? Grundsätzlich ja, ab
 ::: {.details}
 #### Abgrenzung: Freie Benutzung vs. Bearbeitung
 Früher gab es die "freie Benutzung" (§ 24 UrhG a.F.). Heute findet sich dies in [§ 23 Abs. 1 Satz 2 UrhG](https://www.gesetze-im-internet.de/urhg/__23.html): Wenn das neue Werk einen so großen Abstand zum Original wahrt, dass dessen Züge "verblassen", ist keine Zustimmung nötig. Auch für Parodien und Karikaturen gibt es mit [§ 51a UrhG](https://www.gesetze-im-internet.de/urhg/__51a.html) eine wichtige Erlaubnisnorm ("Schranke").
+:::
+
+::: {.case-study}
+#### Zurück zum Eingangsfall: Drei Verletzungen, drei Normen
+Ordnen Sie zu.
+
+::: {.solution}
+**Die Online-Nutzung** verletzt das Recht der öffentlichen Zugänglichmachung (§ 19a UrhG). Der Verlag hatte nur ein Nutzungsrecht für die **Printausgabe** erworben. Hier greift die **Zweckübertragungslehre** (Einheit 15): Im Zweifel räumt der Urheber nur die Rechte ein, die der Vertragszweck zwingend erfordert — die Online-Rechte waren davon nicht erfasst.
+
+**Die fehlende Namensnennung** verletzt § 13 UrhG. Das ist ein **Urheberpersönlichkeitsrecht** und damit unabhängig davon, ob die Nutzung als solche erlaubt war. Selbst wenn der Verlag alle Verwertungsrechte gehabt hätte, hätte er den Namen nennen müssen. Platzmangel im Layout ist kein Rechtfertigungsgrund.
+
+**Der Beschnitt** ist an § 14 UrhG zu messen. Hier ist eine **Abwägung** nötig: Nicht jede Aenderung ist eine Entstellung. Entscheidend ist, ob der geistig-ästhetische Gesamteindruck beeinträchtigt wird und ob berechtigte Interessen der Urheberin gefährdet sind. Ein Formatbeschnitt, der die Bildaussage zerstört, kann das erfüllen; eine geringfügige Randkorrektur eher nicht.
+
+**Die entscheidende Einsicht:** Die drei Anspruchsgruppen sind **kumulativ** zu prüfen. Eine erlaubte Nutzung sagt nichts darüber, ob die Persönlichkeitsrechte gewahrt sind — und umgekehrt. Wer in der Klausur nach der Lizenzprüfung aufhört, verliert die Hälfte der Punkte.
+:::
 :::
 
 # Lernkontrolle
@@ -129,9 +181,38 @@ Ein Nutzer lädt ein urheberrechtlich geschütztes Lied auf eine Cloud-Plattform
 :::
 
 ::: {.quick-check}
+Ein Verlag hat alle Verwertungsrechte an einem Text erworben und veröffentlicht ihn ohne Nennung der Autorin. Zulässig?
+
+- Ja, mit dem Erwerb der Verwertungsrechte gehen auch die Persönlichkeitsrechte über.
+- **Nein, das Recht auf Anerkennung der Urheberschaft (§ 13 UrhG) besteht unabhängig von der Lizenzlage fort.**
+- Ja, sofern der Vertrag dazu schweigt.
+- Nur wenn die Autorin ausdrücklich widerspricht.
+:::
+
+# Zusammenfassung und Begriffssicherung
+
+Das Urheberrecht hat eine **Doppelstruktur**. Nach § 11 UrhG schützt es den Urheber zugleich in seinen geistigen und persönlichen Beziehungen zum Werk **und** sichert die Verwertung. Beide Stränge sind nach der **monistischen Theorie** untrennbar — deshalb ist das Urheberrecht als Ganzes nicht übertragbar, sondern nur vererblich.
+
+Die **Urheberpersönlichkeitsrechte** umfassen Veröffentlichung (§ 12), Anerkennung der Urheberschaft (§ 13) und Schutz vor Entstellung (§ 14 UrhG). Sie gelten unabhängig von der Lizenzlage.
+
+Die **Verwertungsrechte** teilen sich in körperliche (Vervielfältigung § 16, Verbreitung § 17) und unkörperliche Verwertung (§ 15 Abs. 2 UrhG), bei der die Wiedergabe **öffentlich** sein muss. Die praktisch wichtigste Form ist die öffentliche Zugänglichmachung (§ 19a UrhG).
+
+::: {.flip-card}
+#### Die sieben Begriffe dieser Einheit
+**monistische Theorie** · **Veröffentlichungsrecht** · **Anerkennung der Urheberschaft** · **Entstellungsverbot** · **körperliche Verwertung** · **unkörperliche Verwertung** · **Erschöpfungsgrundsatz**
+
+Wenn Sie jeden dieser Begriffe in einem Satz erklären können, haben Sie die Einheit verstanden.
+:::
+
+::: {.quick-check}
 Wann ist eine Wiedergabe "öffentlich"?
 
 - Wenn mehr als drei Personen anwesend sind.
 - Wenn die Personen über soziale Medien verbunden sind.
 - **Wenn sie für eine Mehrzahl von Personen bestimmt ist, die nicht persönlich miteinander verbunden sind.**
+:::
+
+::: {.details}
+#### Ausblick auf Einheit 13
+Das Urheberrecht gibt seinem Inhaber viel. Die nächste Einheit zeigt die Gegenbewegung: **Schranken** — gesetzliche Erlaubnisse, die Nutzungen ohne Zustimmung gestatten, von der Privatkopie über das Zitat bis zum Text und Data Mining, an dem das KI-Training hängt.
 :::
